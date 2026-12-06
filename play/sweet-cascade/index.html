@@ -50,7 +50,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @keyframes pulse{50%{transform:scale(1.1)}}
 .avatar{position:absolute;width:44px;height:44px;margin:-84px 0 0 -22px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff7d6,#ffc93c 45%,#d9851a);border:3px solid #fff;box-shadow:0 4px 10px #0008;display:grid;place-items:center;font-weight:700;color:#5a3300;animation:bob 1.4s ease-in-out infinite;pointer-events:none}
 @keyframes bob{50%{transform:translateY(-6px)}}
-#map .bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:8px 8px 10px;background:#1c0b2bdd;border-top:1px solid var(--line);z-index:3}
+#map .bar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:8px 8px 10px;background:#1c0b2bdd;border-top:1px solid var(--line);z-index:3}
 #map .bar button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px;padding:6px 0;border-radius:12px;position:relative;min-height:56px}
 #map .bar button svg{width:28px;height:28px}
 #map .bar button:active{background:#ffffff14}
@@ -71,6 +71,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
     <button id="bDaily"><svg viewBox="0 0 32 32"><rect x="5" y="12" width="22" height="15" rx="3" fill="#ff5d8f"/><rect x="3" y="8" width="26" height="6" rx="2" fill="#ff8fb4"/><rect x="14" y="8" width="4" height="19" fill="#ffc93c"/><path d="M16 8c-3-6-9-4-6 0M16 8c3-6 9-4 6 0" stroke="#ffc93c" stroke-width="2.4" fill="none"/></svg>Daily<span class="dot" id="dDaily"></span></button>
     <button id="bQuests"><svg viewBox="0 0 32 32"><rect x="6" y="4" width="20" height="25" rx="3" fill="#3ee0b4"/><path d="M10 11h12M10 16h12M10 21h8" stroke="#0b5a45" stroke-width="2.4" stroke-linecap="round"/></svg>Quests<span class="dot" id="dQuests"></span></button>
     <button id="bFriends"><svg viewBox="0 0 32 32"><circle cx="11" cy="11" r="5" fill="#ffc93c"/><circle cx="22" cy="12" r="4.4" fill="#ff8fb4"/><path d="M2 27c0-6 4-9 9-9s9 3 9 9zM16 27c0-5 3-8 6-8s8 2 8 8z" fill="#ffc93c"/></svg>Friends<span class="dot" id="dFriends"></span></button>
+    <button id="bScores"><svg viewBox="0 0 32 32"><path d="M9 5h14v7a7 7 0 01-14 0z" fill="#ffc93c"/><path d="M9 8H4c0 5 3 7 6 7M23 8h5c0 5-3 7-6 7" stroke="#ffc93c" stroke-width="2.4" fill="none"/><path d="M14 19h4v4h-4zM10 24h12v4H10z" fill="#ffc93c"/></svg>Scores</button>
     <button id="bShop"><svg viewBox="0 0 32 32"><path d="M5 12h22l-2 15H7z" fill="#ff5d8f"/><path d="M11 12V9a5 5 0 0110 0v3" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Shop</button>
     <button id="bSound"><svg viewBox="0 0 32 32"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#d9c3e6"/><path id="sndWave" d="M21 11c3 3 3 7 0 10M24 8c5 5 5 11 0 16" stroke="#d9c3e6" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Sound</button>
   </div>
@@ -155,6 +156,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 <div id="toast"></div>
 </div>
 
+<script src="hub.js"></script>
 <script>
 {
 'use strict';
@@ -650,6 +652,7 @@ function winLevel(){
   const newStars=Math.max(0,st-prev);S.stars[n]=Math.max(prev,st);S.best[n]=Math.max(S.best[n]||0,G.score);
   let gold=(first?2:0)+newStars;S.gold+=gold;if(n===S.unlocked&&n<NLEV)S.unlocked=n+1;
   qp('win',1);qp('stars',st);save();sfx.win();
+  HUB.submit('stars',totalStars());HUB.submit('points',totalPoints());
   setTimeout(()=>modal({title:'Level '+n+' complete!',html:`<div class="stars3">${[1,2,3].map(i=>i<=st?STAR:STAR0).join('')}</div><p style="font-size:24px;color:#fff;font-weight:700">${fin.toLocaleString()}</p>${gold?`<p>+${gold} sugar coins</p>`:''}`,
     buttons:[{label:'Map',cls:'ghost',fn:()=>goMap(true)},{label:'Next',cls:'mint',fn:()=>{goMap(true);if(n<NLEV)setTimeout(()=>levelModal(n+1),350)}}]}),700);
 }
@@ -705,6 +708,7 @@ function deco(i,W,h){const R=rng(i*31+7);let s='<svg width="100%" height="100%" 
     else s+=`<path d="M${x-sz} ${y+sz}L${x} ${y-sz}L${x+sz} ${y+sz}Z" fill="#f4ecff"/><path d="M${x-sz*.5} ${y}L${x} ${y-sz}L${x+sz*.5} ${y}" fill="${c}"/>`}
   return s+'</svg>'}
 function totalStars(){return Object.values(S.stars).reduce((a,b)=>a+b,0)}
+function totalPoints(){return Object.values(S.best).reduce((a,b)=>a+b,0)}
 const CHEST=20;
 function updateTop(){tickLives();$('#livesN').textContent=S.lives;$('#livesT').textContent=S.lives>=MAXL?'Full':fmt(REGEN-(Date.now()-S.lifeTs));$('#goldN').textContent=S.gold;
   const ts=totalStars();$('#starN').textContent=ts;const into=ts-S.chests*CHEST;$('#chestBar').style.width=Math.min(100,into/CHEST*100)+'%';
@@ -767,13 +771,14 @@ function friendsModal(){const now=Date.now();const inbox=S.friends.inbox.filter(
 function askFriend(f){S.friends.asked[f]=Date.now();S.friends.inbox.push({from:f,at:Date.now()+20e3+Math.random()*70e3});save();toast('Request sent to '+f)}
 
 $('#livesPill').addEventListener('click',livesModal);$('#goldPill').addEventListener('click',shopModal);$('#chestPill').addEventListener('click',chestModal);
-$('#bDaily').addEventListener('click',()=>dailyModal(false));$('#bQuests').addEventListener('click',questsModal);$('#bFriends').addEventListener('click',friendsModal);$('#bShop').addEventListener('click',shopModal);
+$('#bDaily').addEventListener('click',()=>dailyModal(false));$('#bQuests').addEventListener('click',questsModal);$('#bFriends').addEventListener('click',friendsModal);$('#bShop').addEventListener('click',shopModal);$('#bScores').addEventListener('click',()=>{sfx.tap&&sfx.tap();HUB.open()});
 $('#bSound').addEventListener('click',()=>{audio();S.sound=!S.sound;save();updateTop();toast(S.sound?'Sound on':'Sound off')});
 setInterval(()=>{if(cur==='map')updateTop()},1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&cur==='map')updateTop()});
 
 // boot
 renderMap(true);
+HUB.init({game:'sweet-cascade',accent:'#e83e78'});HUB.sync({stars:totalStars(),points:totalPoints()});
 setTimeout(()=>dailyModal(true),500);
 window.__sweet={get G(){return G},get S(){return S},startLevel,trySwap,findMove,levelModal,goMap};
 }
