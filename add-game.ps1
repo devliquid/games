@@ -76,7 +76,11 @@ Copy-Item $Apk $tmp -Force
 if ($LASTEXITCODE) { throw "Release upload failed" }
 Remove-Item $tmp
 
-git -C $site add -A
-git -C $site commit -m "$($entry.name) $Version"
-git -C $site push
+# git prints warnings (like line endings) on stderr; don't let those stop the script
+$ErrorActionPreference = 'Continue'
+git -C $site add -A 2>$null
+git -C $site commit -q -m "$($entry.name) $Version"
+if ($LASTEXITCODE) { throw "git commit failed" }
+git -C $site push -q
+if ($LASTEXITCODE) { throw "git push failed" }
 Write-Host "Done. The page updates in a minute or two: https://devliquid.github.io/games/"

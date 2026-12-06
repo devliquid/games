@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Word Finder</title>
+<style>
+@font-face{font-family:Fredoka;src:url("fonts/Fredoka.ttf") format("truetype");font-weight:300 700;font-style:normal;font-display:swap}
+:root{--ink:#fff;--mute:#c9d6ee;--gold:#ffc93c;--mint:#3ee0b4;--pink:#ff6b9a;--tile:#f4f7ff;--tileInk:#1b2a4a;--panel:#ffffff16;--line:#ffffff2a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;overflow:hidden}
+body{font-family:Fredoka,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);font-size:17px;touch-action:manipulation;transition:background .4s}
+.bg-midnight{background:radial-gradient(900px 500px at 50% -120px,#2a5aa0,#13294b 70%)}
+.bg-ocean{background:linear-gradient(180deg,#0c7da8,#0b3c6b 60%,#06213f)}
+.bg-sunset{background:linear-gradient(180deg,#ff8a5c,#c2477a 45%,#3b1a5a)}
+.bg-forest{background:linear-gradient(180deg,#2f8f5b,#1b5b3f 55%,#0e2f22)}
+.bg-berry{background:radial-gradient(800px 500px at 50% -100px,#d8418f,#5a1a5e 70%)}
+.bg-stars{background:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fffc,transparent),radial-gradient(1px 1px at 85% 60%,#fff,transparent),radial-gradient(1px 1px at 10% 85%,#fff,transparent),radial-gradient(1.5px 1.5px at 60% 45%,#fff9,transparent),linear-gradient(180deg,#0b0b2b,#22114a);background-size:220px 220px,260px 260px,300px 300px,240px 240px,280px 280px,200px 200px,100% 100%}
+.bg-paper{background:repeating-linear-gradient(0deg,#0000 0 31px,#4a6fa522 31px 32px),linear-gradient(#5d4a3a,#3a2c22);}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;padding:calc(env(safe-area-inset-top) + 12px) 14px calc(env(safe-area-inset-bottom) + 14px);overflow-y:auto}
+.screen.on{display:flex}
+.wrap{width:100%;max-width:520px;display:flex;flex-direction:column;gap:12px;flex:1}
+.bar{display:flex;align-items:center;gap:10px;min-height:44px}
+.bar h2{flex:1;margin:0;font-size:22px;text-align:center}
+.back{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 26px/1 Fredoka,sans-serif;padding:0 0 3px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#0004;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 7px;font-weight:600;min-width:74px}
+.coin{width:20px;height:20px;flex:none;vertical-align:middle}
+button{font-family:inherit;cursor:pointer}
+.logo{align-self:center;width:112px;height:112px;margin-top:18px;filter:drop-shadow(0 8px 18px #0006)}
+h1{margin:4px 0 0;text-align:center;font-size:44px;letter-spacing:.5px}
+.sub{margin:0 0 14px;text-align:center;color:var(--mute)}
+.big{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;border:0;border-radius:20px;padding:16px 20px;color:#13294b;background:linear-gradient(#5ff0c8,#29c398);box-shadow:0 5px 0 #13805f;text-align:left}
+.big b{font-size:22px}.big small{font-size:15px;opacity:.8}
+.big.alt{background:linear-gradient(#ffe082,#f2a922);box-shadow:0 5px 0 #a86a08}
+.big.plain{background:linear-gradient(#ffffffe6,#dbe6fb);box-shadow:0 5px 0 #8aa0c8}
+.big:active,.act:active,.mode:active{transform:translateY(3px);box-shadow:none}
+.link{background:none;border:0;color:var(--mute);font-size:16px;padding:10px;align-self:center;text-decoration:underline}
+h3{margin:8px 0 0;font-size:18px;color:var(--mute);font-weight:500}
+.levels{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.lv{aspect-ratio:1;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.lv small{font-size:11px;color:var(--mute);font-weight:400}
+.info{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.theme{background:var(--gold);color:#3a2600;border-radius:999px;padding:3px 14px}
+.info .t{color:var(--mute);font-variant-numeric:tabular-nums}
+#board{width:100%;max-width:calc(100vh - 330px);min-width:260px;align-self:center;aspect-ratio:1;touch-action:none;border-radius:16px;box-shadow:0 10px 26px #0006;display:block}
+#board text{font-size:.56px;font-weight:600;fill:#1b2a4a;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.words{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+.w{border-radius:10px;padding:4px 10px;background:var(--panel);border:1px solid var(--line);font-weight:600;letter-spacing:.5px;font-size:15px;transition:all .3s}
+.w.found{text-decoration:line-through;color:#13294b;border-color:transparent}
+.actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.act{flex:1;min-width:70px;border:0;border-radius:14px;padding:11px 8px;font-size:16px;font-weight:600;color:#13294b;background:linear-gradient(#ffffffee,#d6e2fa);box-shadow:0 4px 0 #8aa0c8;display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.act.gold{background:linear-gradient(#ffe082,#f2a922);box-shadow:0 4px 0 #a86a08}
+.act:disabled{opacity:.45}
+.act .coin{width:17px;height:17px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mode{border:0;border-radius:20px;padding:18px 10px;color:#13294b;background:linear-gradient(#ffffffee,#d6e2fa);box-shadow:0 5px 0 #8aa0c8;display:flex;flex-direction:column;align-items:center;gap:3px}
+.mode b{font-size:22px}.mode small{font-size:13px;opacity:.75}
+.mode.first{grid-column:1/-1;background:linear-gradient(#5ff0c8,#29c398);box-shadow:0 5px 0 #13805f}
+.cluecard{background:#0003;border:1px solid var(--line);border-radius:18px;padding:14px 16px;text-align:center}
+.cluecard .theme{display:inline-block;font-size:15px}
+.cluecard p{margin:10px 0 2px;font-size:20px;line-height:1.3;min-height:52px}
+.slots{display:flex;justify-content:center;gap:5px;flex-wrap:nowrap}
+.slot{flex:0 1 38px;height:46px;border-radius:10px;background:#0004;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700}
+.slot.fill{background:var(--tile);color:var(--tileInk);border-color:var(--tile)}
+.slots.ok .slot{background:var(--mint);border-color:var(--mint);color:#0b3a2c}
+.slots.bad{animation:shake .4s}
+.slots.bad .slot.fill{background:var(--pink);border-color:var(--pink);color:#fff}
+.slots.shown .slot{background:#ffffff33;color:#fff;border-color:transparent}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.cgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:100%;max-width:calc(100vh - 360px);min-width:250px;align-self:center}
+.cell{aspect-ratio:1;border:0;border-radius:14px;background:var(--tile);color:var(--tileInk);font-size:26px;font-weight:700;box-shadow:0 4px 0 #8aa0c8;padding:0}
+.cell.used{opacity:.25;box-shadow:none;transform:translateY(3px)}
+.cell.hint{animation:pulse .7s 2}
+@keyframes pulse{50%{background:var(--gold)}}
+.stat{display:flex;justify-content:space-between;color:var(--mute);font-weight:600;font-variant-numeric:tabular-nums}
+.stat b{color:var(--ink)}
+.timer.low{color:var(--pink)}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bgi{border:2px solid var(--line);border-radius:18px;overflow:hidden;background:#0003;color:var(--ink);padding:0;text-align:center}
+.bgi.on{border-color:var(--gold)}
+.sw{height:90px}
+.bgi div.n{padding:8px 6px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:5px}
+#ov{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
+#ov.on{display:flex}
+.card{background:linear-gradient(160deg,#2c5fa8,#1a3a6b);border:1px solid var(--line);border-radius:24px;padding:24px;width:100%;max-width:380px;text-align:center;box-shadow:0 20px 50px #0008;animation:pop .3s}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.card h2{margin:0 0 6px;font-size:30px}
+.card p{color:var(--mute);margin:6px 0}
+.card .row{display:flex;gap:10px;margin-top:18px}
+.card .big{align-items:center;text-align:center;padding:12px}
+.card .big b{font-size:19px}
+.prize{display:inline-flex;align-items:center;gap:6px;font-size:24px;font-weight:700;color:var(--gold);margin:6px 0}
+.prize .coin{width:26px;height:26px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 30px);transform:translateX(-50%);background:#000c;color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;z-index:20;animation:pop .2s}
+</style>
+</head>
+<body class="bg-midnight">
+
+<div class="screen on" id="home"><div class="wrap">
+  <div class="bar"><span style="flex:1"></span><span class="pill coins"></span></div>
+  <svg class="logo" viewBox="0 0 108 108"><rect width="108" height="108" rx="24" fill="#1F4E8C"/><g transform="translate(54 54) scale(1.35) translate(-54 -54)"><g fill="#F4F7FF"><rect x="31" y="31" width="22" height="22" rx="4"/><rect x="57" y="31" width="22" height="22" rx="4"/><rect x="31" y="57" width="22" height="22" rx="4"/><rect x="57" y="57" width="22" height="22" rx="4"/></g><path d="M42 42L68 68" stroke="#FFC93C" stroke-opacity=".75" stroke-width="18" stroke-linecap="round"/><path d="M36 37L39.5 47L42 40L44.5 47L48 37M68 36A6 6 0 1 1 67.99 36M37 74V62H42A4 4 0 0 1 42 70H37M41.5 70L47 74M63 62V74H67A6 6 0 0 0 67 62Z" fill="none" stroke="#1B2A4A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+  <h1>Word Finder</h1>
+  <p class="sub">Find hidden words. Solve word clues.</p>
+  <button class="big" id="goWS"><b>Word Search</b><small id="wsSub"></small></button>
+  <button class="big alt" id="goClue"><b>Clue Words</b><small>Spell the hidden word from a clue</small></button>
+  <button class="big plain" id="goShop"><b>Backgrounds</b><small>Spend your coins on new looks</small></button>
+  <button class="link" id="sound"></button>
+</div></div>
+
+<div class="screen" id="wsl"><div class="wrap">
+  <div class="bar"><button class="back">‹</button><h2>Word Search</h2><span class="pill coins"></span></div>
+  <button class="big" id="wsCont"></button>
+  <h3 id="lvHead">Play a level again</h3>
+  <div class="levels" id="lvGrid"></div>
+</div></div>
+
+<div class="screen" id="ws"><div class="wrap">
+  <div class="bar"><button class="back">‹</button><h2 id="wsTitle"></h2><span class="pill coins"></span></div>
+  <div class="info"><span class="theme" id="wsTheme"></span><span class="t" id="wsCount"></span><span class="t" id="wsTime"></span></div>
+  <svg id="board"></svg>
+  <div class="words" id="wsWords"></div>
+  <div class="actions"><button class="act gold" id="wsHint"></button></div>
+</div></div>
+
+<div class="screen" id="cls"><div class="wrap">
+  <div class="bar"><button class="back">‹</button><h2>Clue Words</h2><span class="pill coins"></span></div>
+  <p class="sub" style="margin:4px 0 6px">Read the clue, then tap the letters in order to spell the word.</p>
+  <div class="modes" id="modes"></div>
+</div></div>
+
+<div class="screen" id="cl"><div class="wrap">
+  <div class="bar"><button class="back">‹</button><h2 id="clTitle"></h2><span class="pill coins"></span></div>
+  <div class="stat"><span id="clLeft"></span><span id="clMid"></span><span id="clRight"></span></div>
+  <div class="cluecard"><span class="theme" id="clCat"></span><p id="clClue"></p></div>
+  <div class="slots" id="slots"></div>
+  <div class="cgrid" id="cgrid"></div>
+  <div class="actions">
+    <button class="act" id="clErase">Erase</button>
+    <button class="act" id="clReset">Reset</button>
+    <button class="act gold" id="clHint">Hint</button>
+    <button class="act" id="clSkip">Skip</button>
+  </div>
+</div></div>
+
+<div class="screen" id="shop"><div class="wrap">
+  <div class="bar"><button class="back">‹</button><h2>Backgrounds</h2><span class="pill coins"></span></div>
+  <p class="sub" style="margin:0">Earn coins by finishing levels and solving clues.</p>
+  <div class="shop" id="shopGrid"></div>
+</div></div>
+
+<div id="ov"></div>
+
+<script>
+"use strict";
+// ---------- word data (all written for this game) ----------
+const THEMES = [
+ ["Animals","LION TIGER ZEBRA GIRAFFE MONKEY RABBIT TURTLE KANGAROO PANDA OTTER BEAVER CAMEL MOOSE HORSE"],
+ ["Fruits","APPLE BANANA CHERRY GRAPE LEMON MANGO ORANGE PEACH PEAR PLUM KIWI MELON PAPAYA COCONUT"],
+ ["Ocean","WHALE SHARK DOLPHIN CORAL CRAB OCTOPUS SQUID SEAHORSE STARFISH KELP WAVE TIDE REEF CLAM"],
+ ["Space","PLANET COMET ROCKET GALAXY ORBIT METEOR STAR MOON SATURN MARS NEBULA ASTEROID COSMOS SUN"],
+ ["Kitchen","SPOON FORK KNIFE PLATE BOWL OVEN KETTLE TOASTER WHISK LADLE PAN BLENDER SPATULA CUP"],
+ ["Weather","RAIN SNOW CLOUD THUNDER STORM WIND SUNNY FOG HAIL FROST BREEZE RAINBOW SLEET TORNADO"],
+ ["Sports","SOCCER TENNIS HOCKEY GOLF RUGBY BOXING ROWING SKIING BASEBALL CRICKET KARATE SURFING ARCHERY JUDO"],
+ ["Music","PIANO GUITAR DRUM VIOLIN FLUTE TRUMPET HARP CELLO TUBA BANJO MELODY RHYTHM CHORD TEMPO"],
+ ["Garden","FLOWER SEED SHOVEL RAKE TULIP ROSE DAISY HOSE FENCE SOIL WORM BEE SPROUT COMPOST"],
+ ["Food","PIZZA PASTA BREAD CHEESE SOUP SALAD TACO NOODLE PANCAKE WAFFLE BURGER RICE CEREAL MUFFIN"],
+ ["Colors","RED BLUE GREEN YELLOW PURPLE ORANGE PINK BROWN BLACK WHITE GRAY VIOLET TEAL MAROON"],
+ ["Vehicles","CAR TRUCK BUS TRAIN BICYCLE BOAT PLANE TRACTOR SCOOTER HELICOPTER SUBWAY TAXI CANOE VAN"],
+ ["Jobs","DOCTOR NURSE TEACHER FARMER PILOT CHEF BAKER DENTIST PLUMBER ARTIST JUDGE WRITER SAILOR TAILOR"],
+ ["Birds","EAGLE ROBIN SPARROW OWL PARROT PENGUIN FLAMINGO HAWK CROW DUCK SWAN PIGEON FALCON HERON"],
+ ["Camping","TENT CAMPFIRE LANTERN COMPASS MAP HIKE TRAIL BACKPACK CANTEEN LOG FLASHLIGHT KAYAK CABIN FOREST"],
+ ["Body","HEART BRAIN ELBOW KNEE ANKLE SHOULDER FINGER THUMB NOSE EAR MOUTH TOOTH SPINE LUNG"],
+ ["Clothing","SHIRT JACKET SCARF GLOVES BOOTS SOCKS HAT DRESS SWEATER JEANS SHORTS SANDALS BELT COAT"],
+ ["School","PENCIL ERASER RULER BOOK DESK CHALK LESSON GLOBE RECESS SCIENCE HISTORY CRAYON LIBRARY MATH"],
+ ["Insects","BEETLE BUTTERFLY MOTH WASP CRICKET LADYBUG DRAGONFLY FIREFLY TERMITE FLEA GNAT MANTIS HORNET APHID"],
+ ["Trees","OAK MAPLE PINE BIRCH WILLOW CEDAR ELM SPRUCE ASPEN PALM CHERRY REDWOOD CYPRESS FIR"],
+ ["Farm","COW PIG SHEEP GOAT CHICKEN BARN TRACTOR HAY PLOW ROOSTER DONKEY FIELD SILO CORN"],
+ ["Desserts","CAKE COOKIE PIE CUPCAKE BROWNIE PUDDING CANDY FUDGE DONUT SUNDAE CUSTARD TART JELLY TOFFEE"],
+ ["Shapes","CIRCLE SQUARE TRIANGLE OVAL STAR HEART DIAMOND CUBE SPHERE CONE CYLINDER PRISM HEXAGON ARROW"],
+ ["Hobbies","READING PAINTING KNITTING FISHING COOKING HIKING GARDENING DANCING SINGING CHESS PUZZLES BAKING SEWING CAMPING"]
+].map(([name, w]) => ({ name, words: w.split(" ") }));
+
+const CLUES = `
+Animals|ELEPHANT|Largest land animal, with a long trunk
+Animals|GIRAFFE|Tallest animal, with a very long neck
+Animals|KANGAROO|Hops around Australia and carries its baby in a pouch
+Animals|PENGUIN|Bird that swims well but cannot fly
+Animals|OWL|Night bird that hoots
+Animals|ZEBRA|Horse-like animal with black and white stripes
+Animals|TURTLE|Slow reptile that carries its home on its back
+Animals|BEAVER|Builds dams with its sharp front teeth
+Animals|CAMEL|Desert animal with one or two humps
+Animals|OCTOPUS|Sea creature with eight arms
+Animals|SQUIRREL|Bushy-tailed animal that stores nuts for winter
+Animals|FROG|Green hopper that starts life as a tadpole
+Animals|BAT|Flying mammal that sleeps upside down
+Animals|SNAIL|Slow creature with a spiral shell
+Animals|WOLF|Wild relative of the dog that howls
+Animals|SPIDER|Spins a web to catch its food
+Animals|WHALE|Biggest animal in the ocean
+Animals|BEE|Buzzing insect that makes honey
+Animals|PEACOCK|Bird with a colorful fan of tail feathers
+Animals|HEDGEHOG|Small animal covered in spines
+Food|PIZZA|Round baked dough with sauce and cheese
+Food|PANCAKE|Flat breakfast treat stacked with syrup
+Food|SANDWICH|A filling between two slices of bread
+Food|POPCORN|Snack that pops when you heat it
+Food|CARROT|Orange root vegetable that rabbits love
+Food|BROCCOLI|Green vegetable that looks like tiny trees
+Food|CHEESE|Made from milk, sometimes full of holes
+Food|HONEY|Sweet, sticky food made by bees
+Food|BANANA|Long yellow fruit that you peel
+Food|LEMON|Sour yellow citrus fruit
+Food|PUMPKIN|Big orange squash carved in autumn
+Food|SOUP|Warm meal eaten with a spoon from a bowl
+Food|WAFFLE|Breakfast cake with a grid pattern
+Food|NOODLES|Long, thin strands cooked in boiling water
+Food|CEREAL|Breakfast grains eaten with milk
+Food|PICKLE|Cucumber kept in vinegar
+Food|STRAWBERRY|Red berry with its seeds on the outside
+Food|PEANUT|Nut that grows underground
+Food|OMELET|Folded dish made from beaten eggs
+Food|MUFFIN|Small baked cake, often with blueberries
+Home|PILLOW|Soft thing for your head in bed
+Home|BLANKET|Keeps you warm in bed
+Home|MIRROR|Shows your reflection
+Home|CANDLE|Wax stick with a wick that you light
+Home|LADDER|Has rungs for climbing up
+Home|WINDOW|Glass in a wall that lets light in
+Home|CLOCK|Tells you the time
+Home|UMBRELLA|Keeps you dry in the rain
+Home|KEY|Opens a lock
+Home|SOFA|Long, soft seat for several people
+Home|FRIDGE|Keeps food cold
+Home|BROOM|Used for sweeping the floor
+Home|TOWEL|Dries you after a bath
+Home|STAIRS|Steps between floors
+Home|LAMP|Gives light on a table or desk
+Nature|VOLCANO|Mountain that can erupt with lava
+Nature|RAINBOW|Colorful arc in the sky after rain
+Nature|ISLAND|Land with water all around it
+Nature|DESERT|Dry, sandy place with very little rain
+Nature|GLACIER|Huge, slow river of ice
+Nature|THUNDER|Loud boom that follows lightning
+Nature|CANYON|Deep valley carved by a river
+Nature|FOREST|Large area full of trees
+Nature|WATERFALL|Water dropping over a cliff
+Nature|CAVE|Hollow space inside a hill or under the ground
+Nature|TORNADO|Spinning column of wind
+Nature|MEADOW|Grassy field full of wildflowers
+Nature|PEBBLE|Small, smooth stone
+Nature|ACORN|Seed that grows into an oak tree
+Nature|SNOWFLAKE|Six-sided ice crystal that falls in winter
+Space|PLANET|Large world that circles a star
+Space|COMET|Icy visitor with a glowing tail
+Space|ROCKET|Blasts off into space
+Space|MOON|Circles the Earth and lights up the night
+Space|GALAXY|Huge group of billions of stars
+Space|ASTRONAUT|Person who travels into space
+Space|SATURN|Planet famous for its rings
+Space|TELESCOPE|Makes faraway things look closer
+Space|METEOR|A shooting star burning up in the sky
+Space|ORBIT|The path of one object around another
+Sports & Games|SOCCER|Kick the ball into the goal
+Sports & Games|TENNIS|Hit a ball over a net with a racket
+Sports & Games|CHESS|Board game with kings, queens and knights
+Sports & Games|PUZZLE|Fit the pieces together to make a picture
+Sports & Games|KITE|Flies on a string in the wind
+Sports & Games|BICYCLE|Two wheels and two pedals
+Sports & Games|SKATES|Shoes with wheels or blades
+Sports & Games|MEDAL|Prize worn around the neck
+Sports & Games|TROPHY|Cup given to the winner
+Sports & Games|DOMINO|Tile with dots used in a matching game
+Sports & Games|MARATHON|Very long running race
+Sports & Games|SWIMMING|Moving through water with your arms and legs
+Sports & Games|DICE|Cubes with dots that you roll in games
+Jobs|DOCTOR|Helps sick people get better
+Jobs|PILOT|Flies an airplane
+Jobs|FARMER|Grows crops and raises animals
+Jobs|BAKER|Makes bread and cakes
+Jobs|DENTIST|Takes care of your teeth
+Jobs|TEACHER|Helps students learn
+Jobs|PLUMBER|Fixes pipes and leaks
+Jobs|ARTIST|Paints or draws pictures
+Jobs|LIBRARIAN|Looks after books that people borrow
+Jobs|MECHANIC|Repairs cars and engines
+Jobs|CHEF|Cooks meals in a restaurant
+Jobs|CARPENTER|Builds things out of wood
+Jobs|VET|A doctor for animals
+Music|PIANO|Instrument with black and white keys
+Music|GUITAR|Six strings that you strum
+Music|DRUM|Hit it with sticks to keep the beat
+Music|VIOLIN|Small string instrument played with a bow
+Music|TRUMPET|Brass horn with three valves
+Music|FLUTE|Silver pipe that you blow across
+Music|HARP|Tall frame of strings plucked with fingers
+Music|CHOIR|Group of people singing together
+Music|ECHO|Sound that bounces back to you
+Music|WHISTLE|High sound made by blowing
+Body|HEART|Pumps blood around your body
+Body|LUNGS|Fill with air when you breathe
+Body|ELBOW|Joint in the middle of your arm
+Body|KNEE|Joint in the middle of your leg
+Body|SKELETON|All the bones of the body together
+Body|EYEBROW|Hair just above your eye
+Body|TOOTH|Used for biting and chewing
+Body|THUMB|Your short, thick finger
+Body|BRAIN|Does all your thinking
+Body|ANKLE|Joint between your leg and your foot
+Time & Weather|CALENDAR|Shows the days, weeks and months
+Time & Weather|MIDNIGHT|Twelve o'clock at night
+Time & Weather|SUNRISE|When the sun comes up
+Time & Weather|AUTUMN|Season when the leaves fall
+Time & Weather|WINTER|The coldest season of the year
+Time & Weather|BIRTHDAY|The day you celebrate being born
+Time & Weather|WEEKEND|Saturday and Sunday
+Time & Weather|BREEZE|A light, gentle wind
+Time & Weather|PUDDLE|Small pool of water after rain
+Time & Weather|FOG|A cloud close to the ground
+Travel|SUITCASE|Bag for packing clothes for a trip
+Travel|PASSPORT|Booklet you need to travel to another country
+Travel|AIRPORT|Where planes take off and land
+Travel|TICKET|Paper that lets you ride or get in
+Travel|MAP|Drawing that shows the way
+Travel|COMPASS|Its needle always points north
+Travel|HOTEL|Place to sleep when you are away from home
+Travel|TRAIN|Runs on rails and pulls many cars
+Travel|SUBMARINE|Boat that travels under the water
+Travel|LIGHTHOUSE|Tower with a light that guides ships
+Travel|BRIDGE|Crosses over a river or a road
+Travel|TUNNEL|Passage through a mountain or under the ground
+School|PENCIL|Writes in gray and often has an eraser
+School|ERASER|Rubs out pencil mistakes
+School|RULER|Straight edge for measuring
+School|ALPHABET|The letters from A to Z
+School|SCISSORS|Two blades for cutting paper
+School|DICTIONARY|Book of words and what they mean
+School|GLOBE|Round model of the Earth
+School|HOMEWORK|Schoolwork you do at home
+School|CRAYON|Colorful wax stick for drawing
+School|BACKPACK|Bag carried on your shoulders
+Colors & Shapes|TRIANGLE|Shape with three sides
+Colors & Shapes|SQUARE|Shape with four equal sides
+Colors & Shapes|CIRCLE|A perfectly round shape
+Colors & Shapes|PURPLE|Mix of red and blue
+Colors & Shapes|ORANGE|A color and a fruit
+Colors & Shapes|GREEN|The color of grass
+Colors & Shapes|HEXAGON|Shape with six sides
+Colors & Shapes|DIAMOND|Sparkling gem, or a shape on playing cards
+Colors & Shapes|SILVER|Shiny gray metal and color
+Colors & Shapes|GOLD|Precious yellow metal`.trim().split("\n").map(l => { const [cat, w, clue] = l.split("|"); return { cat, w, clue }; });
+
+const BGS = [
+  { id: "midnight", name: "Midnight", cost: 0 },
+  { id: "ocean", name: "Ocean", cost: 100 },
+  { id: "sunset", name: "Sunset", cost: 150 },
+  { id: "forest", name: "Forest", cost: 200 },
+  { id: "berry", name: "Berry", cost: 250 },
+  { id: "stars", name: "Starry Night", cost: 300 },
+  { id: "paper", name: "Notebook", cost: 400 },
+];
+const FOUND_COLORS = ["#ff6b9a","#3ee0b4","#ffc93c","#6aa8ff","#c78bff","#ff9f5a","#5fd3f3","#a3e05a","#ff7b7b","#f78fd8"];
+const HINT_COST = 15;
+const COIN = '<svg class="coin" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#ffc93c" stroke="#d48a00" stroke-width="2"/><circle cx="10" cy="10" r="4.5" fill="none" stroke="#d48a00" stroke-width="1.6"/></svg>';
+
+// ---------- save ----------
+const SAVE = "wordfinder.v1";
+let S = { coins: 50, wsLevel: 1, wsBest: {}, ws: null, clueBest: {}, clueSolved: 0, bg: "midnight", owned: ["midnight"], sound: true };
+try { Object.assign(S, JSON.parse(localStorage.getItem(SAVE) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(SAVE, JSON.stringify(S)); } catch (e) {} };
+
+// ---------- helpers ----------
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(a, R = Math.random) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const FILL = "EEEEEAAAAIIIOOOTTTNNNSSSRRRLLHHDDCCUUMMPPGGBFYWKV";
+const fmt = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+function updateCoins() { document.querySelectorAll(".coins").forEach(e => e.innerHTML = COIN + S.coins); }
+function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1600); }
+
+// ---------- sound ----------
+let AC = null;
+function tone(freq, dur = .12, type = "sine", vol = .15, delay = 0) {
+  if (!S.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const t = AC.currentTime + delay, o = AC.createOscillator(), g = AC.createGain();
+    o.type = type; o.frequency.setValueAtTime(freq, t);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    o.connect(g).connect(AC.destination); o.start(t); o.stop(t + dur + .02);
+  } catch (e) {}
+}
+const sfx = {
+  tap: () => tone(660, .06, "triangle", .08),
+  good: () => { tone(523, .12, "triangle"); tone(659, .12, "triangle", .15, .09); tone(784, .2, "triangle", .15, .18); },
+  bad: () => tone(180, .18, "sawtooth", .07),
+  win: () => [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, .22, "triangle", .14, i * .1)),
+};
+
+// ---------- screens ----------
+let cur = "home";
+function show(id) {
+  document.querySelectorAll(".screen").forEach(s => s.classList.toggle("on", s.id === id));
+  cur = id; updateCoins();
+  if (id !== "ws") stopWsTimer();
+}
+function overlay(html, closable = true) { const o = $("#ov"); o.innerHTML = `<div class="card">${html}</div>`; o.classList.add("on"); o.dataset.closable = closable ? "1" : ""; }
+function closeOv() { $("#ov").classList.remove("on"); }
+const ovOpen = () => $("#ov").classList.contains("on");
+
+// Android back button (called from MainActivity). Returns true when handled.
+window.wfBack = function () {
+  if (ovOpen()) { if ($("#ov").dataset.closable) { closeOv(); if (cur === "cl") resumeClue(); } return true; }
+  if (cur === "home") return false;
+  goBack(); return true;
+};
+function goBack() {
+  if (cur === "ws") openLevels();
+  else if (cur === "cl") askQuitClue();
+  else if (cur === "wsl" || cur === "cls" || cur === "shop") home();
+}
+document.querySelectorAll(".back").forEach(b => b.onclick = () => { sfx.tap(); goBack(); });
+
+function applyBg() { document.body.className = "bg-" + S.bg; }
+function home() {
+  $("#wsSub").textContent = `Level ${S.wsLevel} · ${THEMES[(S.wsLevel - 1) % THEMES.length].name}`;
+  $("#sound").textContent = "Sound: " + (S.sound ? "on" : "off");
+  show("home");
+}
+$("#goWS").onclick = () => { sfx.tap(); openLevels(); };
+$("#goClue").onclick = () => { sfx.tap(); openClueSetup(); };
+$("#goShop").onclick = () => { sfx.tap(); openShop(); };
+$("#sound").onclick = () => { S.sound = !S.sound; save(); home(); sfx.tap(); };
+
+// ================= WORD SEARCH =================
+const DIRS = { E: [0, 1], S: [1, 0], SE: [1, 1], NE: [-1, 1], W: [0, -1], N: [-1, 0], NW: [-1, -1], SW: [1, -1] };
+function levelSpec(n) {
+  if (n <= 3) return { size: 8, count: 5, dirs: ["E", "S"], tip: "Words go across and down." };
+  if (n <= 8) return { size: 9, count: 6, dirs: ["E", "S", "SE"], tip: "Now words can go diagonally too." };
+  if (n <= 14) return { size: 10, count: 7, dirs: ["E", "S", "SE", "NE"], tip: "Diagonals can go up as well." };
+  if (n <= 22) return { size: 10, count: 8, dirs: ["E", "S", "SE", "NE", "W", "N"], tip: "Watch out: some words are backwards!" };
+  if (n <= 35) return { size: 11, count: 9, dirs: Object.keys(DIRS), tip: "Words can go in all eight directions." };
+  return { size: 12, count: 10, dirs: Object.keys(DIRS), tip: "Expert grid: all directions, ten words." };
+}
+function makeSearch(n) {
+  const spec = levelSpec(n), theme = THEMES[(n - 1) % THEMES.length], R = rng(n * 7919 + 13);
+  for (let attempt = 0; ; attempt++) {
+    const words = [];
+    for (const w of shuffle(theme.words.filter(w => w.length <= spec.size), R)) {
+      if (words.length >= spec.count) break;
+      const rev = [...w].reverse().join("");
+      if (words.some(o => o.includes(w) || w.includes(o) || o.includes(rev) || rev.includes(o))) continue;
+      words.push(w);
+    }
+    words.sort((a, b) => b.length - a.length);
+    const N = spec.size, grid = Array.from({ length: N }, () => Array(N).fill(""));
+    let ok = true;
+    for (const w of words) {
+      let placed = false;
+      for (let t = 0; t < 500 && !placed; t++) {
+        const d = DIRS[spec.dirs[Math.floor(R() * spec.dirs.length)]];
+        const r = Math.floor(R() * N), c = Math.floor(R() * N);
+        const er = r + d[0] * (w.length - 1), ec = c + d[1] * (w.length - 1);
+        if (er < 0 || er >= N || ec < 0 || ec >= N) continue;
+        let fit = true;
+        for (let i = 0; i < w.length; i++) { const ch = grid[r + d[0] * i][c + d[1] * i]; if (ch && ch !== w[i]) { fit = false; break; } }
+        if (!fit) continue;
+        for (let i = 0; i < w.length; i++) grid[r + d[0] * i][c + d[1] * i] = w[i];
+        placed = true;
+      }
+      if (!placed) { ok = false; break; }
+    }
+    if (!ok && attempt < 30) continue;
+    const pool = FILL + words.join("");
+    for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (!grid[r][c]) grid[r][c] = pool[Math.floor(R() * pool.length)];
+    return { n, size: N, grid, words: words.slice().sort(), theme: theme.name, tip: spec.tip };
+  }
+}
+
+let P = null, wsTimer = null, sel = null, tapStart = null;
+function openLevels() {
+  const n = S.wsLevel;
+  $("#wsCont").innerHTML = `<b>${S.ws && S.ws.level === n ? "Continue" : "Play"} level ${n}</b><small>${THEMES[(n - 1) % THEMES.length].name} · ${levelSpec(n).size}×${levelSpec(n).size} grid</small>`;
+  const done = Object.keys(S.wsBest).map(Number).sort((a, b) => a - b);
+  $("#lvHead").style.display = done.length ? "" : "none";
+  $("#lvGrid").innerHTML = done.map(l => `<button class="lv" data-l="${l}">${l}<small>${fmt(S.wsBest[l].time)}</small></button>`).join("");
+  show("wsl");
+}
+$("#wsCont").onclick = () => { sfx.tap(); startLevel(S.wsLevel); };
+$("#lvGrid").onclick = e => { const b = e.target.closest(".lv"); if (b) { sfx.tap(); startLevel(+b.dataset.l); } };
+
+function startLevel(n) {
+  P = makeSearch(n);
+  P.found = []; P.time = 0; P.hints = 0;
+  if (S.ws && S.ws.level === n) { P.found = S.ws.found || []; P.time = S.ws.time || 0; P.hints = S.ws.hints || 0; }
+  sel = null; tapStart = null;
+  $("#wsTitle").textContent = "Level " + n;
+  $("#wsTheme").textContent = P.theme;
+  show("ws");
+  drawBoard(); drawWords(); updateWsInfo();
+  if (!P.found.length && P.time === 0 && (n === 1 || levelSpec(n).tip !== levelSpec(n - 1).tip)) {
+    overlay(`<h2>Level ${n}</h2><p>${esc(P.tip)}</p><p>Drag your finger across the letters to mark a word. You can also tap the first letter, then the last.</p><div class="row"><button class="big" onclick="closeOv();startWsTimer()"><b>Let's go</b></button></div>`, false);
+  } else startWsTimer();
+}
+function startWsTimer() {
+  stopWsTimer();
+  wsTimer = setInterval(() => { if (document.hidden || ovOpen()) return; P.time++; updateWsInfo(); if (P.time % 5 === 0) saveWs(); }, 1000);
+}
+function stopWsTimer() { if (wsTimer) clearInterval(wsTimer); wsTimer = null; }
+function saveWs() { if (P && P.found.length < P.words.length) { S.ws = { level: P.n, found: P.found, time: P.time, hints: P.hints }; save(); } }
+function updateWsInfo() {
+  $("#wsCount").textContent = `${P.found.length} / ${P.words.length} found`;
+  $("#wsTime").textContent = fmt(P.time);
+  const h = $("#wsHint"); h.innerHTML = `Hint ${COIN}${HINT_COST}`; h.disabled = S.coins < HINT_COST;
+}
+const seg = (f, color, op) => `<path d="M${f.c0 + .5} ${f.r0 + .5}L${f.c1 + .5} ${f.r1 + .5}" stroke="${color}" stroke-opacity="${op}" stroke-width=".8" stroke-linecap="round" fill="none"/>`;
+function drawBoard() {
+  const N = P.size, b = $("#board");
+  b.setAttribute("viewBox", `-.15 -.15 ${N + .3} ${N + .3}`);
+  let s = `<rect x="-.15" y="-.15" width="${N + .3}" height="${N + .3}" rx=".5" fill="#f4f7ff"/><g id="foundG">${P.found.map(f => seg(f, f.color, .55)).join("")}</g><g id="hintG"></g><g id="selG"></g><g>`;
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) s += `<text x="${c + .5}" y="${r + .54}">${P.grid[r][c]}</text>`;
+  b.innerHTML = s + "</g>";
+}
+function drawWords() {
+  $("#wsWords").innerHTML = P.words.map(w => { const f = P.found.find(f => f.w === w); return `<span class="w${f ? " found" : ""}" ${f ? `style="background:${f.color}"` : ""}>${w}</span>`; }).join("");
+}
+function boardPos(e) {
+  const r = $("#board").getBoundingClientRect(), k = r.width / (P.size + .3);
+  return { x: (e.clientX - r.left) / k - .15, y: (e.clientY - r.top) / k - .15 };
+}
+function cellOf(p) { const N = P.size; return { r: Math.max(0, Math.min(N - 1, Math.floor(p.y))), c: Math.max(0, Math.min(N - 1, Math.floor(p.x))) }; }
+function selColor() { return FOUND_COLORS[P.found.length % FOUND_COLORS.length]; }
+function drawSel(color = selColor(), op = .5) { $("#selG").innerHTML = sel ? seg(sel, color, op) : (tapStart ? seg({ r0: tapStart.r, c0: tapStart.c, r1: tapStart.r, c1: tapStart.c }, selColor(), .5) : ""); }
+function lineTo(r0, c0, x, y) {
+  const dx = x - (c0 + .5), dy = y - (r0 + .5);
+  if (Math.hypot(dx, dy) < .5) return { r0, c0, r1: r0, c1: c0 };
+  const oct = Math.round(Math.atan2(dy, dx) / (Math.PI / 4));
+  const dr = Math.round(Math.sin(oct * Math.PI / 4)), dc = Math.round(Math.cos(oct * Math.PI / 4));
+  let len = Math.max(0, Math.round((dx * dc + dy * dr) / (dc * dc + dr * dr)));
+  const N = P.size;
+  while (len > 0 && (r0 + dr * len < 0 || r0 + dr * len >= N || c0 + dc * len < 0 || c0 + dc * len >= N)) len--;
+  return { r0, c0, r1: r0 + dr * len, c1: c0 + dc * len };
+}
+function inLine(a, b) { const dr = b.r - a.r, dc = b.c - a.c; return (dr || dc) && (dr === 0 || dc === 0 || Math.abs(dr) === Math.abs(dc)); }
+const board = $("#board");
+let dragging = false, moved = false;
+board.addEventListener("pointerdown", e => {
+  if (!P || P.done) return;
+  e.preventDefault(); board.setPointerCapture(e.pointerId);
+  const c = cellOf(boardPos(e));
+  dragging = true; moved = false;
+  if (tapStart && inLine(tapStart, c)) { sel = { r0: tapStart.r, c0: tapStart.c, r1: c.r, c1: c.c }; tapStart = null; moved = true; }
+  else sel = { r0: c.r, c0: c.c, r1: c.r, c1: c.c };
+  drawSel(); sfx.tap();
+});
+board.addEventListener("pointermove", e => {
+  if (!dragging || !sel) return;
+  const p = boardPos(e), s = lineTo(sel.r0, sel.c0, p.x, p.y);
+  if (s.r1 !== sel.r1 || s.c1 !== sel.c1) { sel = s; moved = true; drawSel(); }
+});
+function endDrag() {
+  if (!dragging) return; dragging = false;
+  if (!sel) return;
+  if (!moved && sel.r0 === sel.r1 && sel.c0 === sel.c1) {   // a tap: remember as start point
+    tapStart = (tapStart && tapStart.r === sel.r0 && tapStart.c === sel.c0) ? null : { r: sel.r0, c: sel.c0 };
+    sel = null; drawSel(); return;
+  }
+  tapStart = null; checkSel();
+}
+board.addEventListener("pointerup", endDrag);
+board.addEventListener("pointercancel", () => { dragging = false; sel = null; drawSel(); });
+
+function checkSel() {
+  const s = sel, dr = Math.sign(s.r1 - s.r0), dc = Math.sign(s.c1 - s.c0), len = Math.max(Math.abs(s.r1 - s.r0), Math.abs(s.c1 - s.c0)) + 1;
+  let str = ""; for (let i = 0; i < len; i++) str += P.grid[s.r0 + dr * i][s.c0 + dc * i];
+  const rev = [...str].reverse().join("");
+  const w = P.words.find(w => (w === str || w === rev) && !P.found.some(f => f.w === w));
+  if (w) {
+    const f = { w, ...s, color: selColor() };
+    P.found.push(f); sel = null; drawSel();
+    $("#foundG").insertAdjacentHTML("beforeend", seg(f, f.color, .55));
+    $("#hintG").innerHTML = "";
+    drawWords(); updateWsInfo();
+    if (P.found.length === P.words.length) winLevel(); else { sfx.good(); saveWs(); }
+  } else {
+    if (len > 1) sfx.bad();
+    drawSel("#ff4d6d", .45);
+    setTimeout(() => { if (!dragging) { sel = null; drawSel(); } }, 280);
+  }
+}
+$("#wsHint").onclick = () => {
+  if (S.coins < HINT_COST || !P || P.done) return;
+  const left = P.words.filter(w => !P.found.some(f => f.w === w));
+  if (!left.length) return;
+  const w = left[Math.floor(Math.random() * left.length)];
+  // find its first letter on the grid
+  const N = P.size;
+  outer: for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) for (const d of Object.values(DIRS)) {
+    let ok = true;
+    for (let i = 0; i < w.length; i++) { const rr = r + d[0] * i, cc = c + d[1] * i; if (rr < 0 || rr >= N || cc < 0 || cc >= N || P.grid[rr][cc] !== w[i]) { ok = false; break; } }
+    if (ok) {
+      S.coins -= HINT_COST; P.hints++; save(); updateCoins(); updateWsInfo(); sfx.tap();
+      $("#hintG").innerHTML = `<circle cx="${c + .5}" cy="${r + .5}" r=".46" fill="none" stroke="#ff9f1c" stroke-width=".1"><animate attributeName="r" values=".46;.34;.46" dur=".8s" repeatCount="indefinite"/></circle>`;
+      toast(`${w} starts at the circle`);
+      break outer;
+    }
+  }
+};
+function winLevel() {
+  P.done = true; stopWsTimer(); sfx.win();
+  const n = P.n, count = P.words.length;
+  const points = count * 100 + Math.max(0, count * 25 - P.time) * 10;
+  const coins = 10 + Math.min(20, Math.floor(n / 2)) + (P.hints ? 0 : 5);
+  const prev = S.wsBest[n];
+  const best = !prev || P.time < prev.time;
+  if (best) S.wsBest[n] = { time: P.time, points };
+  S.coins += coins; S.ws = null;
+  if (n === S.wsLevel) S.wsLevel++;
+  save(); updateCoins();
+  setTimeout(() => overlay(`<h2>Level complete!</h2><p>${esc(P.theme)} · ${count} words in ${fmt(P.time)}${best && prev ? " · new best time!" : ""}</p>
+    <p style="font-size:22px;color:#fff;margin:10px 0 0"><b>${points.toLocaleString()}</b> points</p>
+    <div class="prize">+${coins} ${COIN}</div>${P.hints ? "" : "<p>+5 coins for using no hints</p>"}
+    <div class="row"><button class="big plain" onclick="closeOv();openLevels()"><b>Levels</b></button><button class="big" onclick="closeOv();startLevel(${S.wsLevel > n ? n + 1 : S.wsLevel})"><b>Next level</b></button></div>`, false), 500);
+}
+
+// ================= CLUE WORDS =================
+const MODES = [
+  { id: "relaxed", name: "Relaxed", secs: 0, desc: "No timer. Solve at your own pace." },
+  { id: "t2", name: "2 minutes", secs: 120 },
+  { id: "t5", name: "5 minutes", secs: 300 },
+  { id: "t10", name: "10 minutes", secs: 600 },
+];
+let C = null, clueBag = [], clueTimer = null;
+function openClueSetup() {
+  $("#modes").innerHTML = MODES.map((m, i) => `<button class="mode${i ? "" : " first"}" data-m="${m.id}"><b>${m.name}</b><small>${m.secs ? (S.clueBest[m.id] ? "Best: " + S.clueBest[m.id].toLocaleString() : "Timed challenge") : m.desc + (S.clueSolved ? ` · ${S.clueSolved} solved` : "")}</small></button>`).join("");
+  show("cls");
+}
+$("#modes").onclick = e => { const b = e.target.closest(".mode"); if (b) { sfx.tap(); startClue(MODES.find(m => m.id === b.dataset.m)); } };
+function nextClueWord() {
+  if (!clueBag.length) clueBag = shuffle(CLUES);
+  return clueBag.pop();
+}
+function startClue(mode) {
+  C = { mode, score: 0, solved: 0, streak: 0, coinsWon: 0, left: mode.secs, paused: false };
+  $("#clTitle").textContent = mode.name;
+  show("cl"); newClue();
+  if (mode.secs) {
+    clearInterval(clueTimer);
+    let last = Date.now();
+    clueTimer = setInterval(() => {
+      const now = Date.now(), dt = (now - last) / 1000; last = now;
+      if (cur !== "cl" || C.paused || document.hidden || ovOpen()) return;
+      C.left -= dt; updateClueInfo();
+      if (C.left <= 0) endTimed();
+    }, 200);
+  }
+  updateClueInfo();
+}
+function newClue() {
+  const item = nextClueWord(), w = item.w;
+  const cells = Array(25).fill("");
+  const pos = shuffle([...Array(25).keys()]);
+  [...w].forEach((ch, i) => cells[pos[i]] = ch);
+  const extra = FILL + w + w;            // distractors look a lot like the answer's letters
+  for (let i = w.length; i < 25; i++) cells[pos[i]] = extra[Math.floor(Math.random() * extra.length)];
+  C.item = item; C.cells = cells; C.home = pos.slice(0, w.length); C.picked = []; C.hints = 0; C.busy = false;
+  $("#clCat").textContent = item.cat; $("#clClue").textContent = item.clue;
+  $("#cgrid").innerHTML = cells.map((ch, i) => `<button class="cell" data-i="${i}">${ch}</button>`).join("");
+  $("#slots").className = "slots";
+  drawClue();
+}
+function drawClue() {
+  const w = C.item.w;
+  $("#slots").innerHTML = [...w].map((_, i) => { const p = C.picked[i]; return `<span class="slot${p !== undefined ? " fill" : ""}">${p !== undefined ? C.cells[p] : ""}</span>`; }).join("");
+  document.querySelectorAll("#cgrid .cell").forEach(b => b.classList.toggle("used", C.picked.includes(+b.dataset.i)));
+  updateClueInfo();
+}
+function updateClueInfo() {
+  if (!C) return;
+  const m = C.mode;
+  if (m.secs) {
+    $("#clLeft").innerHTML = `Score <b>${C.score.toLocaleString()}</b>`;
+    $("#clMid").innerHTML = `Solved <b>${C.solved}</b>`;
+    const t = Math.max(0, Math.ceil(C.left));
+    $("#clRight").innerHTML = `<b class="timer${t <= 10 ? " low" : ""}">${fmt(t)}</b>`;
+    $("#clHint").innerHTML = "Hint";
+  } else {
+    $("#clLeft").innerHTML = `Solved <b>${C.solved}</b>`;
+    $("#clMid").innerHTML = `Streak <b>${C.streak}</b>`;
+    $("#clRight").innerHTML = "";
+    $("#clHint").innerHTML = "Hint";
+  }
+}
+$("#cgrid").onclick = e => {
+  const b = e.target.closest(".cell"); if (!b || C.busy) return;
+  const i = +b.dataset.i;
+  if (C.picked.includes(i) || C.picked.length >= C.item.w.length) return;
+  C.picked.push(i); sfx.tap(); drawClue();
+  if (C.picked.length === C.item.w.length) checkClue();
+};
+function spelled() { return C.picked.map(i => C.cells[i]).join(""); }
+function checkClue() {
+  C.busy = true;
+  const w = C.item.w, sl = $("#slots");
+  if (spelled() === w) {
+    sfx.good(); sl.className = "slots ok";
+    C.solved++; C.streak++; S.clueSolved++;
+    if (C.mode.secs) {
+      let pts = w.length * 10 + (C.hints ? 0 : 20) + Math.min(C.streak, 10) * 5;
+      for (let h = 0; h < C.hints; h++) pts = Math.floor(pts / 2);
+      C.score += pts; toast(`+${pts} points`);
+    } else {
+      const coins = C.hints ? 1 : 3; S.coins += coins; C.coinsWon += coins; updateCoins(); toast(`+${coins} coins`);
+    }
+    save(); updateClueInfo();
+    setTimeout(newClue, 750);
+  } else {
+    sfx.bad(); sl.className = "slots bad"; C.streak = 0; updateClueInfo();
+    setTimeout(() => { sl.className = "slots"; C.picked = []; C.busy = false; drawClue(); }, 600);
+  }
+}
+$("#clErase").onclick = () => { if (C.busy || !C.picked.length) return; C.picked.pop(); sfx.tap(); drawClue(); };
+$("#clReset").onclick = () => { if (C.busy || !C.picked.length) return; C.picked = []; sfx.tap(); drawClue(); };
+$("#clHint").onclick = () => {
+  if (C.busy) return;
+  const w = C.item.w;
+  let k = 0; while (k < C.picked.length && C.cells[C.picked[k]] === w[k]) k++;
+  C.picked = C.picked.slice(0, k);
+  if (k >= w.length) return;
+  // prefer the cell the letter was placed in, else any free cell with that letter
+  let i = C.home[k];
+  if (C.picked.includes(i)) i = C.cells.findIndex((ch, j) => ch === w[k] && !C.picked.includes(j));
+  C.picked.push(i); C.hints++; sfx.tap(); drawClue();
+  const b = document.querySelector(`#cgrid .cell[data-i="${i}"]`); b.classList.remove("hint"); void b.offsetWidth; b.classList.add("hint");
+  if (C.picked.length === w.length) checkClue();
+};
+$("#clSkip").onclick = () => {
+  if (C.busy) return;
+  C.busy = true; C.streak = 0;
+  const w = C.item.w;
+  $("#slots").innerHTML = [...w].map(ch => `<span class="slot">${ch}</span>`).join(""); $("#slots").className = "slots shown";
+  updateClueInfo();
+  setTimeout(newClue, 1300);
+};
+function askQuitClue() {
+  if (!C) return openClueSetup();
+  if (!C.mode.secs) { clearInterval(clueTimer); C = null; return openClueSetup(); }
+  C.paused = true;
+  overlay(`<h2>Quit this round?</h2><p>Your score of ${C.score.toLocaleString()} won't be saved.</p><div class="row"><button class="big plain" onclick="clearInterval(clueTimer);C=null;closeOv();openClueSetup()"><b>Quit</b></button><button class="big" onclick="closeOv();resumeClue()"><b>Keep playing</b></button></div>`);
+}
+function resumeClue() { if (C) C.paused = false; }
+function endTimed() {
+  clearInterval(clueTimer); C.busy = true; sfx.win();
+  const id = C.mode.id, prev = S.clueBest[id] || 0, best = C.score > prev;
+  if (best) S.clueBest[id] = C.score;
+  const coins = Math.floor(C.score / 20); S.coins += coins; save(); updateCoins();
+  const m = C.mode;
+  overlay(`<h2>Time's up!</h2><p>${C.solved} word${C.solved === 1 ? "" : "s"} solved</p>
+    <p style="font-size:22px;color:#fff;margin:10px 0 0"><b>${C.score.toLocaleString()}</b> points</p>
+    <p>${best ? (prev ? "New high score!" : "Your first high score!") : "Best: " + prev.toLocaleString()}</p>
+    <div class="prize">+${coins} ${COIN}</div>
+    <div class="row"><button class="big plain" onclick="closeOv();C=null;openClueSetup()"><b>Done</b></button><button class="big" onclick="closeOv();startClue(MODES.find(x=>x.id==='${id}'))"><b>Play again</b></button></div>`, false);
+}
+
+// ================= BACKGROUNDS =================
+function openShop() {
+  $("#shopGrid").innerHTML = BGS.map(b => {
+    const own = S.owned.includes(b.id);
+    return `<button class="bgi${S.bg === b.id ? " on" : ""}" data-b="${b.id}"><div class="sw bg-${b.id}"></div><div class="n">${esc(b.name)} · ${S.bg === b.id ? "In use" : own ? "Use" : COIN + b.cost}</div></button>`;
+  }).join("");
+  show("shop");
+}
+$("#shopGrid").onclick = e => {
+  const b = e.target.closest(".bgi"); if (!b) return;
+  const bg = BGS.find(x => x.id === b.dataset.b);
+  if (!S.owned.includes(bg.id)) {
+    if (S.coins < bg.cost) { sfx.bad(); toast(`You need ${bg.cost - S.coins} more coins`); return; }
+    S.coins -= bg.cost; S.owned.push(bg.id); sfx.win(); toast(`${bg.name} unlocked!`);
+  } else sfx.tap();
+  S.bg = bg.id; save(); applyBg(); openShop();
+};
+
+document.addEventListener("visibilitychange", () => { if (document.hidden && cur === "ws") saveWs(); });
+applyBg(); home();
+</script>
+</body>
+</html>
