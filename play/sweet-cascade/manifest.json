@@ -1,5 +1,5 @@
 {
- "content": 3,
+ "content": 4,
  "minApp": 3,
  "files": [
   {
@@ -19,13 +19,13 @@
   },
   {
    "path": "index.html",
-   "size": 74058,
-   "sha256": "3f24bb497834aa70b1604f633f5ecf4c25115a1e679a151cb538303db8eb2bc3"
+   "size": 74294,
+   "sha256": "3b14381c67335956e86479c2aac174cdbd0032dba3ce393bef1494f282f709b6"
   },
   {
    "path": "version.json",
    "size": 30,
-   "sha256": "fe0f1aaf524436f35348f954db8c24b1b24c6b8e1fe4ff755fd245083900fbce"
+   "sha256": "224692e061de7ec0ddd6f57599ace3825ad58046f753879e2146da648b3c78a2"
   }
  ]
 }

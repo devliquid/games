@@ -653,16 +653,18 @@ function winLevel(){
   let gold=(first?2:0)+newStars;S.gold+=gold;if(n===S.unlocked&&n<NLEV)S.unlocked=n+1;
   qp('win',1);qp('stars',st);save();sfx.win();
   HUB.submit('stars',totalStars());HUB.submit('points',totalPoints());
-  setTimeout(()=>modal({title:'Level '+n+' complete!',html:`<div class="stars3">${[1,2,3].map(i=>i<=st?STAR:STAR0).join('')}</div><p style="font-size:24px;color:#fff;font-weight:700">${fin.toLocaleString()}</p>${gold?`<p>+${gold} sugar coins</p>`:''}`,
-    buttons:[{label:'Map',cls:'ghost',fn:()=>goMap(true)},{label:'Next',cls:'mint',fn:()=>{goMap(true);if(n<NLEV)setTimeout(()=>levelModal(n+1),350)}}]}),700);
+  const g0=G;setTimeout(()=>{if(G!==g0)return;G.ended=true;modal({title:'Level '+n+' complete!',html:`<div class="stars3">${[1,2,3].map(i=>i<=st?STAR:STAR0).join('')}</div><p style="font-size:24px;color:#fff;font-weight:700">${fin.toLocaleString()}</p>${gold?`<p>+${gold} sugar coins</p>`:''}`,
+    buttons:[{label:'Map',cls:'ghost',fn:()=>goMap(true)},{label:'Next',cls:'mint',fn:()=>{goMap(true);if(n<NLEV)setTimeout(()=>levelModal(n+1),350)}}],close:false})},700);
 }
 function outOfMoves(){
   modal({title:'Out of moves',html:`<p>${goalText()}</p><p>Keep going with 5 extra moves?</p>`,buttons:[
     {label:'Give up',cls:'ghost',fn:failLevel},{label:`+5 moves · 9 ${GOLD.replace('<svg','<svg width="20" height="20" style="vertical-align:-4px"')}`,cls:'gold',fn:()=>{if(S.gold<9){toast('Not enough sugar coins');return outOfMoves()}S.gold-=9;save();G.moves+=5;updateHUD();closeModal()}}],close:false})}
 function goalText(){const g=G.L.goals,a=[];if(g.jelly)a.push(jellyLeft()+' frosting left');if(g.ing)a.push((g.ing-G.ingDone)+' cherries left');if(g.collect)for(const k in g.collect){const l=g.collect[k]-(G.collected[k]||0);if(l>0)a.push(l+' '+CNAME[k]+' left')}if(g.score&&G.score<g.score)a.push((g.score-G.score).toLocaleString()+' points short');return a.join(' · ')}
-function failLevel(){const n=G.n;G.over=true;loseLife();
+function failLevel(){const n=G.n;G.over=true;G.ended=true;loseLife();
   modal({title:'Level failed',html:`<p>You lost a life.</p><p style="font-size:22px;color:#fff">${HEART.replace('<svg','<svg width="26" height="26" style="vertical-align:-5px"')} ${S.lives} left</p>`,buttons:[{label:'Map',cls:'ghost',fn:()=>goMap()},{label:'Retry',fn:()=>{goMap();setTimeout(()=>levelModal(n),300)}}],close:false})}
-function pauseMenu(){if(!G||G.over)return;
+function pauseMenu(){if(!G)return;
+  // a finished level with no card showing would leave a locked board: go to the map instead
+  if(G.over){if(G.ended&&!$('#modal').classList.contains('on'))goMap(true);return}
   modal({title:'Paused',html:`<p>Level ${G.n}</p><p>${goalText()||'All goals done!'}</p>`,buttons:[{label:'Quit level',cls:'ghost',fn:()=>{if(G.movesMade>0){modal({title:'Quit level?',html:'<p>You will lose a life.</p>',buttons:[{label:'Stay',cls:'mint',fn:closeModal},{label:'Quit',fn:()=>{loseLife();goMap()}}]})}else goMap()}},{label:'Resume',cls:'mint',fn:closeModal}]})}
 $('#bPause').addEventListener('click',pauseMenu);
 
