@@ -1,6 +1,6 @@
 {
- "content": 2,
- "minApp": 2,
+ "content": 3,
+ "minApp": 3,
  "files": [
   {
    "path": "fonts/Fredoka.ttf",
@@ -14,8 +14,8 @@
   },
   {
    "path": "hub.js",
-   "size": 17361,
-   "sha256": "366fc0a5523a7b479debd7ef6e54692fbd7e7e32438a97eddd2e2cb7e5feaad3"
+   "size": 17709,
+   "sha256": "cc45ca46eb1d29f85af86da51c9f6cc579d56c9c38d008881405a438a63f9b36"
   },
   {
    "path": "index.html",
@@ -30,7 +30,7 @@
   {
    "path": "version.json",
    "size": 30,
-   "sha256": "e986d627fc75cfab27d4c2e2d40c880f6bb4625e43ded17a15a6a8be87227586"
+   "sha256": "fe0f1aaf524436f35348f954db8c24b1b24c6b8e1fe4ff755fd245083900fbce"
   }
  ]
 }

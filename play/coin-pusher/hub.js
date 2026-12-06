@@ -51,6 +51,7 @@
 .hub-list span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hub-list em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
 .hub-foot{margin-top:12px;font-size:14px;color:#8a819c}
+.hub-ver{margin-top:6px;font-size:11px;color:#b4adc4}
 .hub-foot a{color:var(--hub-ink);font-weight:600;cursor:pointer;text-decoration:underline}
 .hub-banner{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 8px);transform:translateX(-50%);z-index:8500;display:flex;align-items:center;gap:8px;max-width:94vw;padding:8px 8px 8px 14px;border-radius:16px;background:#fffdf8;color:#2b2340;box-shadow:0 8px 24px #0007;font:600 15px Fredoka,system-ui,sans-serif;animation:hubpop .25s}
 .hub-banner button{border:0;border-radius:11px;padding:7px 12px;font:700 15px Fredoka,system-ui,sans-serif;background:var(--hub);color:var(--hub-on);cursor:pointer}
@@ -174,6 +175,7 @@
         ${list.rows.length ? `<ol class="hub-list">${list.rows.map((r, i) => `<li class="${r.me ? "me" : ""}"><b>${medal(i)}</b><span>${esc(r.name)}</span><em>${fmt(r.score)}</em></li>`).join("")}</ol>` : `<p>No scores yet${view.week ? " this week" : ""}. Be the first!</p>`}
         ${list.mine ? `<ol class="hub-list"><li class="me"><b>${list.mine.rank}</b><span>${esc(st.player.name)}</span><em>${fmt(list.mine.score)}</em></li></ol>` : ""}
         <div class="hub-foot">${st.player ? `Playing as <b>${esc(st.player.name)}</b> · <a id="hubSwitch">switch</a>` : `<a id="hubJoin">Join the scoreboard</a> to get your name up here`}</div>
+        ${A ? `<div class="hub-ver">Version ${esc(HUB.version())}</div>` : ""}
         <button class="hub-btn" id="hubClose">Close</button>`;
       card.querySelectorAll("[data-b]").forEach(x => x.onclick = () => { view.board = x.dataset.b; draw(); });
       card.querySelectorAll("[data-w]").forEach(x => x.onclick = () => { view.week = x.dataset.w === "1"; draw(); });
@@ -245,5 +247,7 @@
     back() { if (root) { close(); return true; } return false; },
     get player() { return st.player ? st.player.name : null; },
     updateReady, toast,
+    // "1.2 · files 4" in the app, "web" in the browser: handy for "which version do you have?"
+    version() { return A && A.appVersion ? A.appVersion() + (A.content ? " · files " + A.content() : "") : "web"; },
   };
 })();
