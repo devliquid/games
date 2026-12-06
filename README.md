@@ -1,7 +1,7 @@
 # Free Games
 
 Free games for friends and family: download for Android, or play in the browser.
-No ads, no purchases, no accounts.
+No ads, no purchases, no sign-up. Each game has online scoreboards.
 
 **Page:** https://devliquid.github.io/games/
 
@@ -16,12 +16,35 @@ For a new version of a game that's already listed, only `-Id`, `-Version` and `-
 (add `-WebDir` to update the browser copy). The APK must be signed with the same release key and
 have a higher versionCode, or phones won't install it over the old one.
 
+## Updating a game's files without a new APK
+
+Raise `content` in the game's `assets/version.json`, then:
+
+```powershell
+.add-game.ps1 -Id star-stacker -WebDir <the game's assets folder>
+```
+
+Phones that have the app download the changed files in the background (checked against
+`play/<id>/manifest.json`) and use them from the next start, or right away when the player
+taps **Restart** on the banner. Progress is kept. A change that needs new Android code (Kotlin,
+permissions) still needs a new APK: raise `versionCode` and `minApp` in `version.json`
+to that versionCode, and the older apps show an **Update** button instead.
+
+## Scoreboards and the app shell
+
+- `shared/hub.js` — the scoreboard (nickname + 4-digit PIN, the same in every game), and the
+  update banners. Every game loads it from its assets.
+- `shared/android/` — `MainActivity.kt` and `WebUpdater.kt` templates for the games.
+- `node shared/apply-shell.js [id]` — puts those into the games' Android projects and copies hub.js.
+- The scores are kept by a Cloudflare Worker in `C:UsersDevliquidgames-scores` (its README
+  says how to remove a player). A new game needs its boards added there in `src/games.js`.
+
 ## Layout
 
-- `index.html` — the page; it lists what's in `games.json`
+- `index.html` — the page; it lists what's in `games.json` and shows the scoreboards
 - `icons/` — one SVG per game
 - `qr/` — one QR code per game for its APK download link, made by `tools/qr.js` (npm packages
   `qrcode` and `jsqr`; `tools/node_modules` isn't committed, and `add-game.ps1` reinstalls it if missing)
-- `play/<id>/` — browser version of a game, when it has one
+- `play/<id>/` — browser version of a game, and `manifest.json`, the file list the apps update from
 - APK files are not in this repo: they are attached to GitHub Releases (tag `<id>-v<version>`)
 - `fonts/` — Fredoka, SIL Open Font License (`fonts/OFL.txt`)
