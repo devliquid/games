@@ -48,6 +48,7 @@ body{font-family:Fredoka,"Trebuchet MS",system-ui,sans-serif;color:#fff;display:
 </div>
 
 <script src="engine.js"></script>
+<script src="hub.js"></script>
 <script>
 "use strict";
 const E = ENGINE, $ = s => document.querySelector(s);
@@ -168,14 +169,14 @@ function finish() {
   state = "over"; S.game = null;
   let html;
   if (G.mode === "rally") {
-    const best = G.score[0] > S.bestSolo; S.bestSolo = Math.max(S.bestSolo, G.score[0]); save();
+    const best = G.score[0] > S.bestSolo; S.bestSolo = Math.max(S.bestSolo, G.score[0]); save(); HUB.submit("rally", G.score[0]);
     (best ? sfx.win : sfx.lose)();
     html = `<h2>Rally over</h2><div class="big">${G.score[0]}</div><p class="muted">hits in a row</p>
       <p class="muted" style="color:#f0604f !important;font-weight:600;font-size:16px !important">${best ? "New best!" : "Best: " + S.bestSolo}</p>`;
   } else {
     S.bestRally = Math.max(S.bestRally, G.longest);
     const youWin = G.winner === 0;
-    if (G.mode === "cpu") { (youWin ? S.wins : S.losses)[G.level]++; }
+    if (G.mode === "cpu") { (youWin ? S.wins : S.losses)[G.level]++; if (youWin) HUB.submit("wins", totalWins()); }
     save(); (G.mode === "two" || youWin ? sfx.win : sfx.lose)();
     if (G.mode === "two" || youWin) for (let i = 0; i < 60; i++) sparks.push({ x: Math.random() * E.W, y: -2, vx: (Math.random() - .5) * 20, vy: 20 + Math.random() * 40, t: 0, life: 2.5, c: ["#ffd166", "#ff7aa6", "#7ad7ff", "#8fdc63"][i % 4], r: .8 });
     const title = G.mode === "cpu" ? (youWin ? "You win!" : "CPU wins") : (G.winner === 0 ? "Bottom wins!" : "Top wins!");
@@ -183,7 +184,7 @@ function finish() {
       <p class="muted">${MODES[G.mode]}${G.mode === "cpu" ? " · " + LEVEL_NAMES[G.level] : ""} · longest rally ${G.longest}</p>
       ${G.mode === "cpu" ? `<p class="muted">Wins on ${LEVEL_NAMES[G.level]}: ${S.wins[G.level]} · losses: ${S.losses[G.level]}</p>` : ""}`;
   }
-  show(html + `<button class="btn" onclick="newGame()">Play again</button><button class="btn dim" onclick="menu()">Menu</button>`);
+  show(html + `<button class="btn" onclick="newGame()">Play again</button>${G.mode !== "two" ? `<button class="btn alt" onclick="HUB.open('${G.mode === "rally" ? "rally" : "wins"}')">Scoreboard</button>` : ""}<button class="btn dim" onclick="menu()">Menu</button>`);
 }
 
 // ---------- overlays ----------
@@ -193,16 +194,18 @@ function opts(key, names, num) { return `<div class="lv">${Object.keys(names).ma
 function menu() {
   state = "menu";
   const cont = S.game ? `<button class="btn alt" onclick="cont()">Continue match</button>` : "";
-  const totalW = Object.values(S.wins).reduce((a, b) => a + b, 0);
+  const totalW = totalWins();
   show(`<h1>Beach Rally</h1><p class="muted">Knock the beach ball past the other surfboard!</p>
     ${cont}<button class="btn" onclick="newGame()">${S.game ? "New match" : "Play"}</button>
     <p class="lab">MODE</p>${opts("mode", MODES)}
     ${S.mode === "cpu" ? `<p class="lab">COMPUTER</p>${opts("level", LEVEL_NAMES)}` : ""}
     ${S.mode !== "rally" ? `<p class="lab">FIRST TO</p>${opts("target", { 5: "5", 7: "7", 11: "11" }, true)}
     <button class="btn dim" onclick="S.toys=!S.toys;save();menu()">Beach toys: ${S.toys ? "on" : "off"}</button>` : ""}
+    <button class="btn alt" onclick="HUB.open()">Online scoreboard</button>
     <button class="btn dim" onclick="help()">How to play</button>
     <p class="muted" style="margin-top:10px">${S.mode === "rally" ? "Best solo rally: " + S.bestSolo : `Wins vs computer: ${totalW} · longest rally: ${S.bestRally}`}</p>`);
 }
+function totalWins() { return Object.values(S.wins).reduce((a, b) => a + b, 0); }
 function cont() { restore(S.game); S.game = null; save(); state = "play"; closeOv(); updateTop(); }
 function help() {
   show(`<h2>How to play</h2><ul>
@@ -388,6 +391,8 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 resize(); updateTop();
+HUB.init({ game: "beach-rally", accent: "#f0604f" });
+HUB.sync({ rally: S.bestSolo, wins: totalWins() });
 if (!S.help) { S.help = true; save(); help(); } else menu();
 document.fonts && document.fonts.ready.then(() => resize());
 requestAnimationFrame(frame);
