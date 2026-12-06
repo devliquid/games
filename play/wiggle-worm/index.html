@@ -63,6 +63,7 @@ td:nth-child(2){text-align:right;font-weight:700;color:#3b2a14;padding-right:10p
 </div>
 
 <script src="engine.js"></script>
+<script src="hub.js"></script>
 <script>
 "use strict";
 const E = ENGINE, $ = s => document.querySelector(s);
@@ -219,11 +220,12 @@ function gameOver() {
   const entry = { score: G.score, mode: G.mode, speed: G.speed, len: G.snake.length, level: G.level, date: new Date().toISOString().slice(0, 10) };
   S.best.push(entry); S.best.sort((a, b) => b.score - a.score); S.best = S.best.slice(0, 15);
   const same = S.best.filter(b => b.mode === G.mode), rank = same.indexOf(entry); save();
+  HUB.submit(G.mode, G.score);
   const why = G.won ? "You filled the whole garden!" : { wall: "Bonk! Ran into the hedge.", rock: "Bonk! Ran into a rock.", self: "Oops! Bit your own tail." }[G.cause] || "";
   show(`<h2>${G.won ? "Amazing!" : "Game over"}</h2><p class="muted">${why}</p><div class="big">${G.score.toLocaleString()}</div>
     <p class="muted">${MODES[G.mode]} · ${SPEED_NAMES[G.speed]} · length ${G.snake.length}${G.mode === "maze" ? " · garden " + G.level : ""}</p>
     <p class="muted" style="color:#e8578a !important;font-size:16px !important;font-weight:600">${rank === 0 ? "New best for " + MODES[G.mode] + "!" : rank > 0 ? "Your #" + (rank + 1) + " in " + MODES[G.mode] : "Best in " + MODES[G.mode] + ": " + (same[0] ? same[0].score.toLocaleString() : 0)}</p>
-    <button class="btn" onclick="newGame()">Play again</button><button class="btn dim" onclick="menu()">Menu</button>`);
+    <button class="btn" onclick="newGame()">Play again</button><button class="btn alt" onclick="HUB.open('${G.mode}')">Scoreboard</button><button class="btn dim" onclick="menu()">Menu</button>`);
 }
 
 // ---------- overlays ----------
@@ -238,7 +240,8 @@ function menu() {
     <p class="lab">GARDEN</p>${opts("mode", MODES)}
     <p class="lab">SPEED</p>${opts("speed", SPEED_NAMES)}
     <p class="lab">WORM</p><div class="lv">${Object.keys(WORMS).map(k => `<button class="${S.worm === k ? "on" : ""}" onclick="S.worm='${k}';save();menu()" aria-label="${k}"><span class="sw" style="background:${WORMS[k][0]}"></span></button>`).join("")}</div>
-    <button class="btn dim" onclick="scores()">High scores</button>
+    <button class="btn alt" onclick="HUB.open(S.mode)">Online scoreboard</button>
+    <button class="btn dim" onclick="scores()">My high scores</button>
     <button class="btn dim" onclick="help()">How to play</button>
     <button class="btn dim" onclick="S.pad=!S.pad;save();updateTop();menu()">Arrow buttons: ${S.pad ? "on" : "off"}</button>`);
 }
@@ -471,6 +474,8 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 resize(); updateTop();
+HUB.init({ game: "wiggle-worm", accent: "#e8578a" });
+HUB.sync(Object.fromEntries(Object.keys(MODES).map(m => [m, Math.max(0, ...S.best.filter(b => b.mode === m).map(b => b.score))])));
 if (!S.help) { S.help = true; save(); help(); } else menu();
 document.fonts && document.fonts.ready.then(() => resize());
 requestAnimationFrame(frame);
