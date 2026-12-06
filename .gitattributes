@@ -1,0 +1,2 @@
+# the apps check these files against the SHA-256 in manifest.json: keep their bytes exactly
+play/** -text
