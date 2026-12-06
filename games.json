@@ -1,35 +1,30 @@
 [
-    {
-        "id":  "word-finder",
-        "name":  "Word Finder",
-        "tagline":  "Word search and clue puzzles",
-        "description":  "Two games in one. Word Search: drag across the grid to find themed words hidden across, down, diagonally and backwards. Clue Words: read a clue and tap letters to spell the answer, relaxed or against the clock. Earn coins to unlock backgrounds. Works offline, no ads, no purchases.",
-        "version":  "1.0",
-        "android":  "8.0",
-        "apk":  "https://github.com/devliquid/games/releases/download/word-finder-v1.0/WordFinder-1.0.apk",
-        "apkSize":  "1.7 MB",
-        "play":  "play/word-finder/",
-        "icon":  "icons/word-finder.svg",
-        "qr":  "qr/word-finder.svg",
-        "added":  "2026-12-06"
-    },
-    {
-        "value":  [
-                      {
-                          "id":  "sweet-cascade",
-                          "name":  "Sweet Cascade",
-                          "tagline":  "A colorful match-3 puzzle adventure",
-                          "description":  "Swap candies, set off cascades and make Zappers, Poppers, Rainbow Drops and Hummingbirds. 60 levels across 4 episodes, daily rewards and quests. Works offline, no ads, no purchases.",
-                          "version":  "1.0",
-                          "android":  "8.0",
-                          "apk":  "https://github.com/devliquid/games/releases/download/sweet-cascade-v1.0/SweetCascade-1.0.apk",
-                          "apkSize":  "1.7 MB",
-                          "play":  "play/sweet-cascade/",
-                          "icon":  "icons/sweet-cascade.svg",
-                          "qr":  "qr/sweet-cascade.svg",
-                          "added":  "2026-12-06"
-                      }
-                  ],
-        "Count":  1
-    }
+  {
+    "id": "word-finder",
+    "name": "Word Finder",
+    "tagline": "Word search and clue puzzles",
+    "description": "Two games in one. Word Search: drag across the grid to find themed words hidden across, down, diagonally and backwards. Clue Words: read a clue and tap letters to spell the answer, relaxed or against the clock. Earn coins to unlock backgrounds. Works offline, no ads, no purchases.",
+    "version": "1.0",
+    "android": "8.0",
+    "apk": "https://github.com/devliquid/games/releases/download/word-finder-v1.0/WordFinder-1.0.apk",
+    "apkSize": "1.7 MB",
+    "play": "play/word-finder/",
+    "icon": "icons/word-finder.svg",
+    "qr": "qr/word-finder.svg",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "sweet-cascade",
+    "name": "Sweet Cascade",
+    "tagline": "A colorful match-3 puzzle adventure",
+    "description": "Swap candies, set off cascades and make Zappers, Poppers, Rainbow Drops and Hummingbirds. 60 levels across 4 episodes, daily rewards and quests. Works offline, no ads, no purchases.",
+    "version": "1.0",
+    "android": "8.0",
+    "apk": "https://github.com/devliquid/games/releases/download/sweet-cascade-v1.0/SweetCascade-1.0.apk",
+    "apkSize": "1.7 MB",
+    "play": "play/sweet-cascade/",
+    "icon": "icons/sweet-cascade.svg",
+    "qr": "qr/sweet-cascade.svg",
+    "added": "2026-12-06"
+  }
 ]

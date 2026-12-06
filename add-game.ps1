@@ -30,7 +30,8 @@ if ($Id -notmatch '^[a-z0-9-]+$') { throw "Id must be lowercase letters, numbers
 if (-not (Test-Path $Apk)) { throw "APK not found: $Apk" }
 
 $jsonPath = Join-Path $site 'games.json'
-$games = @(Get-Content $jsonPath -Raw -Encoding UTF8 | ConvertFrom-Json)
+# Windows PowerShell 5.1 hands back a JSON array as one object; ForEach-Object unrolls it into the games
+$games = @((Get-Content $jsonPath -Raw -Encoding UTF8 | ConvertFrom-Json) | ForEach-Object { $_ })
 $old = $games | Where-Object id -eq $Id
 if (-not $old -and (-not $Name -or -not $Tagline -or -not $Description -or -not $Icon)) {
   throw "New game: -Name, -Tagline, -Description and -Icon are required."
