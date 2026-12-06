@@ -1,5 +1,5 @@
 {
- "content": 4,
+ "content": 5,
  "minApp": 3,
  "files": [
   {
@@ -30,7 +30,7 @@
   {
    "path": "version.json",
    "size": 30,
-   "sha256": "224692e061de7ec0ddd6f57599ace3825ad58046f753879e2146da648b3c78a2"
+   "sha256": "9752dc56a1c18712a92fa05abd266e7c4061e663eca85bfc177884a12b684ff1"
   }
  ]
 }
