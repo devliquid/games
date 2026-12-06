@@ -103,6 +103,7 @@ h3{margin:8px 0 0;font-size:18px;color:var(--mute);font-weight:500}
   <p class="sub">Find hidden words. Solve word clues.</p>
   <button class="big" id="goWS"><b>Word Search</b><small id="wsSub"></small></button>
   <button class="big alt" id="goClue"><b>Clue Words</b><small>Spell the hidden word from a clue</small></button>
+  <button class="big plain" id="goScores"><b>Scoreboard</b><small>See how you rank with everyone</small></button>
   <button class="big plain" id="goShop"><b>Backgrounds</b><small>Spend your coins on new looks</small></button>
   <button class="link" id="sound"></button>
 </div></div>
@@ -150,6 +151,7 @@ h3{margin:8px 0 0;font-size:18px;color:var(--mute);font-weight:500}
 
 <div id="ov"></div>
 
+<script src="hub.js"></script>
 <script>
 "use strict";
 // ---------- word data (all written for this game) ----------
@@ -431,6 +433,7 @@ function home() {
 $("#goWS").onclick = () => { sfx.tap(); openLevels(); };
 $("#goClue").onclick = () => { sfx.tap(); openClueSetup(); };
 $("#goShop").onclick = () => { sfx.tap(); openShop(); };
+$("#goScores").onclick = () => { sfx.tap(); HUB.open(); };
 $("#sound").onclick = () => { S.sound = !S.sound; save(); home(); sfx.tap(); };
 
 // ================= WORD SEARCH =================
@@ -617,7 +620,7 @@ function winLevel() {
   if (best) S.wsBest[n] = { time: P.time, points };
   S.coins += coins; S.ws = null;
   if (n === S.wsLevel) S.wsLevel++;
-  save(); updateCoins();
+  save(); updateCoins(); HUB.submit("levels", S.wsLevel - 1);
   setTimeout(() => overlay(`<h2>Level complete!</h2><p>${esc(P.theme)} · ${count} words in ${fmt(P.time)}${best && prev ? " · new best time!" : ""}</p>
     <p style="font-size:22px;color:#fff;margin:10px 0 0"><b>${points.toLocaleString()}</b> points</p>
     <div class="prize">+${coins} ${COIN}</div>${P.hints ? "" : "<p>+5 coins for using no hints</p>"}
@@ -750,16 +753,19 @@ function askQuitClue() {
   overlay(`<h2>Quit this round?</h2><p>Your score of ${C.score.toLocaleString()} won't be saved.</p><div class="row"><button class="big plain" onclick="clearInterval(clueTimer);C=null;closeOv();openClueSetup()"><b>Quit</b></button><button class="big" onclick="closeOv();resumeClue()"><b>Keep playing</b></button></div>`);
 }
 function resumeClue() { if (C) C.paused = false; }
+const clueBoard = id => "clue-" + id.slice(1);   // t2 → clue-2
 function endTimed() {
   clearInterval(clueTimer); C.busy = true; sfx.win();
   const id = C.mode.id, prev = S.clueBest[id] || 0, best = C.score > prev;
   if (best) S.clueBest[id] = C.score;
   const coins = Math.floor(C.score / 20); S.coins += coins; save(); updateCoins();
+  if (C.score > 0) HUB.submit(clueBoard(id), C.score);
   const m = C.mode;
   overlay(`<h2>Time's up!</h2><p>${C.solved} word${C.solved === 1 ? "" : "s"} solved</p>
     <p style="font-size:22px;color:#fff;margin:10px 0 0"><b>${C.score.toLocaleString()}</b> points</p>
     <p>${best ? (prev ? "New high score!" : "Your first high score!") : "Best: " + prev.toLocaleString()}</p>
     <div class="prize">+${coins} ${COIN}</div>
+    <div class="row"><button class="big plain" onclick="HUB.open('${clueBoard(id)}')"><b>Scoreboard</b></button></div>
     <div class="row"><button class="big plain" onclick="closeOv();C=null;openClueSetup()"><b>Done</b></button><button class="big" onclick="closeOv();startClue(MODES.find(x=>x.id==='${id}'))"><b>Play again</b></button></div>`, false);
 }
 
@@ -783,6 +789,8 @@ $("#shopGrid").onclick = e => {
 
 document.addEventListener("visibilitychange", () => { if (document.hidden && cur === "ws") saveWs(); });
 applyBg(); home();
+HUB.init({ game: "word-finder", accent: "#f2b632" });
+{ const b = { levels: S.wsLevel - 1 }; for (const m of MODES) if (m.secs && S.clueBest[m.id]) b[clueBoard(m.id)] = S.clueBest[m.id]; HUB.sync(b); }
 </script>
 </body>
 </html>
