@@ -9,7 +9,8 @@ Adds a game (or a new version of one) to the Free Games site.
 For a new version of an existing game, only -Id, -Version and -Apk are needed
 (plus -WebDir to refresh the browser copy); everything else is kept.
 
-What it does: copies the icon and browser version into the site, updates games.json,
+What it does: copies the icon and browser version into the site, makes a QR code for the
+APK download link (and checks it scans back to that link), updates games.json,
 commits and pushes the site, and uploads the APK to a GitHub Release named <id>-v<version>.
 The APK must be signed with the game's release key and have a higher versionCode
 than the last one, or phones won't install it as an update.
@@ -48,6 +49,10 @@ if ($WebDir) {
 $fileName = (($(if ($Name) { $Name } else { $old.name })) -replace '[^A-Za-z0-9]', '') + "-$Version.apk"
 $tag = "$Id-v$Version"
 $size = '{0:N1} MB' -f ((Get-Item $Apk).Length / 1MB)
+$apkUrl = "https://github.com/$Repo/releases/download/$tag/$fileName"
+if (-not (Test-Path (Join-Path $site 'tools\node_modules\qrcode'))) { npm install --prefix (Join-Path $site 'tools') --ignore-scripts --no-fund --no-audit }
+node (Join-Path $site 'tools\qr.js') $apkUrl (Join-Path $site "qr\$Id.svg")
+if ($LASTEXITCODE) { throw "QR code failed its scan check" }
 $entry = [ordered]@{
   id = $Id
   name = $(if ($Name) { $Name } else { $old.name })
@@ -55,10 +60,11 @@ $entry = [ordered]@{
   description = $(if ($Description) { $Description } else { $old.description })
   version = $Version
   android = $Android
-  apk = "https://github.com/$Repo/releases/download/$tag/$fileName"
+  apk = $apkUrl
   apkSize = $size
   play = $play
   icon = "icons/$Id.svg"
+  qr = "qr/$Id.svg"
   added = $(if ($old) { $old.added } else { (Get-Date -Format 'yyyy-MM-dd') })
 }
 $list = @($games | Where-Object id -ne $Id) + [pscustomobject]$entry | Sort-Object added -Descending

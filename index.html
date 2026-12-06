@@ -31,6 +31,11 @@
   .btn.alt{background:linear-gradient(#ffe082,#f2a922);box-shadow:0 4px 0 #a86a08}
   .btn:active{transform:translateY(2px);box-shadow:none}
   .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .qr{display:flex;align-items:center;gap:14px;background:#ffffff0d;border:1px solid var(--line);border-radius:16px;padding:10px}
+  .qr img{width:112px;height:112px;background:#fff;border-radius:10px;flex:none}
+  .qr p{margin:0;font-size:14px;color:var(--mute)}
+  .qr b{color:var(--ink)}
+  @media (hover:none) and (pointer:coarse){.qr{display:none}}
   section.help{margin-top:56px;background:#ffffff0a;border:1px solid var(--line);border-radius:22px;padding:26px}
   section.help h2{margin:0 0 10px}
   ol{margin:0;padding-left:22px}
@@ -76,6 +81,8 @@ fetch('games.json').then(r => r.json()).then(games => {
         ${g.apk ? `<a class="btn" href="${esc(g.apk)}">Download for Android</a>` : ''}
         ${g.play ? `<a class="btn alt" href="${esc(g.play)}">Play in browser</a>` : ''}
       </div>
+      ${g.qr && g.apk ? `<div class="qr"><img src="${esc(g.qr)}" alt="QR code to download ${esc(g.name)} for Android">
+        <p><b>On a computer?</b><br>Scan this with your Android phone's camera to download the game straight to the phone.</p></div>` : ''}
       <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}</div>
     </article>`).join('');
 }).catch(() => { document.getElementById('games').textContent = 'Could not load the game list.'; });

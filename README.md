@@ -20,6 +20,8 @@ have a higher versionCode, or phones won't install it over the old one.
 
 - `index.html` — the page; it lists what's in `games.json`
 - `icons/` — one SVG per game
+- `qr/` — one QR code per game for its APK download link, made by `tools/qr.js` (npm packages
+  `qrcode` and `jsqr`; `tools/node_modules` isn't committed, and `add-game.ps1` reinstalls it if missing)
 - `play/<id>/` — browser version of a game, when it has one
 - APK files are not in this repo: they are attached to GitHub Releases (tag `<id>-v<version>`)
 - `fonts/` — Fredoka, SIL Open Font License (`fonts/OFL.txt`)
