@@ -68,7 +68,8 @@ $entry = [ordered]@{
   qr = "qr/$Id.svg"
   added = $(if ($old) { $old.added } else { (Get-Date -Format 'yyyy-MM-dd') })
 }
-$list = @($games | Where-Object id -ne $Id) + [pscustomobject]$entry | Sort-Object added -Descending
+# newest (or just updated) game first; the others keep their order
+$list = @([pscustomobject]$entry) + @($games | Where-Object id -ne $Id)
 [IO.File]::WriteAllText($jsonPath, (ConvertTo-Json @($list) -Depth 4), (New-Object Text.UTF8Encoding $false))
 
 $tmp = Join-Path ([IO.Path]::GetTempPath()) $fileName
