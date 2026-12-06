@@ -228,7 +228,8 @@ function menu() {
     <button class="btn alt" onclick="HUB.open()">Online scoreboard</button>
     <button class="btn dim" onclick="scores()">My high scores</button>
     <button class="btn dim" onclick="help()">How to play</button>
-    <button class="btn dim" onclick="S.ghost=!S.ghost;save();menu()">Landing guide: ${S.ghost ? "on" : "off"}</button>`);
+    <button class="btn dim" onclick="S.ghost=!S.ghost;save();menu()">Landing guide: ${S.ghost ? "on" : "off"}</button>
+    <p class="muted" style="margin:12px 0 0;font-size:13px;opacity:.7">Version ${window.HubAndroid ? HubAndroid.appVersion() : "web"} · game files 3</p>`);
 }
 function cont() { restore(S.game); S.game = null; save(); state = "play"; closeOv(); updateTop(); }
 function scores() {
