@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sweet-cascade",
+    "name": "Sweet Cascade",
+    "tagline": "A colorful match-3 puzzle adventure",
+    "description": "Swap candies, set off cascades and make Zappers, Poppers, Rainbow Drops and Hummingbirds. 60 levels across 4 episodes, daily rewards and quests. Works offline, no ads, no purchases.",
+    "version": "1.0",
+    "android": "8.0",
+    "apk": "https://github.com/devliquid/games/releases/download/sweet-cascade-v1.0/SweetCascade-1.0.apk",
+    "apkSize": "1.7 MB",
+    "play": "play/sweet-cascade/",
+    "icon": "icons/sweet-cascade.svg",
+    "added": "2026-12-06"
+  }
+]

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Games</title>
+<meta name="description" content="Free games for Android and the browser. No ads, no purchases, no accounts.">
+<link rel="icon" href="icons/sweet-cascade.svg" type="image/svg+xml">
+<style>
+  @font-face{font-family:Fredoka;src:url("fonts/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:swap}
+  :root{--bg:#1d0d2e;--card:#2c1545;--card2:#3a1d5a;--ink:#fff7fb;--mute:#cdb8dc;--pink:#ff5d8f;--mint:#3ee0b4;--gold:#ffc93c;--line:#ffffff1f}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#4b1b5e,var(--bg));color:var(--ink);font:17px/1.5 Fredoka,"Trebuchet MS",system-ui,sans-serif;min-height:100vh}
+  main{max-width:980px;margin:0 auto;padding:48px 20px 64px}
+  header{text-align:center;margin-bottom:40px}
+  h1{font-size:clamp(34px,6vw,52px);margin:0 0 8px;letter-spacing:.5px}
+  h1 span{background:linear-gradient(90deg,var(--pink),var(--gold),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+  header p{color:var(--mute);margin:0 auto;max-width:560px}
+  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  .badge{border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px;color:var(--mute)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,380px));justify-content:center;gap:22px}
+  .game{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px #0005}
+  .top{display:flex;gap:16px;align-items:center}
+  .top img{width:76px;height:76px;border-radius:18px;flex:none;box-shadow:0 4px 14px #0006}
+  .game h2{margin:0;font-size:24px}
+  .tag{color:var(--gold);font-size:15px;margin:2px 0 0}
+  .desc{color:var(--mute);margin:0;flex:1}
+  .meta{font-size:13px;color:var(--mute);opacity:.85}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{flex:1;min-width:130px;text-align:center;text-decoration:none;font-weight:600;border-radius:14px;padding:12px 14px;color:#2a1240;background:linear-gradient(#5ff0c8,#29c398);box-shadow:0 4px 0 #13805f}
+  .btn.alt{background:linear-gradient(#ffe082,#f2a922);box-shadow:0 4px 0 #a86a08}
+  .btn:active{transform:translateY(2px);box-shadow:none}
+  .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  section.help{margin-top:56px;background:#ffffff0a;border:1px solid var(--line);border-radius:22px;padding:26px}
+  section.help h2{margin:0 0 10px}
+  ol{margin:0;padding-left:22px}
+  li{margin:6px 0}
+  .note{color:var(--mute);font-size:15px;margin-top:14px}
+  footer{text-align:center;color:var(--mute);font-size:14px;margin-top:40px}
+  noscript{display:block;text-align:center;color:var(--gold)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><span>Free Games</span></h1>
+    <p>Little games made for friends and family. Download them for Android, or play right here in your browser.</p>
+    <div class="badges"><span class="badge">No ads</span><span class="badge">No purchases</span><span class="badge">No accounts</span><span class="badge">Works offline</span></div>
+  </header>
+
+  <noscript>Turn on JavaScript to see the games.</noscript>
+  <div class="grid" id="games"></div>
+
+  <section class="help" id="install">
+    <h2>Installing on Android</h2>
+    <ol>
+      <li>Tap <b>Download for Android</b> on your phone or tablet.</li>
+      <li>If your browser warns that the file might be harmful, tap <b>Download anyway</b>. Browsers say this about every app that doesn't come from the Play Store.</li>
+      <li>Open the downloaded file. The first time, Android asks to allow your browser to <b>install unknown apps</b>: turn it on, go back, and tap <b>Install</b>.</li>
+      <li>If Play Protect asks to scan the app, let it. Then tap <b>Open</b> and have fun!</li>
+    </ol>
+    <p class="note">To update a game, download the new version and install it over the old one. Your progress stays.</p>
+  </section>
+
+  <footer>Made with care. Fonts: Fredoka, SIL Open Font License.</footer>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('games.json').then(r => r.json()).then(games => {
+  document.getElementById('games').innerHTML = games.map(g => `
+    <article class="game">
+      <div class="top"><img src="${esc(g.icon)}" alt="">
+        <div><h2>${esc(g.name)}</h2><p class="tag">${esc(g.tagline)}</p></div></div>
+      <p class="desc">${esc(g.description)}</p>
+      <div class="btns">
+        ${g.apk ? `<a class="btn" href="${esc(g.apk)}">Download for Android</a>` : ''}
+        ${g.play ? `<a class="btn alt" href="${esc(g.play)}">Play in browser</a>` : ''}
+      </div>
+      <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}</div>
+    </article>`).join('');
+}).catch(() => { document.getElementById('games').textContent = 'Could not load the game list.'; });
+</script>
+</body>
+</html>
