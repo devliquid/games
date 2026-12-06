@@ -2,10 +2,8 @@ package __PKG__
 
 import android.content.Context
 import android.net.Uri
-import android.webkit.WebResourceResponse
 import org.json.JSONObject
 import java.io.File
-import java.io.FileInputStream
 import java.io.InputStream
 import java.net.HttpURLConnection
 import java.net.URL
@@ -17,9 +15,10 @@ import java.security.MessageDigest
  * The site has play/<game>/manifest.json: a content number, the oldest app version that can run
  * it (minApp), and every file with its SHA-256. When the site has newer content than the app,
  * the files are downloaded into filesDir/web/v<content>, checked, and used from the next start
- * (or straight away if the player taps Restart). The page keeps its file:///android_asset/
- * address, so its saved progress (localStorage) is untouched: requests are just answered from
- * the downloaded copy instead of the built-in one.
+ * (or straight away if the player taps Restart): the page opens from that folder instead of
+ * file:///android_asset/. Both are file:// pages, which share one localStorage, so saved
+ * progress carries over. (WebView doesn't let shouldInterceptRequest answer android_asset
+ * requests, so swapping files under the old address doesn't work.)
  */
 class WebUpdater(private val ctx: Context, private val game: String, private val appVersionCode: Long) {
     private val base = File(ctx.filesDir, "web")
@@ -46,21 +45,14 @@ class WebUpdater(private val ctx: Context, private val game: String, private val
 
     private fun contentOf(dir: File?): Int = if (dir == null) bundled else try { JSONObject(File(dir, "version.json").readText()).optInt("content") } catch (e: Exception) { bundled }
 
-    /** Switch to the downloaded copy now (the page reloads afterwards). */
+    /** The content number of the files the page runs from. */
+    val running: Int get() = contentOf(active)
+
+    /** Switch to the downloaded copy now (the page is loaded again afterwards). */
     fun activate() { prepare(); waiting = false }
 
-    /** Answer a request from the downloaded copy, if there is one and it has the file. */
-    fun intercept(uri: Uri): WebResourceResponse? {
-        val dir = active ?: return null
-        if (uri.scheme != "file") return null
-        val path = uri.path ?: return null
-        if (!path.startsWith("/android_asset/")) return null
-        val rel = path.removePrefix("/android_asset/")
-        if (rel.isEmpty() || rel.contains("..")) return null
-        val f = File(dir, rel)
-        if (!f.isFile) return null
-        return WebResourceResponse(mime(rel), if (isText(rel)) "utf-8" else null, FileInputStream(f))
-    }
+    /** Where the page starts: the downloaded copy if there's a usable one, else the built-in one. */
+    fun startUrl(): String = active?.let { Uri.fromFile(File(it, "index.html")).toString() } ?: "file:///android_asset/index.html"
 
     /** Look for newer files on the site; calls ready() if a new copy was downloaded. */
     fun checkInBackground(ready: () -> Unit) {
@@ -110,11 +102,4 @@ class WebUpdater(private val ctx: Context, private val game: String, private val
     }
 
     private fun sha256(b: ByteArray) = MessageDigest.getInstance("SHA-256").digest(b).joinToString("") { "%02x".format(it) }
-    private fun isText(p: String) = p.substringAfterLast('.') in setOf("html", "js", "css", "json", "svg", "txt")
-    private fun mime(p: String) = when (p.substringAfterLast('.').lowercase()) {
-        "html" -> "text/html"; "js" -> "application/javascript"; "css" -> "text/css"; "json" -> "application/json"
-        "svg" -> "image/svg+xml"; "png" -> "image/png"; "jpg", "jpeg" -> "image/jpeg"; "webp" -> "image/webp"
-        "ttf" -> "font/ttf"; "woff2" -> "font/woff2"; "mp3" -> "audio/mpeg"; "ogg" -> "audio/ogg"; "txt" -> "text/plain"
-        else -> "application/octet-stream"
-    }
 }

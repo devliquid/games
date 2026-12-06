@@ -10,7 +10,6 @@ import android.view.WindowManager
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.ComponentActivity
@@ -22,7 +21,8 @@ import androidx.core.view.WindowInsetsControllerCompat
 /**
  * Hosts __TITLE__ (assets/index.html) in a full-screen WebView.
  * Progress is kept in the WebView's localStorage, which persists between launches.
- * WebUpdater swaps in newer game files from the website; the HubAndroid bridge lets the
+ * WebUpdater keeps newer game files from the website in filesDir; the page is then started from
+ * that copy instead (still a file:// page, so its localStorage is the same). The HubAndroid bridge lets the
  * page show "new version" and "update ready" notes (see the games site's shared/hub.js).
  */
 class MainActivity : ComponentActivity() {
@@ -38,11 +38,12 @@ class MainActivity : ComponentActivity() {
     inner class Bridge {
         @JavascriptInterface fun appVersion(): String = versionName
         @JavascriptInterface fun updateWaiting(): Boolean = updater.waiting
+        @JavascriptInterface fun content(): Int = updater.running
         @JavascriptInterface fun openUrl(url: String) {
             if (url.startsWith("https://")) runOnUiThread { openOutside(url) }
         }
         @JavascriptInterface fun applyUpdate() {
-            runOnUiThread { updater.activate(); web.reload() }
+            runOnUiThread { updater.activate(); web.loadUrl(updater.startUrl()) }
         }
     }
 
@@ -70,11 +71,10 @@ class MainActivity : ComponentActivity() {
             settings.setSupportZoom(false)
             settings.builtInZoomControls = false
             settings.textZoom = 100                    // ignore system font scaling for the board UI
+            settings.allowFileAccess = true            // to open the downloaded game files (only ever our own)
             isVerticalScrollBarEnabled = false
             overScrollMode = WebView.OVER_SCROLL_NEVER
             webViewClient = object : WebViewClient() {
-                override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? =
-                    updater.intercept(request.url)
                 // links to the web (like the games site) open in the browser, not inside the game
                 override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                     val s = request.url.scheme
@@ -86,8 +86,8 @@ class MainActivity : ComponentActivity() {
             addJavascriptInterface(Bridge(), "HubAndroid")
         }
         setContentView(web)
-        if (savedInstanceState != null) web.restoreState(savedInstanceState)
-        else web.loadUrl("file:///android_asset/index.html")
+        // always start fresh: the game restores itself from localStorage
+        web.loadUrl(updater.startUrl())
 
         updater.checkInBackground {
             runOnUiThread { web.evaluateJavascript("window.HUB && HUB.updateReady && HUB.updateReady()", null) }
@@ -101,11 +101,6 @@ class MainActivity : ComponentActivity() {
                 }
             }
         })
-    }
-
-    override fun onSaveInstanceState(outState: Bundle) {
-        super.onSaveInstanceState(outState)
-        web.saveState(outState)
     }
 
     override fun onPause() { super.onPause(); web.onPause() }
