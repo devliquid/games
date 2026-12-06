@@ -1,6 +1,6 @@
 {
- "content": 3,
- "minApp": 2,
+ "content": 4,
+ "minApp": 3,
  "files": [
   {
    "path": "engine.js",
@@ -19,18 +19,18 @@
   },
   {
    "path": "hub.js",
-   "size": 17361,
-   "sha256": "366fc0a5523a7b479debd7ef6e54692fbd7e7e32438a97eddd2e2cb7e5feaad3"
+   "size": 17709,
+   "sha256": "cc45ca46eb1d29f85af86da51c9f6cc579d56c9c38d008881405a438a63f9b36"
   },
   {
    "path": "index.html",
-   "size": 29480,
-   "sha256": "627a595fa7cb40b324a4be1f3150be8b405cfa2d44b9f7ba7bb1d559a8b081a7"
+   "size": 29326,
+   "sha256": "342fd7b6e76d9132c09889801551df078eef61e2328dbe63d71b5ce6622547cf"
   },
   {
    "path": "version.json",
    "size": 30,
-   "sha256": "b97929de5a44f8aa1b5fec7df0a47cb6167205a26ac71a2959515593a9c62405"
+   "sha256": "224692e061de7ec0ddd6f57599ace3825ad58046f753879e2146da648b3c78a2"
   }
  ]
 }
