@@ -66,6 +66,7 @@ td:nth-child(2){text-align:right;font-weight:600;color:#fff}
 </div>
 
 <script src="engine.js"></script>
+<script src="hub.js"></script>
 <script>
 "use strict";
 const E = ENGINE, $ = s => document.querySelector(s);
@@ -207,10 +208,11 @@ function gameOver() {
   const entry = { score: G.score, lines: G.lines, level: G.level, date: new Date().toISOString().slice(0, 10) };
   S.best.push(entry); S.best.sort((a, b) => b.score - a.score); S.best = S.best.slice(0, 10);
   const rank = S.best.indexOf(entry); save();
+  HUB.submit("score", G.score); HUB.submit("lines", G.lines);
   setTimeout(() => show(`<h2>Game over</h2><div class="big">${G.score.toLocaleString()}</div>
     <p class="muted">${G.lines} lines · level ${G.level}</p>
     <p class="muted" style="color:#ffd166;font-size:16px">${rank === 0 ? "New high score!" : rank > 0 ? "Your #" + (rank + 1) + " best score" : "Best: " + S.best[0].score.toLocaleString()}</p>
-    <button class="btn" onclick="newGame()">Play again</button><button class="btn dim" onclick="menu()">Menu</button>`), 900);
+    <button class="btn" onclick="newGame()">Play again</button><button class="btn alt" onclick="HUB.open('score')">Scoreboard</button><button class="btn dim" onclick="menu()">Menu</button>`), 900);
 }
 
 // ---------- overlays ----------
@@ -223,7 +225,8 @@ function menu() {
     ${cont}<button class="btn" onclick="newGame()">${S.game ? "New game" : "Play"}</button>
     <p class="muted" style="margin-top:12px">Start at level</p>
     <div class="lv">${[1, 5, 10, 15].map(l => `<button class="${S.startLevel === l ? "on" : ""}" onclick="S.startLevel=${l};save();menu()">${l}</button>`).join("")}</div>
-    <button class="btn dim" onclick="scores()">High scores</button>
+    <button class="btn alt" onclick="HUB.open()">Online scoreboard</button>
+    <button class="btn dim" onclick="scores()">My high scores</button>
     <button class="btn dim" onclick="help()">How to play</button>
     <button class="btn dim" onclick="S.ghost=!S.ghost;save();menu()">Landing guide: ${S.ghost ? "on" : "off"}</button>`);
 }
@@ -445,6 +448,8 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 resize(); updateTop();
+HUB.init({ game: "star-stacker", accent: "#e0457b" });
+if (S.best.length) HUB.sync({ score: S.best[0].score, lines: Math.max(...S.best.map(b => b.lines || 0)) });
 if (!S.help) { S.help = true; save(); help(); $("#card").querySelector(".btn").setAttribute("onclick", "menu()"); } else menu();
 document.fonts && document.fonts.ready.then(() => resize());
 requestAnimationFrame(frame);
