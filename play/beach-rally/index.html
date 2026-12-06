@@ -231,7 +231,8 @@ $("#soundBtn").onclick = () => { S.sound = !S.sound; save(); updateTop(); if (S.
 window.brBack = () => {
   if (state === "play") { pause(); return true; }
   if (state === "paused") { resume(); return true; }
-  if (state === "over" || state === "ending") { menu(); return true; }
+  if (state === "ending") { finish(); return true; }   // skip the last moment, but still count the match
+  if (state === "over") { menu(); return true; }
   if ($("#ov").classList.contains("on") && !/<h1>/.test($("#card").innerHTML)) { menu(); return true; }
   return false;
 };

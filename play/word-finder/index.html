@@ -621,7 +621,8 @@ function winLevel() {
   S.coins += coins; S.ws = null;
   if (n === S.wsLevel) S.wsLevel++;
   save(); updateCoins(); HUB.submit("levels", S.wsLevel - 1);
-  setTimeout(() => overlay(`<h2>Level complete!</h2><p>${esc(P.theme)} · ${count} words in ${fmt(P.time)}${best && prev ? " · new best time!" : ""}</p>
+  const p0 = P;   // skip the card if the player already left this puzzle (Back during the pause)
+  setTimeout(() => cur === "ws" && P === p0 && overlay(`<h2>Level complete!</h2><p>${esc(P.theme)} · ${count} words in ${fmt(P.time)}${best && prev ? " · new best time!" : ""}</p>
     <p style="font-size:22px;color:#fff;margin:10px 0 0"><b>${points.toLocaleString()}</b> points</p>
     <div class="prize">+${coins} ${COIN}</div>${P.hints ? "" : "<p>+5 coins for using no hints</p>"}
     <div class="row"><button class="big plain" onclick="closeOv();openLevels()"><b>Levels</b></button><button class="big" onclick="closeOv();startLevel(${S.wsLevel > n ? n + 1 : S.wsLevel})"><b>Next level</b></button></div>`, false), 500);

@@ -209,7 +209,8 @@ function gameOver() {
   S.best.push(entry); S.best.sort((a, b) => b.score - a.score); S.best = S.best.slice(0, 10);
   const rank = S.best.indexOf(entry); save();
   HUB.submit("score", G.score); HUB.submit("lines", G.lines);
-  setTimeout(() => show(`<h2>Game over</h2><div class="big">${G.score.toLocaleString()}</div>
+  const g0 = G;   // skip the card if the player already left this game (Back during the pause)
+  setTimeout(() => state === "over" && G === g0 && show(`<h2>Game over</h2><div class="big">${G.score.toLocaleString()}</div>
     <p class="muted">${G.lines} lines · level ${G.level}</p>
     <p class="muted" style="color:#ffd166;font-size:16px">${rank === 0 ? "New high score!" : rank > 0 ? "Your #" + (rank + 1) + " best score" : "Best: " + S.best[0].score.toLocaleString()}</p>
     <button class="btn" onclick="newGame()">Play again</button><button class="btn alt" onclick="HUB.open('score')">Scoreboard</button><button class="btn dim" onclick="menu()">Menu</button>`), 900);

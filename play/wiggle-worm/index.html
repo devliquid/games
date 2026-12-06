@@ -274,7 +274,8 @@ $("#soundBtn").onclick = () => { S.sound = !S.sound; save(); updateTop(); if (S.
 window.wwBack = () => {
   if (state === "play" || state === "clear") { if (state === "play") pause(); return true; }
   if (state === "paused") { resume(); return true; }
-  if (state === "over" || state === "dying") { menu(); return true; }
+  if (state === "dying") { gameOver(); return true; }   // skip the crash animation, but still save the game
+  if (state === "over") { menu(); return true; }
   if ($("#ov").classList.contains("on") && !/<h1>/.test($("#card").innerHTML)) { menu(); return true; }
   return false;
 };
