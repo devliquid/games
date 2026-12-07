@@ -1,5 +1,19 @@
 [
     {
+        "id":  "bird-crash",
+        "name":  "Bird Crash",
+        "tagline":  "Tap to flap through the gaps. Don\u0027t crash!",
+        "description":  "A one-tap flying game. Tap anywhere to give the little bird a hop, and fly it through the gaps between the obstacles. Every gap is a point; touch anything and it\u0027s a crash. The scenery changes every 10 points: wooden posts in the Meadow, cacti in the Desert, copper pipes in Sunset Town and stone columns in the Night Hills. Easy, Normal and Hard each have their own scoreboard. Four bird colors to pick from.",
+        "version":  "1.0",
+        "android":  "8.0",
+        "apk":  "https://github.com/devliquid/games/releases/download/bird-crash-v1.0/BirdCrash-1.0.apk",
+        "apkSize":  "1.7 MB",
+        "play":  "play/bird-crash/",
+        "icon":  "icons/bird-crash.svg",
+        "qr":  "qr/bird-crash.svg",
+        "added":  "2026-12-06"
+    },
+    {
         "id":  "beach-rally",
         "name":  "Beach Rally",
         "tagline":  "Knock the beach ball past the other surfboard",
