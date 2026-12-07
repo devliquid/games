@@ -214,7 +214,8 @@ function menu() {
     <p class="muted">High score ${S.top.toLocaleString()} · highest level ${Math.max(1, S.topLevel)}</p>
     <button class="btn alt" onclick="HUB.open('score')">Online scoreboard</button>
     <button class="btn dim" onclick="scores()">My high scores</button>
-    <button class="btn dim" onclick="help()">How to play</button>`);
+    <button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="HUB.home()">Play a different game</button>`);
 }
 function scores() {
   show(`<h2>High scores</h2>

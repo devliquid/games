@@ -5,7 +5,7 @@
    - in the Android app: tells the player when a new app version or a game update is ready
    Use:  HUB.init({ game: "star-stacker", accent: "#ff7aa6" });
          HUB.submit("score", 1234);        HUB.sync({ score: bestSoFar });     HUB.open();
-         window back button: if (HUB.back()) return true;  */
+         window back button: if (HUB.back()) return true;      menu button: HUB.home()  */
 (function () {
   "use strict";
   const API = "https://free-games-scores.games-scores.workers.dev";
@@ -247,6 +247,8 @@
     back() { if (root) { close(); return true; } return false; },
     get player() { return st.player ? st.player.name : null; },
     updateReady, toast,
+    // "Play a different game": the Free Games page (in the phone's browser when we're in the app)
+    home() { if (A && A.openUrl) { A.openUrl(SITE); toast("Opening the Free Games page…"); } else location.href = SITE; },
     // "1.2 · files 4" in the app, "web" in the browser: handy for "which version do you have?"
     version() { return A && A.appVersion ? A.appVersion() + (A.content ? " · files " + A.content() : "") : "web"; },
   };
