@@ -147,14 +147,17 @@
     "downloads": [
       {
         "platform": "Windows",
+        "repo": "devliquid/stillward-releases",
         "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "1.1.0",
         "files": [
           {
             "label": "Download for Windows",
-            "url": "https://github.com/devliquid/games/releases/download/stillward-v1.0.0/Stillward-1.0.0-win-x64.zip"
+            "asset": "^Stillward-[0-9.]+-win-x64\\.zip$",
+            "fallback": "https://github.com/devliquid/stillward-releases/releases/download/v1.1.0/Stillward-1.1.0-win-x64.zip",
+            "note": "zip: unzip, open Stillward.exe, choose Install"
           }
-        ],
-        "note": "Version 1.0.0, a 102 MB zip. Unzip it, double-click Stillward.exe and choose Install (no admin rights needed). If Windows SmartScreen warns about an unknown publisher, click More info, then Run anyway."
+        ]
       }
     ],
     "intro": "Stillward watches over your PC alongside Microsoft Defender, the antivirus built into Windows, without ever stopping you mid-task. It checks files after they are saved, explains anything odd in plain words, and lets you decide what happens.",
@@ -186,14 +189,19 @@
           "Optional Ask AI: a second opinion on how serious something is, with your own Anthropic API key",
           "Shows you exactly what would be sent first; your files never leave the PC",
           "Protection health page: Defender, firewall, updates and more, checked in one place",
-          "Simple view by default, with advanced tools and a command line for the technical folks"
+          "Simple view by default, with advanced tools and a command line for the technical folks",
+          "Keeps itself up to date: a quiet note when a new version is out, installed with one click"
         ]
       }
     ],
     "footer": [
       "Free forever: no account, no ads, no subscription, nothing expires.",
       "Stillward is meant to run with Microsoft Defender, not instead of it. If you use another antivirus now, the Protection health page shows how to switch."
-    ]
+    ],
+    "more": {
+      "label": "All versions",
+      "url": "https://github.com/devliquid/stillward-releases/releases"
+    }
   },
   {
     "id": "frems",
