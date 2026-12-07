@@ -229,6 +229,7 @@ function menu() {
     <button class="btn alt" onclick="HUB.open()">Online scoreboard</button>
     <button class="btn dim" onclick="scores()">My high scores</button>
     <button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="HUB.home()">Play a different game</button>
     <button class="btn dim" onclick="S.ghost=!S.ghost;save();menu()">Landing guide: ${S.ghost ? "on" : "off"}</button>`);
 }
 function cont() { restore(S.game); S.game = null; save(); state = "play"; closeOv(); updateTop(); }
