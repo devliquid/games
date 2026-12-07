@@ -261,7 +261,8 @@ function menu() {
     <p class="muted">Best on ${LEVEL_NAMES[S.level]}: ${S.top[S.level] || 0}</p>
     <button class="btn alt" onclick="HUB.open(S.level)">Online scoreboard</button>
     <button class="btn dim" onclick="scores()">My high scores</button>
-    <button class="btn dim" onclick="help()">How to play</button>`);
+    <button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="HUB.home()">Play a different game</button>`);
   document.querySelectorAll("canvas.sw").forEach(c => { const g = c.getContext("2d"); g.translate(44, 42); g.scale(1.25, 1.25); drawBird(g, BIRDS[c.dataset.bird].c, -.15, .5, false); });
 }
 function scores() {
