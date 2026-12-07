@@ -13,6 +13,7 @@ const GAMES = {
   "beach-rally": { dir: "BeachRally", pkg: "com.beachrally.game", title: "Beach Rally", bg: "#1b6f8f", back: "brBack" },
   "bird-crash": { dir: "BirdCrash", pkg: "com.birdcrash.game", title: "Bird Crash", bg: "#2a7fb8", back: "bcBack" },
   "block-bop": { dir: "BlockBop", pkg: "com.blockbop.game", title: "Block Bop", bg: "#3b2a5c", back: "bbBack" },
+  "star-sweeper": { dir: "StarSweeper", pkg: "com.starsweeper.game", title: "Star Sweeper", bg: "#0b1030", back: "swBack" },
 };
 const here = __dirname;
 const only = process.argv[2];
