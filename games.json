@@ -1,5 +1,19 @@
 [
     {
+        "id":  "star-sweeper",
+        "name":  "Star Sweeper",
+        "tagline":  "Sweep the grumpy critters out of space",
+        "description":  "A space shooter with a little round rocket that fires by itself: slide to fly and dodge. Sweep wave after wave of Gloops, Darters, Space rocks, Spinnies and Zappers, and pop the crowned Mega Gloop every 5th wave. Catch power-ups for up to 4 gun levels, shields, bombs and star gems. Bombs clear every shot on the screen. 3 ships, Perfect-wave bonuses and a saved game you can continue.",
+        "version":  "1.0",
+        "android":  "8.0",
+        "apk":  "https://github.com/devliquid/games/releases/download/star-sweeper-v1.0/StarSweeper-1.0.apk",
+        "apkSize":  "1.7 MB",
+        "play":  "play/star-sweeper/",
+        "icon":  "icons/star-sweeper.svg",
+        "qr":  "qr/star-sweeper.svg",
+        "added":  "2026-12-06"
+    },
+    {
         "id":  "block-bop",
         "name":  "Block Bop",
         "tagline":  "Bounce the ball and bop every block in the toy box",

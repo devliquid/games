@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Star Sweeper</title>
+<style>
+@font-face{font-family:Fredoka;src:url("fonts/Fredoka.ttf") format("truetype");font-weight:300 700;font-style:normal;font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#0b1030}
+body{font-family:Fredoka,"Trebuchet MS",system-ui,sans-serif;color:#fff;display:flex;justify-content:center}
+#app{position:relative;width:100%;max-width:560px;height:100%;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 8px) 8px calc(env(safe-area-inset-bottom) + 8px);gap:6px;background:#0b1030}
+#top{display:flex;align-items:center;gap:8px;min-height:46px}
+#mid{flex:1;display:flex;justify-content:space-around;align-items:center;text-align:center}
+#mid small{display:block;font-size:11px;letter-spacing:2px;color:#9fb4ff}
+#mid b{font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
+#lives{font-size:16px;color:#5ff0d0}
+.ic{width:46px;height:46px;border-radius:14px;border:1px solid #ffffff30;background:#ffffff14;color:#fff;font:600 20px Fredoka,sans-serif;padding:0;flex:none}
+#wrap{position:relative;flex:1;min-height:0}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#bombBtn{position:absolute;right:10px;bottom:10px;z-index:2;width:66px;height:66px;border-radius:50%;border:3px solid #ffffffaa;background:radial-gradient(circle at 35% 30%,#ff9a8a,#e0304f);color:#fff;font:700 13px Fredoka,sans-serif;box-shadow:0 4px 0 #8a1a30,0 0 18px #ff5d7a66;padding:0;line-height:1.1}
+#bombBtn b{display:block;font-size:22px}
+#bombBtn:disabled{filter:grayscale(1);opacity:.45}
+#bombBtn.hide{display:none}
+.ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:#050818cc;z-index:5}
+.ov.on{display:flex}
+.card{width:100%;max-width:380px;max-height:94%;overflow:auto;background:linear-gradient(160deg,#f4f7ff,#dfe7ff);color:#1b2350;border:3px solid #fff;border-radius:26px;padding:20px;text-align:center;box-shadow:0 20px 50px #000c,0 0 0 6px #5ff0d044;animation:pop .25s}
+.card.wait{pointer-events:none}
+@keyframes pop{from{transform:scale(.88);opacity:0}}
+.card h1{margin:2px 0;font-size:44px;color:#3b5bff;text-shadow:0 3px 0 #1b2a9933;line-height:1.05}
+.card h2{margin:0 0 8px;font-size:30px;color:#3b5bff}
+.card p,.card li{color:#3a4470;font-size:15px;margin:6px 0;text-align:left}
+.card ul{padding-left:20px;margin:8px 0}
+.btn{display:block;width:100%;margin-top:10px;border:0;border-radius:16px;padding:13px;font:700 19px Fredoka,sans-serif;color:#0b1030;background:linear-gradient(#8ff7e0,#3fd6b4);box-shadow:0 4px 0 #1f8f78}
+.btn.alt{color:#fff;background:linear-gradient(#7d95ff,#3b5bff);box-shadow:0 4px 0 #1f30a0;text-shadow:0 2px 0 #0002}
+.btn.dim{color:#3a4470;background:linear-gradient(#fff,#e2e8fb);box-shadow:0 4px 0 #a9b5dc}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.row{display:flex;gap:8px;margin:8px 0}
+.row div{flex:1;background:#fff;border:2px solid #cdd7f5;border-radius:14px;padding:6px 4px}
+.row small{display:block;color:#6a76a0;font-size:12px;letter-spacing:1px}
+.row b{font-size:24px;color:#1b2350;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;margin:4px 0;padding:4px 12px;border-radius:999px;background:#ffd23f;color:#7a4a00;font-weight:700;font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+td{padding:6px 4px;border-bottom:1px solid #cdd7f588;color:#3a4470;font-size:14px;text-align:left}
+td:first-child{color:#3b5bff;font-weight:700;width:26px}
+td:nth-child(2){text-align:right;font-weight:700;color:#1b2350;padding-right:10px}
+.muted{color:#6a76a0 !important;font-size:14px !important;text-align:center !important}
+.pics{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;text-align:left;margin:8px 0}
+.pics canvas{width:34px;height:34px;background:#0b1030;border-radius:10px}
+.pics span{color:#3a4470;font-size:14px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="top">
+    <button class="ic" id="pauseBtn" aria-label="Pause">❚❚</button>
+    <div id="mid">
+      <div><small>SCORE</small><b id="scoreTxt">0</b></div>
+      <div><small>WAVE</small><b id="waveTxt">1</b></div>
+      <div><small>SHIPS</small><b id="lives">▲▲▲</b></div>
+    </div>
+    <button class="ic" id="soundBtn" aria-label="Sound">♪</button>
+  </div>
+  <div id="wrap">
+    <canvas id="cv"></canvas>
+    <button id="bombBtn" class="hide" aria-label="Star bomb"><b id="bombN">2</b>BOMB</button>
+  </div>
+  <div class="ov" id="ov"><div class="card" id="card"></div></div>
+</div>
+
+<script src="engine.js"></script>
+<script src="hub.js"></script>
+<script>
+"use strict";
+const E = ENGINE, $ = s => document.querySelector(s);
+const NAMES = { gloop: "Gloop", dart: "Darter", rock: "Space rock", spinner: "Spinny", zapper: "Zapper", boss: "Mega Gloop" };
+
+// ---------- save ----------
+const SAVE = "starsweeper.v1";
+let S = { runs: [], top: 0, topWave: 0, games: 0, sound: true, help: false, game: null };
+try { Object.assign(S, JSON.parse(localStorage.getItem(SAVE) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(SAVE, JSON.stringify(S)); } catch (e) {} };
+
+// ---------- sound ----------
+let AC = null;
+function tone(f, dur = .1, type = "triangle", vol = .1, delay = 0, slide = 0) {
+  if (!S.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume();
+    const t = AC.currentTime + delay, o = AC.createOscillator(), g = AC.createGain();
+    o.type = type; o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(f * slide, t + dur);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    o.connect(g).connect(AC.destination); o.start(t); o.stop(t + dur + .02);
+  } catch (e) {}
+}
+let shotN = 0;
+const sfx = {
+  shoot: () => { if (++shotN % 2) tone(1400, .035, "square", .012, 0, .6); },
+  hit: () => tone(700, .03, "square", .02),
+  pop: r => { tone(r > 18 ? 160 : 320, .16, "square", .05, 0, .4); tone(r > 18 ? 90 : 180, .2, "triangle", .06, .02, .5); },
+  pew: () => tone(900, .08, "sine", .025, 0, .5),
+  zap: () => tone(500, .14, "sawtooth", .025, 0, 2),
+  ouch: () => { tone(220, .25, "sawtooth", .07, 0, .4); tone(110, .35, "square", .06, .05, .5); },
+  shield: () => tone(900, .2, "sine", .06, 0, .4),
+  item: () => [880, 1175, 1568].forEach((f, i) => tone(f, .08, "triangle", .06, i * .045)),
+  bomb: () => { tone(120, .6, "sawtooth", .1, 0, .3); tone(60, .8, "square", .08, .05, .5); [1046, 1318, 1568].forEach((f, i) => tone(f, .2, "sine", .04, .1 + i * .06)); },
+  wave: () => [523, 659, 784].forEach((f, i) => tone(f, .14, "triangle", .06, i * .08)),
+  boss: () => { for (let i = 0; i < 3; i++) { tone(440, .22, "square", .05, i * .5, .7); tone(330, .22, "square", .05, i * .5 + .25, .7); } },
+  bossDown: () => { tone(90, 1, "sawtooth", .09, 0, .3); [523, 659, 784, 1046, 1318, 1568].forEach((f, i) => tone(f, .2, "triangle", .07, .3 + i * .1)); },
+  over: () => [392, 330, 262, 196].forEach((f, i) => tone(f, .3, "triangle", .09, i * .18)),
+  tick: () => tone(660, .08, "sine", .06),
+};
+
+// ---------- layout ----------
+const cv = $("#cv"), ctx = cv.getContext("2d");
+let cw = 0, ch = 0, dpr = 1, s = 1, ox = 0, oy = 0;
+function resize() {
+  const r = cv.getBoundingClientRect(); dpr = Math.min(2, window.devicePixelRatio || 1);
+  cw = r.width; ch = r.height; cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr);
+  s = Math.min(cw / E.W, ch / E.H); ox = (cw - E.W * s) / 2; oy = (ch - E.H * s) / 2;
+}
+window.addEventListener("resize", resize);
+
+// ---------- background: three layers of stars, and now and then a far planet ----------
+const STARS = [];
+for (let l = 0; l < 3; l++) for (let i = 0; i < 40; i++) STARS.push({ x: Math.random() * E.W, y: Math.random() * E.H, l, tw: Math.random() * 6 });
+const PLANETS = [{ y: 120, x: 70, r: 34, c: ["#ff9ec7", "#b0478a"], ring: true }, { y: -260, x: 290, r: 22, c: ["#8fe3ff", "#2d6fb0"] }, { y: -700, x: 120, r: 46, c: ["#ffd58a", "#b0702d"] }];
+
+// ---------- game state ----------
+// state: menu | play | countdown | paused | over
+let G = null, state = "menu", T = 0, shake = 0, flash = 0, sparks = [], rings = [], texts = [], cdT = 0, runId = 0;
+function newGame() {
+  G = E.create({}); runId++; S.game = null; save();
+  state = "play"; sparks = []; rings = []; texts = []; closeOv(); updateTop(); sfx.wave();
+}
+function cont() {
+  if (!S.game) return menu();
+  G = S.game; G.events = []; runId++; S.game = null; save();
+  sparks = []; rings = []; texts = []; closeOv(); updateTop();
+  state = "countdown"; cdT = 0; sfx.tick();
+}
+function updateTop() {
+  $("#scoreTxt").textContent = G ? G.score.toLocaleString() : "0";
+  $("#waveTxt").textContent = G ? G.wave : "1";
+  $("#lives").textContent = G ? (G.lives > 5 ? "▲×" + G.lives : "▲".repeat(Math.max(0, G.lives))) : "▲▲▲";
+  $("#soundBtn").style.opacity = S.sound ? 1 : .45;
+  const playing = G && (state === "play" || state === "countdown");
+  $("#bombBtn").classList.toggle("hide", !playing);
+  if (G) { $("#bombN").textContent = G.bombs; $("#bombBtn").disabled = !G.bombs; }
+}
+function say(text, x, y, color = "#fff", big = false, life = 1.1) { texts.push({ text, x, y, color, big, t: 0, life }); }
+function burst(x, y, colors, n = 12, sp = 160) {
+  for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, v = sp * (.3 + Math.random() * .9); sparks.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, t: 0, life: .3 + Math.random() * .45, c: colors[i % colors.length], r: 1.5 + Math.random() * 2.5 }); }
+}
+const FOE_COLORS = { gloop: ["#7dff8a", "#2fae4a"], dart: ["#ff8fc8", "#d8407e"], rock: ["#c9a27a", "#7a5838"], pebble: ["#c9a27a", "#7a5838"], spinner: ["#ffe066", "#e0a100"], zapper: ["#c49bff", "#6a3fcc"], boss: ["#7dff8a", "#2fae4a", "#ffe066"] };
+const ITEM_SAY = { power: "Power up!", shield: "Shield!", bomb: "+1 bomb", gem: "+100", life: "Extra ship!" };
+function handleEvents() {
+  for (const e of G.events) {
+    if (e.type === "shoot") sfx.shoot();
+    else if (e.type === "hit") sfx.hit();
+    else if (e.type === "kill") {
+      sfx.pop(e.r); burst(e.x, e.y, FOE_COLORS[e.foe], e.r > 18 ? 22 : 12, e.r > 18 ? 200 : 150);
+      rings.push({ x: e.x, y: e.y, r: e.r * .6, t: 0, c: FOE_COLORS[e.foe][0] });
+      if (e.foe !== "boss") say("+" + e.pts, e.x, e.y - 10, "#fff");
+    }
+    else if (e.type === "pew") sfx.pew();
+    else if (e.type === "zap" || e.type === "bossFire") sfx.zap();
+    else if (e.type === "ouch") { sfx.ouch(); shake = 12; flash = .8; burst(G.ship.x, G.ship.y, ["#5ff0d0", "#fff", "#ff9a5c"], 20, 200); if (e.lives > 0) say(e.lives === 1 ? "Last ship!" : "Ouch!", E.W / 2, E.H * .55, "#ff9a9a", true); }
+    else if (e.type === "shieldPop") { sfx.shield(); rings.push({ x: G.ship.x, y: G.ship.y, r: 26, t: 0, c: "#8ff7ff" }); }
+    else if (e.type === "item") { sfx.item(); say(ITEM_SAY[e.item], e.x, e.y - 14, "#ffe066"); }
+    else if (e.type === "bomb") { sfx.bomb(); flash = 1; shake = 14; rings.push({ x: G.ship.x, y: G.ship.y, r: 20, t: 0, c: "#fff", big: true }); }
+    else if (e.type === "wave") { if (e.wave > 1) sfx.wave(); if (e.boss) setTimeout(() => state === "play" && sfx.boss(), 400); }
+    else if (e.type === "waveClear") { if (e.bonus) say("Perfect wave! +" + e.bonus, E.W / 2, E.H * .45, "#5ff0d0", true, 1.6); S.topWave = Math.max(S.topWave, e.wave); }
+    else if (e.type === "bossDown") { sfx.bossDown(); shake = 18; flash = 1; for (let i = 0; i < 6; i++) burst(e.x + (Math.random() - .5) * 80, e.y + (Math.random() - .5) * 60, ["#7dff8a", "#ffe066", "#fff", "#2fae4a"], 16, 240); say("Mega Gloop popped!", E.W / 2, E.H * .4, "#ffe066", true, 2); }
+    else if (e.type === "over") gameOver();
+  }
+  G.events = [];
+  updateTop();
+}
+function gameOver() {
+  state = "over"; S.games++; S.game = null;
+  sfx.over();
+  const best = G.score > S.top && G.score > 0;
+  if (best) S.top = G.score;
+  S.topWave = Math.max(S.topWave, G.wave);
+  S.runs.push({ score: G.score, wave: G.wave, date: new Date().toISOString().slice(0, 10) });
+  S.runs.sort((a, b) => b.score - a.score); S.runs = S.runs.slice(0, 15); save();
+  if (G.score > 0) HUB.submit("score", G.score);
+  HUB.submit("wave", G.wave);
+  updateTop();
+  const id = runId;
+  setTimeout(() => {
+    if (id !== runId || state !== "over") return;
+    show(`<h2>Game over</h2>
+      <div class="row"><div><small>SCORE</small><b>${G.score.toLocaleString()}</b></div><div><small>WAVE</small><b>${G.wave}</b></div></div>
+      ${best ? `<div class="badge">New high score!</div>` : `<p class="muted">Best: ${S.top.toLocaleString()} · furthest wave ${S.topWave}</p>`}
+      <p class="muted">${G.kills} critters swept${G.bossN ? " · " + G.bossN + " Mega Gloop" + (G.bossN > 1 ? "s" : "") + " popped" : ""}</p>
+      <button class="btn" onclick="newGame()">Play again</button><button class="btn alt" onclick="HUB.open('score')">Scoreboard</button><button class="btn dim" onclick="menu()">Menu</button>`);
+    const card = $("#card"); card.classList.add("wait"); setTimeout(() => card.classList.remove("wait"), 600);
+  }, 1300);
+}
+
+// ---------- overlays ----------
+function show(html) { const c = $("#card"); c.className = "card"; c.innerHTML = html; $("#ov").classList.add("on"); }
+function closeOv() { $("#ov").classList.remove("on"); }
+function menu() {
+  if (G && (state === "play" || state === "paused" || state === "countdown")) { S.game = G; save(); }
+  state = "menu"; runId++; G = null; updateTop();
+  const c = S.game;
+  show(`<h1>Star Sweeper</h1><p class="muted">Sweep the grumpy critters out of space!</p>
+    ${c ? `<button class="btn alt" onclick="cont()">Continue · wave ${c.wave}</button>` : ""}
+    <button class="btn" onclick="newGame()">${c ? "New game" : "Play"}</button>
+    <p class="muted">High score ${S.top.toLocaleString()} · furthest wave ${Math.max(1, S.topWave)}</p>
+    <button class="btn alt" onclick="HUB.open('score')">Online scoreboard</button>
+    <button class="btn dim" onclick="scores()">My high scores</button>
+    <button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="HUB.home()">Play a different game</button>`);
+}
+function scores() {
+  show(`<h2>High scores</h2>
+    <div class="row"><div><small>BEST SCORE</small><b>${S.top.toLocaleString()}</b></div><div><small>FURTHEST WAVE</small><b>${Math.max(1, S.topWave)}</b></div></div>
+    ${S.runs.length ? `<table>${S.runs.slice(0, 10).map((r, i) => `<tr><td>${i + 1}</td><td>${r.score.toLocaleString()}</td><td>Wave ${r.wave}<br><small>${r.date}</small></td></tr>`).join("")}</table>` : `<p class="muted">No games yet. Off you go!</p>`}
+    <p class="muted">${S.games} game${S.games === 1 ? "" : "s"} played</p>
+    <button class="btn" onclick="menu()">Back</button>`);
+}
+function help() {
+  show(`<h2>How to play</h2><ul>
+    <li><b>Slide your finger</b> anywhere to fly: the ship moves with your finger but never sits under it. It fires by itself.</li>
+    <li>Sweep every critter in a wave to start the next. Every 5th wave, the <b>Mega Gloop</b> shows up.</li>
+    <li>Dodge the critters and their glowing shots. You have 3 ships, and a hit costs one power level.</li>
+    <li><b>BOMB</b> clears every shot on the screen and hurts every critter. You start with 2.</li>
+    <li>Get through a wave without a hit for a <b>Perfect wave</b> bonus.</li></ul>
+    <div class="pics">${["gloop", "dart", "rock", "spinner", "zapper"].map(k => `<canvas data-foe="${k}" width="68" height="68"></canvas><span><b>${NAMES[k]}</b>${{ gloop: ": wobbles down", dart: ": zooms at you", rock: ": tough, breaks into pebbles", spinny: "", spinner: ": flies across and drops shots", zapper: ": stops and aims at you" }[k]}</span>`).join("")}
+    ${["power", "shield", "bomb", "gem"].map(k => `<canvas data-item="${k}" width="68" height="68"></canvas><span><b>${{ power: "Power", shield: "Shield", bomb: "Bomb", gem: "Star gem" }[k]}</b>${{ power: ": more shots at once (4 levels)", shield: ": takes one hit for you", bomb: ": one more bomb", gem: ": 100 points" }[k]}</span>`).join("")}</div>
+    <p><b>Keys:</b> arrows or WASD fly, B or Space bombs, P pauses. With a mouse, the ship follows it.</p>
+    <button class="btn" onclick="${state === "paused" ? "pause()" : "menu()"}">Back</button>`);
+  document.querySelectorAll("canvas[data-foe]").forEach(c => { const g = c.getContext("2d"); g.translate(34, 34); g.scale(1.5, 1.5); drawFoe(g, { type: c.dataset.foe, r: E.FOES[c.dataset.foe].r * .9, t: 1, flash: 0, x: 0, y: 0 }, true); });
+  document.querySelectorAll("canvas[data-item]").forEach(c => { const g = c.getContext("2d"); g.translate(34, 34); g.scale(2.2, 2.2); drawItem(g, c.dataset.item); });
+}
+function pause() {
+  if (!G || !["play", "countdown"].includes(state)) return;
+  state = "paused"; S.game = G; save(); updateTop();
+  show(`<h2>Paused</h2><p class="muted">Wave ${G.wave} · ${G.score.toLocaleString()} points</p>
+    <button class="btn" onclick="resume()">Resume</button><button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="menu()">Menu</button>`);
+}
+function resume() { if (state !== "paused") return; S.game = null; save(); closeOv(); state = "countdown"; cdT = 0; sfx.tick(); updateTop(); }
+$("#pauseBtn").onclick = () => state === "play" || state === "countdown" ? pause() : state === "paused" ? resume() : null;
+$("#soundBtn").onclick = () => { S.sound = !S.sound; save(); updateTop(); if (S.sound) sfx.item(); };
+$("#bombBtn").addEventListener("pointerdown", e => { e.preventDefault(); e.stopPropagation(); if (G && state === "play") { E.bomb(G); handleEvents(); } });
+window.swBack = () => {
+  if (state === "play" || state === "countdown") { pause(); return true; }
+  if (state === "paused") { resume(); return true; }
+  if (state === "over") { menu(); return true; }
+  if ($("#ov").classList.contains("on") && !/<h1>/.test($("#card").innerHTML)) { menu(); return true; }
+  return false;
+};
+document.addEventListener("visibilitychange", () => { if (document.hidden && (state === "play" || state === "countdown")) pause(); });
+
+// ---------- controls: slide anywhere (the ship moves with the finger, offset), mouse follows ----------
+let drag = null;
+const toWorld = (cx, cy) => { const r = cv.getBoundingClientRect(); return [(cx - r.left - ox) / s, (cy - r.top - oy) / s]; };
+cv.addEventListener("pointerdown", e => {
+  if (!G || state !== "play") return;
+  e.preventDefault(); cv.setPointerCapture(e.pointerId);
+  drag = { id: e.pointerId, x: e.clientX, y: e.clientY, sx: G.ship.x, sy: G.ship.y };
+});
+cv.addEventListener("pointermove", e => {
+  if (!G || state !== "play") return;
+  if (e.pointerType === "mouse") { const [x, y] = toWorld(e.clientX, e.clientY); E.moveShip(G, x, y); return; }
+  if (!drag || drag.id !== e.pointerId) return;
+  E.moveShip(G, drag.sx + (e.clientX - drag.x) / s * 1.25, drag.sy + (e.clientY - drag.y) / s * 1.25);
+  if (G.ship.x <= 16 || G.ship.x >= E.W - 16 || G.ship.y <= E.SHIP_TOP || G.ship.y >= E.H - 30) drag = { ...drag, x: e.clientX, y: e.clientY, sx: G.ship.x, sy: G.ship.y };
+});
+const endDrag = e => { if (drag && drag.id === e.pointerId) drag = null; };
+cv.addEventListener("pointerup", endDrag); cv.addEventListener("pointercancel", endDrag);
+const keys = {};
+document.addEventListener("keydown", e => {
+  if (e.key === "p" || e.key === "P" || e.key === "Escape") { $("#pauseBtn").click(); return; }
+  if ((e.key === " " || e.key === "b" || e.key === "B") && G && state === "play") { e.preventDefault(); if (!e.repeat) { E.bomb(G); handleEvents(); } return; }
+  if (e.key === " " && state === "menu" && /<h1>/.test($("#card").innerHTML)) { e.preventDefault(); (S.game ? cont : newGame)(); return; }
+  if (e.key === "Enter" && state === "over" && !$("#card").classList.contains("wait")) newGame();
+  keys[e.key.toLowerCase()] = true; if (e.key.startsWith("Arrow")) e.preventDefault();
+});
+document.addEventListener("keyup", e => { keys[e.key.toLowerCase()] = false; });
+
+// ---------- drawing ----------
+function eyes(g, x, y, sep, r, look = 0, angry = false) {
+  for (const sx of [-1, 1]) {
+    g.fillStyle = "#fff"; g.beginPath(); g.arc(x + sx * sep, y, r, 0, 7); g.fill();
+    g.fillStyle = "#1b1030"; g.beginPath(); g.arc(x + sx * sep + look, y + r * .25, r * .55, 0, 7); g.fill();
+    if (angry) { g.strokeStyle = "#1b1030"; g.lineWidth = r * .45; g.beginPath(); g.moveTo(x + sx * sep - sx * r * 1.1, y - r * .75); g.lineTo(x + sx * sep + sx * r * .7, y - r * 1.4); g.stroke(); }
+  }
+}
+function drawFoe(g, e, still) {
+  const c = FOE_COLORS[e.type], r = e.r, t = still ? 1 : e.t;
+  g.save(); g.translate(e.x, e.y);
+  if (e.flash > 0) g.filter = "brightness(2.2)";
+  if (e.type === "gloop" || e.type === "boss") {             // jelly blob with a wavy skirt
+    const sq = 1 + Math.sin(t * 6) * .06; g.scale(1 / sq, sq);
+    const gr = g.createRadialGradient(-r * .3, -r * .4, r * .1, 0, 0, r * 1.1); gr.addColorStop(0, "#d8ffd8"); gr.addColorStop(.35, c[0]); gr.addColorStop(1, c[1]);
+    g.fillStyle = gr; g.beginPath(); g.moveTo(-r, r * .3); g.arc(0, r * .3, r, Math.PI, 0);
+    for (let i = 0; i <= 6; i++) g.lineTo(r - i * r / 3, r * .3 + (i % 2 ? r * .45 : r * .15) + Math.sin(t * 8 + i) * r * .06);
+    g.closePath(); g.fill();
+    g.fillStyle = "#ffffff70"; g.beginPath(); g.ellipse(-r * .38, -r * .38, r * .22, r * .13, -.6, 0, 7); g.fill();
+    if (e.type === "boss") {                                   // a crown of spikes
+      g.fillStyle = c[2]; for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(i * r * .28 - r * .12, -r * .62); g.lineTo(i * r * .28, -r * .62 - r * (.35 + (i ? 0 : .15))); g.lineTo(i * r * .28 + r * .12, -r * .62); g.fill(); }
+      eyes(g, 0, 0, r * .32, r * .2, Math.sin(t) * r * .05, true);
+      g.strokeStyle = "#1b1030"; g.lineWidth = r * .07; g.beginPath(); g.arc(0, r * .55, r * .25, 1.1 * Math.PI, 1.9 * Math.PI); g.stroke();
+    } else eyes(g, 0, -r * .05, r * .32, r * .24, Math.sin(t * 2) * r * .06);
+  } else if (e.type === "dart") {                            // a pink arrow fish
+    const ang = Math.atan2(e.vx || 0, e.vy || 1);
+    g.rotate(-ang);
+    g.fillStyle = c[1]; g.beginPath(); g.moveTo(-r * .9, -r * 1.1); g.lineTo(0, -r * .5); g.lineTo(r * .9, -r * 1.1); g.lineTo(0, -r * .2); g.fill();
+    const gr = g.createLinearGradient(-r, 0, r, 0); gr.addColorStop(0, c[1]); gr.addColorStop(.5, c[0]); gr.addColorStop(1, c[1]);
+    g.fillStyle = gr; g.beginPath(); g.moveTo(0, r * 1.2); g.quadraticCurveTo(r * 1.1, -r * .2, 0, -r * .7); g.quadraticCurveTo(-r * 1.1, -r * .2, 0, r * 1.2); g.fill();
+    g.fillStyle = "#fff"; g.beginPath(); g.arc(0, r * .25, r * .32, 0, 7); g.fill(); g.fillStyle = "#1b1030"; g.beginPath(); g.arc(0, r * .35, r * .17, 0, 7); g.fill();
+  } else if (e.type === "rock" || e.type === "pebble") {     // lumpy space rock with craters
+    g.rotate(t * (e.spin || 1));
+    g.fillStyle = c[1]; g.beginPath();
+    for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2, rr = r * (.85 + ((i * 37 + (e.id || 3)) % 7) / 30); g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); }
+    g.closePath(); g.fill();
+    g.fillStyle = c[0]; g.beginPath(); g.arc(-r * .1, -r * .1, r * .72, 0, 7); g.fill();
+    g.fillStyle = c[1]; for (const [x, y, rr] of [[.25, .1, .2], [-.3, -.25, .14], [-.15, .35, .12]]) { g.beginPath(); g.arc(x * r, y * r, rr * r, 0, 7); g.fill(); }
+  } else if (e.type === "spinner") {                         // a spinning star with one eye
+    g.save(); g.rotate(t * 4);
+    g.fillStyle = c[1]; g.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5, rr = i % 2 ? r * .55 : r * 1.1; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.closePath(); g.fill();
+    g.fillStyle = c[0]; g.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5, rr = i % 2 ? r * .45 : r * .92; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.closePath(); g.fill();
+    g.restore();
+    g.fillStyle = "#fff"; g.beginPath(); g.arc(0, 0, r * .36, 0, 7); g.fill(); g.fillStyle = "#1b1030"; g.beginPath(); g.arc(0, r * .08, r * .2, 0, 7); g.fill();
+  } else if (e.type === "zapper") {                          // purple orb with an antenna that glows before it shoots
+    g.strokeStyle = c[1]; g.lineWidth = 2.5; g.beginPath(); g.moveTo(0, -r * .8); g.lineTo(0, -r * 1.4); g.stroke();
+    const glow = e.charge ? .6 + Math.sin(t * 30) * .4 : .3;
+    g.fillStyle = `rgba(255,120,200,${glow})`; g.beginPath(); g.arc(0, -r * 1.5, r * .3, 0, 7); g.fill();
+    const gr = g.createRadialGradient(-r * .3, -r * .3, 1, 0, 0, r); gr.addColorStop(0, "#efe0ff"); gr.addColorStop(.4, c[0]); gr.addColorStop(1, c[1]);
+    g.fillStyle = gr; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill();
+    g.fillStyle = "#1b1030"; g.beginPath(); g.ellipse(0, r * .15, r * .55, r * .3, 0, 0, 7); g.fill();
+    g.fillStyle = e.charge ? "#ff7ac8" : "#8ff7ff"; g.beginPath(); g.arc(Math.sin(t * 2) * r * .3, r * .15, r * .16, 0, 7); g.fill();
+  }
+  g.restore();
+}
+function drawItem(g, type) {
+  const col = { power: "#ff9a3d", shield: "#3fd6f0", bomb: "#ff4d6d", gem: "#b48cff", life: "#5ff0d0" }[type];
+  g.fillStyle = col + "55"; g.beginPath(); g.arc(0, 0, 12, 0, 7); g.fill();
+  g.fillStyle = col; g.beginPath(); g.arc(0, 0, 9.5, 0, 7); g.fill();
+  g.fillStyle = "#fff"; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fill();
+  g.fillStyle = col; g.strokeStyle = col; g.lineWidth = 2; g.lineCap = "round"; g.lineJoin = "round";
+  if (type === "power") { g.beginPath(); g.moveTo(0, -4.5); g.lineTo(4, 0); g.lineTo(1.6, 0); g.lineTo(1.6, 4); g.lineTo(-1.6, 4); g.lineTo(-1.6, 0); g.lineTo(-4, 0); g.closePath(); g.fill(); }
+  else if (type === "shield") { g.beginPath(); g.arc(0, 0, 4.2, 0, 7); g.stroke(); g.fillStyle = col + "88"; g.fill(); }
+  else if (type === "bomb") { g.beginPath(); g.arc(-.5, 1, 3.6, 0, 7); g.fill(); g.beginPath(); g.moveTo(1.8, -1.8); g.lineTo(3.5, -4); g.stroke(); }
+  else if (type === "gem") { g.beginPath(); g.moveTo(0, -4.5); g.lineTo(4, -1); g.lineTo(0, 4.5); g.lineTo(-4, -1); g.closePath(); g.fill(); }
+  else if (type === "life") { g.beginPath(); g.moveTo(0, -4.5); g.lineTo(4, 4); g.lineTo(0, 2); g.lineTo(-4, 4); g.closePath(); g.fill(); }
+}
+function drawShip(g, sh) {
+  if (sh.inv > 0 && Math.sin(T * 30) > .2 && state === "play") return;
+  g.save(); g.translate(sh.x, sh.y);
+  // twin flames
+  for (const sx of [-6, 6]) { const fl = 9 + Math.sin(T * 40 + sx) * 3; const gr = g.createLinearGradient(0, 10, 0, 10 + fl); gr.addColorStop(0, "#fff6b0"); gr.addColorStop(.5, "#ff9a3d"); gr.addColorStop(1, "transparent"); g.fillStyle = gr; g.beginPath(); g.moveTo(sx - 3.5, 10); g.lineTo(sx, 10 + fl); g.lineTo(sx + 3.5, 10); g.fill(); }
+  // wings
+  g.fillStyle = "#ff7a45"; g.beginPath(); g.moveTo(-8, 0); g.lineTo(-19, 10); g.lineTo(-17, 13); g.lineTo(-7, 9); g.fill(); g.beginPath(); g.moveTo(8, 0); g.lineTo(19, 10); g.lineTo(17, 13); g.lineTo(7, 9); g.fill();
+  // round body
+  const gr = g.createLinearGradient(-11, 0, 11, 0); gr.addColorStop(0, "#c9d6f5"); gr.addColorStop(.45, "#ffffff"); gr.addColorStop(1, "#9fb0dc");
+  g.fillStyle = gr; g.beginPath(); g.moveTo(0, -18); g.bezierCurveTo(12, -12, 12, 6, 9, 12); g.lineTo(-9, 12); g.bezierCurveTo(-12, 6, -12, -12, 0, -18); g.fill();
+  g.fillStyle = "#3fd6b4"; g.fillRect(-9, 6, 18, 3);
+  // bubble cockpit
+  const cp = g.createRadialGradient(-2, -7, 1, 0, -5, 7); cp.addColorStop(0, "#e8ffff"); cp.addColorStop(1, "#2fa8d8");
+  g.fillStyle = cp; g.beginPath(); g.arc(0, -5, 6, 0, 7); g.fill();
+  g.fillStyle = "#ffffffcc"; g.beginPath(); g.arc(-2, -7.5, 1.8, 0, 7); g.fill();
+  if (sh.shield > 0) { const a = sh.shield < 2.5 && Math.sin(T * 16) > 0 ? .25 : .55; g.strokeStyle = `rgba(143,247,255,${a})`; g.lineWidth = 2.5; g.beginPath(); g.arc(0, -2, 24, 0, 7); g.stroke(); g.fillStyle = `rgba(143,247,255,${a * .25})`; g.fill(); }
+  g.restore();
+}
+function draw(dt) {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, cw, ch);
+  ctx.translate(ox, oy); ctx.scale(s, s);
+  if (shake > .3) { ctx.translate((Math.random() - .5) * shake, (Math.random() - .5) * shake); shake *= .86; }
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, E.W, E.H); ctx.clip();
+  const sky = ctx.createLinearGradient(0, 0, 0, E.H); sky.addColorStop(0, "#0b1030"); sky.addColorStop(1, "#1b2560");
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, E.W, E.H);
+  for (const p of PLANETS) {
+    const gr = ctx.createRadialGradient(p.x - p.r * .4, p.y - p.r * .4, 2, p.x, p.y, p.r); gr.addColorStop(0, p.c[0]); gr.addColorStop(1, p.c[1]);
+    ctx.globalAlpha = .55; ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill();
+    if (p.ring) { ctx.strokeStyle = p.c[0]; ctx.lineWidth = 3; ctx.beginPath(); ctx.ellipse(p.x, p.y, p.r * 1.7, p.r * .45, -.3, 0, 7); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+  }
+  for (const st of STARS) { const a = .35 + st.l * .25 + Math.sin(T * 2 + st.tw) * .15; ctx.fillStyle = `rgba(255,255,255,${a})`; ctx.fillRect(st.x, st.y, 1 + st.l * .6, 1 + st.l * .6); }
+  if (G) {
+    for (const it of G.items) { ctx.save(); ctx.translate(it.x, it.y); drawItem(ctx, it.type); ctx.restore(); }
+    for (const e of G.foes) drawFoe(ctx, e);
+    // the ship's shots: glowing capsules
+    ctx.fillStyle = "#8ff7ff"; for (const p of G.shots) { ctx.globalAlpha = .35; ctx.fillRect(p.x - 3, p.y - 5, 6, 14); ctx.globalAlpha = 1; ctx.beginPath(); ctx.ellipse(p.x, p.y, 2, 6, Math.atan2(p.vx, -p.vy), 0, 7); ctx.fill(); }
+    if (state !== "over") drawShip(ctx, G.ship);
+    // critter shots: pink orbs with a white core
+    for (const b of G.bullets) { ctx.fillStyle = "#ff5d9a66"; ctx.beginPath(); ctx.arc(b.x, b.y, E.BULLET_R + 3, 0, 7); ctx.fill(); ctx.fillStyle = "#ff5d9a"; ctx.beginPath(); ctx.arc(b.x, b.y, E.BULLET_R, 0, 7); ctx.fill(); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(b.x, b.y, 2, 0, 7); ctx.fill(); }
+  }
+  for (const r of rings) { const a = 1 - r.t / (r.big ? .7 : .4); if (a <= 0) continue; ctx.globalAlpha = a; ctx.strokeStyle = r.c; ctx.lineWidth = r.big ? 6 : 3; ctx.beginPath(); ctx.arc(r.x, r.y, r.r + r.t * (r.big ? 900 : 120), 0, 7); ctx.stroke(); }
+  ctx.globalAlpha = 1;
+  for (const p of sparks) { const a = 1 - p.t / p.life; if (a <= 0) continue; ctx.globalAlpha = a; ctx.fillStyle = p.c; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill(); }
+  ctx.globalAlpha = 1;
+  ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
+  if (G) {
+    const boss = G.foes.find(e => e.type === "boss");
+    if (boss) {                                    // boss health bar
+      ctx.fillStyle = "#00000088"; ctx.fillRect(40, 12, E.W - 80, 10); ctx.fillStyle = "#7dff8a"; ctx.fillRect(41, 13, (E.W - 82) * Math.max(0, boss.hp / boss.max), 8);
+      ctx.font = "600 11px Fredoka,sans-serif"; ctx.fillStyle = "#fff"; ctx.fillText("MEGA GLOOP", E.W / 2, 32);
+    }
+    if (G.banner > 0 && state !== "over") {
+      const a = Math.min(1, G.banner / .4), boss2 = G.wave % 5 === 0;
+      ctx.globalAlpha = a; ctx.font = "700 40px Fredoka,sans-serif"; ctx.lineWidth = 8; ctx.strokeStyle = "#0b1030cc";
+      const msg = boss2 ? "Boss wave!" : "Wave " + G.wave;
+      ctx.strokeText(msg, E.W / 2, E.H * .38); ctx.fillStyle = boss2 ? "#ff7ab0" : "#5ff0d0"; ctx.fillText(msg, E.W / 2, E.H * .38);
+      ctx.font = "600 17px Fredoka,sans-serif"; ctx.lineWidth = 5; const sub = boss2 ? "Here comes the Mega Gloop" : G.wave === 1 ? "Slide anywhere to fly" : "Get ready…";
+      ctx.strokeText(sub, E.W / 2, E.H * .38 + 36); ctx.fillStyle = "#fff"; ctx.fillText(sub, E.W / 2, E.H * .38 + 36);
+      ctx.globalAlpha = 1;
+    }
+    // gun level pips, bottom left
+    for (let i = 0; i < 4; i++) { ctx.fillStyle = i < G.ship.power ? "#ff9a3d" : "#ffffff30"; ctx.fillRect(12 + i * 12, E.H - 18, 9, 9); }
+    ctx.font = "600 10px Fredoka,sans-serif"; ctx.textAlign = "left"; ctx.fillStyle = "#ffffffaa"; ctx.fillText("POWER", 12, E.H - 26); ctx.textAlign = "center";
+  }
+  for (const t of texts) {
+    const a = t.t < t.life - .4 ? 1 : Math.max(0, (t.life - t.t) / .4), sc = t.t < .12 ? t.t / .12 : 1;
+    ctx.globalAlpha = a; ctx.font = `700 ${(t.big ? 26 : 13) * sc}px Fredoka,sans-serif`;
+    const x = Math.max(60, Math.min(E.W - 60, t.x)), y = t.y - t.t * (t.big ? 14 : 34);
+    ctx.lineWidth = t.big ? 6 : 4; ctx.strokeStyle = "#0b1030cc"; ctx.strokeText(t.text, x, y); ctx.fillStyle = t.color; ctx.fillText(t.text, x, y);
+  }
+  ctx.globalAlpha = 1;
+  if (state === "countdown") {
+    const n = 3 - Math.floor(cdT / .5);
+    ctx.font = "700 76px Fredoka,sans-serif"; ctx.lineWidth = 10; ctx.strokeStyle = "#0b1030cc"; ctx.strokeText(n, E.W / 2, E.H * .45); ctx.fillStyle = "#5ff0d0"; ctx.fillText(n, E.W / 2, E.H * .45);
+  }
+  if (flash > 0) { ctx.fillStyle = `rgba(255,255,255,${flash * .5})`; ctx.fillRect(0, 0, E.W, E.H); }
+  ctx.restore();
+}
+
+// ---------- loop ----------
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now; T += dt;
+  const speed = G && state === "play" ? 1 : .3;
+  for (const st of STARS) { st.y += (20 + st.l * 35) * dt * speed; if (st.y > E.H) { st.y -= E.H; st.x = Math.random() * E.W; } }
+  for (const p of PLANETS) { p.y += 8 * dt * speed; if (p.y > E.H + 80) p.y -= E.H + 900; }
+  if (G && state === "play") {
+    const kx = (keys.arrowright || keys.d ? 1 : 0) - (keys.arrowleft || keys.a ? 1 : 0), ky = (keys.arrowdown || keys.s ? 1 : 0) - (keys.arrowup || keys.w ? 1 : 0);
+    if (kx || ky) E.moveShip(G, G.ship.x + kx * 300 * dt, G.ship.y + ky * 300 * dt);
+    E.tick(G, dt); if (G.events.length) handleEvents();
+  } else if (state === "countdown") {
+    const before = Math.floor(cdT / .5); cdT += dt;
+    if (cdT >= 1.5) { state = "play"; updateTop(); } else if (Math.floor(cdT / .5) !== before) sfx.tick();
+  }
+  flash = Math.max(0, flash - dt * 3);
+  for (const r of rings) r.t += dt; rings = rings.filter(r => r.t < (r.big ? .7 : .4));
+  for (const p of sparks) { p.t += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= .98; p.vy *= .98; }
+  sparks = sparks.filter(p => p.t < p.life).slice(-400);
+  for (const t of texts) t.t += dt; texts = texts.filter(t => t.t < t.life);
+  draw(dt);
+  requestAnimationFrame(frame);
+}
+resize(); updateTop();
+HUB.init({ game: "star-sweeper", accent: "#3fd6b4" });
+HUB.sync({ score: S.top || 0, wave: S.topWave || 0 });
+if (!S.help) { S.help = true; save(); help(); } else menu();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
