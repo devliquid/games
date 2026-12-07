@@ -44,12 +44,13 @@ to that versionCode, and the older apps show an **Update** button instead.
 
 Apps are listed in `apps.json`, with their pictures in `apps/<id>/` (icon, banner, screenshots as
 JPEGs about 720 px wide). Each entry has the description (intro, sections of bullet points, fine
-print), a `windows` download and an `android` link. The Windows button looks up the newest
-installer on the app's GitHub Releases when the page opens (`repo` + an `asset` name pattern), so
-a new release needs no change here; `fallback` is used if GitHub can't be reached.
+print) and `downloads`: one box per platform (Windows, Linux, Android), the first file as the big
+button and any others as small links. Files with an `asset` name pattern are looked up on the app's
+GitHub Releases (`repo`) when the page opens, so a new release needs no change here; `fallback` is
+used if GitHub can't be reached.
 
 Breaker 40 CB's Android version is in closed testing, so its button opens the tester sign-up link.
-When it's public on Google Play, change `android.url` to
+When it's public on Google Play, change the Android `url` in its downloads to
 https://play.google.com/store/apps/details?id=com.breaker40.cb and drop the note.
 
 ## Layout

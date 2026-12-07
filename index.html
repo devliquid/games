@@ -41,6 +41,7 @@
   ol{margin:0;padding-left:22px}
   li{margin:6px 0}
   .note{color:var(--mute);font-size:15px;margin-top:14px}
+  code{background:#0004;border-radius:6px;padding:1px 6px;font-size:14px}
   footer{text-align:center;color:var(--mute);font-size:14px;margin-top:40px}
   noscript{display:block;text-align:center;color:var(--gold)}
   .btn.sb{flex:0 0 100%;background:none;color:var(--ink);border:1px solid var(--line);box-shadow:none;padding:9px 14px}
@@ -85,6 +86,8 @@
   .dl h3{margin:0;color:var(--ink);font-size:17px}
   .dl p{margin:0;font-size:14px;color:var(--mute)}
   .dl .btn{flex:none}
+  .dl p.more{display:flex;flex-direction:column;gap:4px}
+  .dl p.more a{color:var(--mint)}
   .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
   .links a{color:var(--mint)}
   #zoom{position:fixed;inset:0;z-index:50;background:#000d;display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
@@ -132,7 +135,7 @@
   <div class="page" id="page-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
   <header>
     <h1><span>Free Apps</span></h1>
-    <p>Handy apps made for friends and family, for Android and Windows.</p>
+    <p>Handy apps made for friends and family, for Android, Windows and Linux.</p>
     <div class="badges"><span class="badge">No ads</span><span class="badge">No purchases</span><span class="badge">No account</span><span class="badge">No tracking</span></div>
   </header>
   <div id="apps"></div>
@@ -143,6 +146,15 @@
       <li>Click <b>Download for Windows</b> and open the file when it has downloaded.</li>
       <li>If Windows says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Windows says this about apps from small makers that haven't bought a code-signing certificate.</li>
       <li>Follow the installer. The app keeps itself up to date after that.</li>
+    </ol>
+  </section>
+
+  <section class="help" id="install-linux">
+    <h2>Installing on Linux</h2>
+    <ol>
+      <li><b>AppImage</b> (any distro): make it runnable with <code>chmod +x Breaker40-CB-*.AppImage</code>, or tick <b>Allow executing file as program</b> in the file's Properties, then double-click it.</li>
+      <li>If it says FUSE is missing, install it with <code>sudo apt install libfuse2t64</code> (<code>libfuse2</code> on Ubuntu 22.04 and older).</li>
+      <li><b>.deb</b> (Ubuntu, Mint, Debian): run <code>sudo apt install ./breaker40-cb_*.deb</code>. It shows up in the app menu as Breaker 40 CB.</li>
     </ol>
   </section>
   </div>
@@ -172,7 +184,7 @@ fetch('games.json').then(r => r.json()).then(games => {
 
 // ---------- tabs ----------
 function showPage() {
-  const apps = location.hash === '#apps' || location.hash.startsWith('#app-') || location.hash === '#install-windows';
+  const apps = location.hash === '#apps' || location.hash.startsWith('#app-') || location.hash === '#install-windows' || location.hash === '#install-linux';
   for (const [id, on] of [['games', !apps], ['apps', apps]]) {
     document.getElementById('page-' + id).hidden = !on;
     document.getElementById('tab-' + id).setAttribute('aria-selected', on);
@@ -183,6 +195,17 @@ window.addEventListener('hashchange', showPage); showPage();
 
 // ---------- apps ----------
 const fmtMB = n => (n / 1048576).toFixed(0) + ' MB';
+const releases = {};   // one GitHub lookup per repo, shared by its buttons
+const releaseOf = repo => releases[repo] || (releases[repo] = fetch(`https://api.github.com/repos/${repo}/releases/latest`).then(r => r.ok ? r.json() : Promise.reject()));
+// one platform's box: the main button, any other files as small links, and a line about it
+function dlCard(a, d, di) {
+  const [main, ...rest] = d.files, href = f => esc(f.url || f.fallback), id = fi => `${esc(a.id)}|${di}|${fi}`;
+  const meta = d.repo ? `Version ${esc(d.fallbackVersion)}${main.note ? ' · ' + esc(main.note) : ''} · ${esc(d.needs)}` : `${esc(d.needs)}.${d.note ? ' ' + esc(d.note) : ''}`;
+  return `<div><h3>${esc(d.platform)}</h3>
+    <a class="btn${d.platform === 'Android' ? ' alt' : ''}" data-dl="${id(0)}" href="${href(main)}">${esc(main.label)}</a>
+    <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
+    ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
+}
 fetch('apps.json').then(r => r.json()).then(apps => {
   document.getElementById('apps').innerHTML = apps.map(a => `
     <article class="app" id="app-${esc(a.id)}">
@@ -190,8 +213,7 @@ fetch('apps.json').then(r => r.json()).then(apps => {
       <div class="body">
         <div class="top"><img src="${esc(a.icon)}" alt=""><div><h2>${esc(a.name)}</h2><p class="tag">${esc(a.tagline)}</p></div></div>
         <div class="dl">
-          ${a.windows ? `<div><h3>Windows</h3><a class="btn" data-win="${esc(a.id)}" href="${esc(a.windows.fallback)}">Download for Windows</a><p data-win-meta="${esc(a.id)}">Version ${esc(a.windows.fallbackVersion)} · ${esc(a.windows.needs)}</p></div>` : ''}
-          ${a.android ? `<div><h3>Android</h3><a class="btn alt" href="${esc(a.android.url)}">${esc(a.android.label)}</a><p>${esc(a.android.needs)}. ${esc(a.android.note || '')}</p></div>` : ''}
+          ${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}
         </div>
         <p class="desc">${esc(a.intro)}</p>
         <div class="shots">${a.screenshots.map((s, i) => `<button data-zoom="${esc(s)}" aria-label="Bigger picture ${i + 1}"><img src="${esc(s)}" alt="${esc(a.name)} picture ${i + 1}" loading="lazy"></button>`).join('')}</div>
@@ -204,14 +226,13 @@ fetch('apps.json').then(r => r.json()).then(apps => {
         </div>
       </div>
     </article>`).join('');
-  // the Windows button always points at the newest installer on the app's GitHub Releases
-  for (const a of apps) if (a.windows && a.windows.repo) {
-    fetch(`https://api.github.com/repos/${a.windows.repo}/releases/latest`).then(r => r.ok ? r.json() : Promise.reject())
-      .then(rel => {
-        const f = rel.assets.find(x => new RegExp(a.windows.asset).test(x.name)); if (!f) return;
-        document.querySelector(`[data-win="${a.id}"]`).href = f.browser_download_url;
-        document.querySelector(`[data-win-meta="${a.id}"]`).textContent = `Version ${rel.tag_name.replace(/^v/, '')} · ${fmtMB(f.size)} · ${a.windows.needs}`;
-      }).catch(() => {});
+  // download buttons always point at the newest files on the app's GitHub Releases
+  for (const a of apps) for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {
+    releaseOf(d.repo).then(rel => d.files.forEach((f, fi) => {
+      const file = f.asset && rel.assets.find(x => new RegExp(f.asset).test(x.name)); if (!file) return;
+      const el = document.querySelector(`[data-dl="${a.id}|${di}|${fi}"]`); el.href = file.browser_download_url;
+      if (fi === 0) document.querySelector(`[data-dl-meta="${a.id}|${di}"]`).textContent = `Version ${rel.tag_name.replace(/^v/, '')} · ${fmtMB(file.size)}${f.note ? ' · ' + f.note : ''} · ${d.needs}`;
+    })).catch(() => {});
   }
 }).catch(() => { document.getElementById('apps').textContent = 'Could not load the app list.'; });
 // tap a picture to see it bigger
