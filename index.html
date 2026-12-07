@@ -18,9 +18,22 @@
   header p{color:var(--mute);margin:0 auto;max-width:560px}
   .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
   .badge{border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px;color:var(--mute)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,380px));justify-content:center;gap:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,380px));justify-content:center;align-items:start;gap:22px}
   .game{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px #0005}
   .top{display:flex;gap:16px;align-items:center}
+  /* game cards show only their name until you point at them (or tap the name on a phone) */
+  .game{gap:0;position:relative;transition:box-shadow .2s,border-color .2s,border-radius 0s .3s}
+  .game .top{cursor:pointer}
+  .game .top>div{flex:1}
+  .game .chev{flex:none;color:var(--mute);font-size:20px;transition:transform .3s}
+  /* the details drop down over the cards below, so nothing moves */
+  .game .more{position:absolute;left:-1px;right:-1px;top:100%;z-index:5;display:grid;grid-template-rows:0fr;background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 22px 22px;box-shadow:0 18px 30px #0008;visibility:hidden;transition:grid-template-rows .3s ease .15s,visibility 0s .45s}
+  .game .more>div{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:14px;padding:0 22px}
+  .game .more>div>:last-child{margin-bottom:22px}
+  .game:hover,.game:focus-within,.game.open{z-index:10;border-radius:22px 22px 0 0;border-color:#ffffff40;transition-delay:0s}
+  .game:hover .more,.game:focus-within .more,.game.open .more{grid-template-rows:1fr;visibility:visible;border-color:#ffffff40;transition:grid-template-rows .3s ease,visibility 0s}
+  .game:hover .chev,.game:focus-within .chev,.game.open .chev{transform:rotate(180deg)}
+  @media (prefers-reduced-motion:reduce){.game,.game .more,.game .chev{transition:none !important}}
   .top img{width:76px;height:76px;border-radius:18px;flex:none;box-shadow:0 4px 14px #0006}
   .game h2{margin:0;font-size:24px}
   .tag{color:var(--gold);font-size:15px;margin:2px 0 0}
@@ -178,8 +191,9 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 fetch('games.json', { cache: 'no-cache' }).then(r => r.json()).then(games => {
   document.getElementById('games').innerHTML = games.map(g => `
     <article class="game">
-      <div class="top"><img src="${esc(g.icon)}" alt="">
-        <div><h2>${esc(g.name)}</h2><p class="tag">${esc(g.tagline)}</p></div></div>
+      <div class="top" aria-expanded="false"><img src="${esc(g.icon)}" alt="">
+        <div><h2>${esc(g.name)}</h2><p class="tag">${esc(g.tagline)}</p></div><span class="chev" aria-hidden="true">▾</span></div>
+      <div class="more"><div>
       <p class="desc">${esc(g.description)}</p>
       <div class="btns">
         ${g.apk ? `<a class="btn" href="${esc(g.apk)}">Download for Android</a>` : ''}
@@ -189,7 +203,15 @@ fetch('games.json', { cache: 'no-cache' }).then(r => r.json()).then(games => {
       ${g.qr && g.apk ? `<div class="qr"><img src="${esc(g.qr)}" alt="QR code to download ${esc(g.name)} for Android">
         <p><b>On a computer?</b><br>Scan this with your Android phone's camera to download the game straight to the phone.</p></div>` : ''}
       <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}</div>
+      </div></div>
     </article>`).join('');
+  // on a phone there's no pointing: tap a game's name to open or close it
+  document.getElementById('games').addEventListener('click', e => {
+    const top = e.target.closest('.game .top'); if (!top) return;
+    const card = top.parentElement, open = !card.classList.contains('open');
+    for (const c of document.querySelectorAll('.game.open')) if (c !== card) { c.classList.remove('open'); c.querySelector('.top').setAttribute('aria-expanded', false); }
+    card.classList.toggle('open', open); top.setAttribute('aria-expanded', open);
+  });
   boards(games);
 }).catch(() => { document.getElementById('games').textContent = 'Could not load the game list.'; });
 
