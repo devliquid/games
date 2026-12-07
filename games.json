@@ -1,5 +1,19 @@
 [
     {
+        "id":  "block-bop",
+        "name":  "Block Bop",
+        "tagline":  "Bounce the ball and bop every block in the toy box",
+        "description":  "A block-breaking game in a toy box. Slide the little wooden cart to bounce the ball and bop every painted block. 16 levels like Big Heart, Castle and Rainbow, then faster rounds. Striped blocks take extra bops, tin blocks never break, and gold blocks always drop a toy: a wide cart, triple ball, slow ball, sticky cart, fire ball or an extra life (dodge the tiny cart!). Combos, 3 lives, and a saved game you can continue.",
+        "version":  "1.0",
+        "android":  "8.0",
+        "apk":  "https://github.com/devliquid/games/releases/download/block-bop-v1.0/BlockBop-1.0.apk",
+        "apkSize":  "1.7 MB",
+        "play":  "play/block-bop/",
+        "icon":  "icons/block-bop.svg",
+        "qr":  "qr/block-bop.svg",
+        "added":  "2026-12-06"
+    },
+    {
         "id":  "bird-crash",
         "name":  "Bird Crash",
         "tagline":  "Tap to flap through the gaps. Don\u0027t crash!",
