@@ -432,6 +432,7 @@ $("#menuBtn").onclick = () => {
   overlay(`<h2>Menu</h2><div class="menu">
     <button class="btn" onclick="closeOv();sendTix();HUB.open()">Scoreboard</button>
     <button class="btn" onclick="help()">How to play</button>
+    <button class="btn" onclick="HUB.home()">Play a different game</button>
     <button class="btn blue" onclick="S.sound=!S.sound;save();this.textContent='Sound: '+(S.sound?'on':'off')">Sound: ${S.sound ? "on" : "off"}</button>
     <button class="btn red" onclick="closeOv()">Back to the machine</button></div>
     <p style="text-align:center;margin-top:14px">Coins dropped ${st.dropped} · won ${st.won} · to the house ${st.house} · bonus spins ${st.bonus}</p>`);

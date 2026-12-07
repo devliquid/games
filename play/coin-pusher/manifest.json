@@ -1,5 +1,5 @@
 {
- "content": 3,
+ "content": 4,
  "minApp": 3,
  "files": [
   {
@@ -14,13 +14,13 @@
   },
   {
    "path": "hub.js",
-   "size": 17709,
-   "sha256": "cc45ca46eb1d29f85af86da51c9f6cc579d56c9c38d008881405a438a63f9b36"
+   "size": 17962,
+   "sha256": "8830119185f4f814864496527086bc46b8b6060a7737b228e220990c51587ad5"
   },
   {
    "path": "index.html",
-   "size": 39453,
-   "sha256": "e8261f7dcea179db523965a47778e9ff312ba7fe47c9f7cb49f4216ffae0a52a"
+   "size": 39529,
+   "sha256": "4e709485edeee33ed83d1a3c1554b847b8f875481c0238a82c68e249a2b97d4c"
   },
   {
    "path": "physics.js",
@@ -29,8 +29,8 @@
   },
   {
    "path": "version.json",
-   "size": 30,
-   "sha256": "fe0f1aaf524436f35348f954db8c24b1b24c6b8e1fe4ff755fd245083900fbce"
+   "size": 28,
+   "sha256": "cfa3dec0f4d663d520b2ecf3ce4a4527578c0dd30c613d1cb405e88d0ceb32fb"
   }
  ]
 }
