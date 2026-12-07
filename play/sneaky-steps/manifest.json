@@ -1,0 +1,41 @@
+{
+ "content": 1,
+ "minApp": 1,
+ "files": [
+  {
+   "path": "engine.js",
+   "size": 15311,
+   "sha256": "9b3808844701394e907162b2eaa0fe61ae467f22b69837c21e7c9ac53b7b2b7f"
+  },
+  {
+   "path": "fonts/Fredoka.ttf",
+   "size": 159184,
+   "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+  },
+  {
+   "path": "fonts/OFL.txt",
+   "size": 4388,
+   "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+  },
+  {
+   "path": "hub.js",
+   "size": 17962,
+   "sha256": "8830119185f4f814864496527086bc46b8b6060a7737b228e220990c51587ad5"
+  },
+  {
+   "path": "index.html",
+   "size": 28349,
+   "sha256": "f2e18f604d3e50da64338800669cda835c9518025288746e39fef09a7cf15da3"
+  },
+  {
+   "path": "levels.js",
+   "size": 29276,
+   "sha256": "79024691b8ccde8ffda58d4781809d72167c584dc45cad6aa8cdea2ce3357ccd"
+  },
+  {
+   "path": "version.json",
+   "size": 30,
+   "sha256": "b4d89cbf9a2ed3c817c9279bf41501c6c0a3994fd3e918684d07a7c509524465"
+  }
+ ]
+}

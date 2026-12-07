@@ -15,6 +15,7 @@ const GAMES = {
   "block-bop": { dir: "BlockBop", pkg: "com.blockbop.game", title: "Block Bop", bg: "#3b2a5c", back: "bbBack" },
   "star-sweeper": { dir: "StarSweeper", pkg: "com.starsweeper.game", title: "Star Sweeper", bg: "#0b1030", back: "swBack" },
   "reef-guard": { dir: "ReefGuard", pkg: "com.reefguard.game", title: "Reef Guard", bg: "#062c4a", back: "rgBack" },
+  "sneaky-steps": { dir: "SneakySteps", pkg: "com.sneakysteps.game", title: "Sneaky Steps", bg: "#1d1830", back: "snBack" },
 };
 const here = __dirname;
 const only = process.argv[2];

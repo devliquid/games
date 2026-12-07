@@ -1,5 +1,19 @@
 [
     {
+        "id":  "sneaky-steps",
+        "name":  "Sneaky Steps",
+        "tagline":  "A sneaky platformer where nothing is what it seems",
+        "description":  "Help Pip reach the door in 100 tricky rooms. Floors drop, spikes pop up, doors run away, saws chase you and gravity flips. Ten worlds, three stars per level, and a Skip button if a room gets the better of you. Plays sideways.",
+        "version":  "1.0",
+        "android":  "8.0",
+        "apk":  "https://github.com/devliquid/games/releases/download/sneaky-steps-v1.0/SneakySteps-1.0.apk",
+        "apkSize":  "1.7 MB",
+        "play":  "play/sneaky-steps/",
+        "icon":  "icons/sneaky-steps.svg",
+        "qr":  "qr/sneaky-steps.svg",
+        "added":  "2026-12-07"
+    },
+    {
         "id":  "reef-guard",
         "name":  "Reef Guard",
         "tagline":  "Keep the critter school away from your reef",
