@@ -157,6 +157,17 @@
       <li><b>.deb</b> (Ubuntu, Mint, Debian): run <code>sudo apt install ./breaker40-cb_*.deb</code>. It shows up in the app menu as Breaker 40 CB.</li>
     </ol>
   </section>
+
+  <section class="help" id="install-base">
+    <h2>Running your own base station</h2>
+    <p>You don't need one: the radio connects to the free hosted base station by itself. Run your own if you want a private set of channels for your family or friends.</p>
+    <ol>
+      <li><b>Windows:</b> open <b>Breaker40-BaseStation.exe</b> (click <b>More info</b>, then <b>Run anyway</b> if Windows warns you). It shows the addresses to use and who's on. If Windows Firewall asks, click <b>Allow</b>.</li>
+      <li><b>Linux:</b> run <code>chmod +x Breaker40-BaseStation-linux-*</code>, then start it with <code>./Breaker40-BaseStation-linux-x64</code> (or the arm64 one on a Raspberry Pi).</li>
+      <li>On each radio, open <b>SETUP</b>, type the base station computer's address (such as <code>192.168.1.20</code>) under <b>Base station address</b> and click <b>Connect</b>.</li>
+      <li>To reach it from outside your home, forward TCP port <b>7140</b> on your router to that computer.</li>
+    </ol>
+  </section>
   </div>
   <div id="zoom" hidden><img alt=""></div>
 
@@ -184,7 +195,7 @@ fetch('games.json').then(r => r.json()).then(games => {
 
 // ---------- tabs ----------
 function showPage() {
-  const apps = location.hash === '#apps' || location.hash.startsWith('#app-') || location.hash === '#install-windows' || location.hash === '#install-linux';
+  const apps = location.hash === '#apps' || location.hash.startsWith('#app-') || location.hash === '#install-windows' || location.hash === '#install-linux' || location.hash === '#install-base';
   for (const [id, on] of [['games', !apps], ['apps', apps]]) {
     document.getElementById('page-' + id).hidden = !on;
     document.getElementById('tab-' + id).setAttribute('aria-selected', on);

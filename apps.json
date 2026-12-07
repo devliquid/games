@@ -56,6 +56,30 @@
         ]
       },
       {
+        "platform": "Base station",
+        "repo": "devliquid/cb-radio",
+        "needs": "Windows 10 or 11, or a Windows server",
+        "fallbackVersion": "1.2.2",
+        "files": [
+          {
+            "label": "Download base station for Windows",
+            "asset": "^Breaker40-BaseStation\\.exe$",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.2/Breaker40-BaseStation.exe",
+            "note": "host your own radio channels"
+          },
+          {
+            "label": "Base station for Linux",
+            "asset": "^Breaker40-BaseStation-linux-x64$",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.2/Breaker40-BaseStation-linux-x64"
+          },
+          {
+            "label": "Base station for Linux ARM (Raspberry Pi)",
+            "asset": "^Breaker40-BaseStation-linux-arm64$",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.2/Breaker40-BaseStation-linux-arm64"
+          }
+        ]
+      },
+      {
         "platform": "Android",
         "needs": "Android 7 or newer",
         "files": [
@@ -102,7 +126,7 @@
       "Breaker 40 CB is a game-like simulation that talks over the internet. It doesn't transmit on real radio frequencies and doesn't need a license."
     ],
     "more": {
-      "label": "Portable and base station downloads",
+      "label": "Portable version and all downloads",
       "url": "https://github.com/devliquid/cb-radio/releases/latest"
     },
     "manual": "https://github.com/devliquid/cb-radio/blob/main/MANUAL.md",

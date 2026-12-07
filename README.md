@@ -44,7 +44,7 @@ to that versionCode, and the older apps show an **Update** button instead.
 
 Apps are listed in `apps.json`, with their pictures in `apps/<id>/` (icon, banner, screenshots as
 JPEGs about 720 px wide). Each entry has the description (intro, sections of bullet points, fine
-print) and `downloads`: one box per platform (Windows, Linux, Android), the first file as the big
+print) and `downloads`: one box per platform (Windows, Linux, Base station, Android), the first file as the big
 button and any others as small links. Files with an `asset` name pattern are looked up on the app's
 GitHub Releases (`repo`) when the page opens, so a new release needs no change here; `fallback` is
 used if GitHub can't be reached.
