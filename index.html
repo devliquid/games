@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Games</title>
-<meta name="description" content="Free games for Android and the browser. No ads, no purchases, no sign-up. Scoreboards for every game.">
+<title>Free Games &amp; Apps</title>
+<meta name="description" content="Free games and apps for Android, Windows and the browser. No ads, no purchases, no sign-up.">
 <link rel="icon" href="icons/sweet-cascade.svg" type="image/svg+xml">
 <style>
   @font-face{font-family:Fredoka;src:url("fonts/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:swap}
@@ -62,17 +62,51 @@
   .top10 small{color:var(--mute);font-weight:400}
   .empty{color:var(--mute);padding:18px 0;text-align:center}
   button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+  /* tabs: Free Games / Free Apps */
+  nav.pages{display:flex;justify-content:center;gap:10px;margin:0 0 30px}
+  nav.pages a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--mute);font-weight:600;font-size:18px;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:#ffffff0a}
+  nav.pages a[aria-selected="true"]{color:#2a1240;background:linear-gradient(90deg,var(--pink),var(--gold));border-color:transparent;box-shadow:0 6px 18px #0005}
+  nav.pages a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .page[hidden]{display:none}
+  /* apps */
+  .app{max-width:860px;margin:0 auto;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px #0005}
+  .app>img.banner{display:block;width:100%;aspect-ratio:1024/500;object-fit:cover;background:#1a1410}
+  .app .body{padding:24px;display:flex;flex-direction:column;gap:18px}
+  .app h3{margin:0 0 6px;font-size:18px;color:var(--gold)}
+  .app ul{margin:0;padding-left:20px;color:var(--mute)}
+  .app li{margin:4px 0}
+  .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .app .fine{color:var(--mute);font-size:15px;margin:0}
+  .shots{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+  .shots button{flex:none;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;scroll-snap-align:start}
+  .shots img{display:block;height:340px;width:auto;aspect-ratio:9/16;border-radius:14px;box-shadow:0 4px 14px #0006;background:#1a1410}
+  .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .dl>div{background:#ffffff0d;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+  .dl h3{margin:0;color:var(--ink);font-size:17px}
+  .dl p{margin:0;font-size:14px;color:var(--mute)}
+  .dl .btn{flex:none}
+  .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+  .links a{color:var(--mint)}
+  #zoom{position:fixed;inset:0;z-index:50;background:#000d;display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+  #zoom[hidden]{display:none}
+  #zoom img{max-width:100%;max-height:100%;border-radius:16px}
 </style>
 </head>
 <body>
 <main>
+  <nav class="pages" role="tablist" aria-label="Pages">
+    <a href="#games" role="tab" id="tab-games" aria-controls="page-games">🎮 Free Games</a>
+    <a href="#apps" role="tab" id="tab-apps" aria-controls="page-apps">📻 Free Apps</a>
+  </nav>
+
+  <div class="page" id="page-games" role="tabpanel" aria-labelledby="tab-games">
   <header>
     <h1><span>Free Games</span></h1>
     <p>Little games made for friends and family. Download them for Android, or play right here in your browser.</p>
     <div class="badges"><span class="badge">No ads</span><span class="badge">No purchases</span><span class="badge">No sign-up</span><span class="badge">Scoreboards</span><span class="badge">Works offline</span></div>
   </header>
 
-  <noscript>Turn on JavaScript to see the games.</noscript>
+  <noscript>Turn on JavaScript to see the games and apps.</noscript>
   <div class="grid" id="games"></div>
 
   <section class="boards" id="scores">
@@ -93,6 +127,26 @@
     </ol>
     <p class="note">Games update themselves: small changes arrive in the background, and when a new version of the app is out, the game shows an <b>Update</b> button. Install it over the old one; your progress stays.</p>
   </section>
+  </div>
+
+  <div class="page" id="page-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
+  <header>
+    <h1><span>Free Apps</span></h1>
+    <p>Handy apps made for friends and family, for Android and Windows.</p>
+    <div class="badges"><span class="badge">No ads</span><span class="badge">No purchases</span><span class="badge">No account</span><span class="badge">No tracking</span></div>
+  </header>
+  <div id="apps"></div>
+
+  <section class="help" id="install-windows">
+    <h2>Installing on Windows</h2>
+    <ol>
+      <li>Click <b>Download for Windows</b> and open the file when it has downloaded.</li>
+      <li>If Windows says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Windows says this about apps from small makers that haven't bought a code-signing certificate.</li>
+      <li>Follow the installer. The app keeps itself up to date after that.</li>
+    </ol>
+  </section>
+  </div>
+  <div id="zoom" hidden><img alt=""></div>
 
   <footer>Made with care. Fonts: Fredoka, SIL Open Font License.</footer>
 </main>
@@ -115,6 +169,59 @@ fetch('games.json').then(r => r.json()).then(games => {
     </article>`).join('');
   boards(games);
 }).catch(() => { document.getElementById('games').textContent = 'Could not load the game list.'; });
+
+// ---------- tabs ----------
+function showPage() {
+  const apps = location.hash === '#apps' || location.hash.startsWith('#app-') || location.hash === '#install-windows';
+  for (const [id, on] of [['games', !apps], ['apps', apps]]) {
+    document.getElementById('page-' + id).hidden = !on;
+    document.getElementById('tab-' + id).setAttribute('aria-selected', on);
+  }
+  document.title = apps ? 'Free Apps' : 'Free Games';
+}
+window.addEventListener('hashchange', showPage); showPage();
+
+// ---------- apps ----------
+const fmtMB = n => (n / 1048576).toFixed(0) + ' MB';
+fetch('apps.json').then(r => r.json()).then(apps => {
+  document.getElementById('apps').innerHTML = apps.map(a => `
+    <article class="app" id="app-${esc(a.id)}">
+      <img class="banner" src="${esc(a.banner)}" alt="${esc(a.name)}">
+      <div class="body">
+        <div class="top"><img src="${esc(a.icon)}" alt=""><div><h2>${esc(a.name)}</h2><p class="tag">${esc(a.tagline)}</p></div></div>
+        <div class="dl">
+          ${a.windows ? `<div><h3>Windows</h3><a class="btn" data-win="${esc(a.id)}" href="${esc(a.windows.fallback)}">Download for Windows</a><p data-win-meta="${esc(a.id)}">Version ${esc(a.windows.fallbackVersion)} · ${esc(a.windows.needs)}</p></div>` : ''}
+          ${a.android ? `<div><h3>Android</h3><a class="btn alt" href="${esc(a.android.url)}">${esc(a.android.label)}</a><p>${esc(a.android.needs)}. ${esc(a.android.note || '')}</p></div>` : ''}
+        </div>
+        <p class="desc">${esc(a.intro)}</p>
+        <div class="shots">${a.screenshots.map((s, i) => `<button data-zoom="${esc(s)}" aria-label="Bigger picture ${i + 1}"><img src="${esc(s)}" alt="${esc(a.name)} picture ${i + 1}" loading="lazy"></button>`).join('')}</div>
+        <div class="feat">${a.sections.map(x => `<div><h3>${esc(x.title)}</h3><ul>${x.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>
+        ${(a.footer || []).map(f => `<p class="fine">${esc(f)}</p>`).join('')}
+        <div class="links">
+          ${a.more ? `<a href="${esc(a.more.url)}">${esc(a.more.label)}</a>` : ''}
+          ${a.manual ? `<a href="${esc(a.manual)}">User manual</a>` : ''}
+          ${a.privacy ? `<a href="${esc(a.privacy)}">Privacy</a>` : ''}
+        </div>
+      </div>
+    </article>`).join('');
+  // the Windows button always points at the newest installer on the app's GitHub Releases
+  for (const a of apps) if (a.windows && a.windows.repo) {
+    fetch(`https://api.github.com/repos/${a.windows.repo}/releases/latest`).then(r => r.ok ? r.json() : Promise.reject())
+      .then(rel => {
+        const f = rel.assets.find(x => new RegExp(a.windows.asset).test(x.name)); if (!f) return;
+        document.querySelector(`[data-win="${a.id}"]`).href = f.browser_download_url;
+        document.querySelector(`[data-win-meta="${a.id}"]`).textContent = `Version ${rel.tag_name.replace(/^v/, '')} · ${fmtMB(f.size)} · ${a.windows.needs}`;
+      }).catch(() => {});
+  }
+}).catch(() => { document.getElementById('apps').textContent = 'Could not load the app list.'; });
+// tap a picture to see it bigger
+const zoom = document.getElementById('zoom');
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-zoom]');
+  if (b) { zoom.querySelector('img').src = b.dataset.zoom; zoom.hidden = false; }
+  else if (e.target.closest('#zoom')) zoom.hidden = true;
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') zoom.hidden = true; });
 
 // ---------- scoreboards (from the score service) ----------
 const API = 'https://free-games-scores.games-scores.workers.dev';

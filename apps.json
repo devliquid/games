@@ -1,0 +1,57 @@
+[
+  {
+    "id": "breaker-40-cb",
+    "name": "Breaker 40 CB",
+    "tagline": "A 40-channel CB radio for your phone and computer",
+    "icon": "apps/breaker-40-cb/icon.png",
+    "banner": "apps/breaker-40-cb/banner.jpg",
+    "screenshots": [
+      "apps/breaker-40-cb/screenshot-1.jpg",
+      "apps/breaker-40-cb/screenshot-2.jpg",
+      "apps/breaker-40-cb/screenshot-3.jpg",
+      "apps/breaker-40-cb/screenshot-4.jpg",
+      "apps/breaker-40-cb/screenshot-5.jpg"
+    ],
+    "intro": "Breaker 40 CB puts a classic CB radio in your pocket. Pick a channel, hold the big PUSH TO TALK button and talk to everyone else on that channel, on phones and computers alike.",
+    "sections": [
+      { "title": "The radio", "items": [
+        "All 40 CB channels, plus the 10 and 12 meter ham bands: 120 channels in all",
+        "AM, USB and LSB, with a clarifier to tune in sideband voices",
+        "Squelch, RF gain, mic gain, echo and roger beeps",
+        "A signal meter, a band scope and channel lights that show where people are talking",
+        "Static, crackle and faraway voices when the squelch is open, like the real thing"
+      ] },
+      { "title": "Made for the phone", "items": [
+        "A big push-to-talk button you can put at the bottom, the top or the middle of the screen",
+        "The phone buzzes when you key up",
+        "Six looks: Classic, Base Station, Army, Camo, Tube and Police Scanner"
+      ] },
+      { "title": "Talk to anyone running it", "items": [
+        "Connects to the free base station out of the box, so everyone can hear each other right away",
+        "Or run your own base station on a Windows or Linux computer and point your radios at it",
+        "Works across Android, Windows and Linux",
+        "Mute anyone you don't want to hear, and report people who spoil the channel"
+      ] }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Your voice is only sent while you hold the button, and nothing is recorded.",
+      "Breaker 40 CB is a game-like simulation that talks over the internet. It doesn't transmit on real radio frequencies and doesn't need a license."
+    ],
+    "windows": {
+      "repo": "devliquid/cb-radio",
+      "asset": "^Breaker40-CB-Setup-[0-9.]+\\.exe$",
+      "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.2/Breaker40-CB-Setup-1.2.2.exe",
+      "fallbackVersion": "1.2.2",
+      "needs": "Windows 10 or 11"
+    },
+    "android": {
+      "url": "https://play.google.com/apps/testing/com.breaker40.cb",
+      "label": "Get it on Google Play",
+      "note": "The Android version is in testing on Google Play for now. Ask to be added as a tester, then open this link on your phone and tap Become a tester.",
+      "needs": "Android 7 or newer"
+    },
+    "more": { "label": "Linux, portable and base station downloads", "url": "https://github.com/devliquid/cb-radio/releases/latest" },
+    "manual": "https://github.com/devliquid/cb-radio/blob/main/MANUAL.md",
+    "privacy": "https://github.com/devliquid/cb-radio/blob/main/PRIVACY.md"
+  }
+]

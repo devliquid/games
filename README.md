@@ -1,6 +1,7 @@
-# Free Games
+# Free Games & Apps
 
-Free games for friends and family: download for Android, or play in the browser.
+Free games and apps for friends and family. Two tabs: **Free Games** (download for Android, or
+play in the browser) and **Free Apps** (`#apps`).
 No ads, no purchases, no sign-up. Each game has online scoreboards.
 
 **Page:** https://devliquid.github.io/games/
@@ -38,6 +39,18 @@ to that versionCode, and the older apps show an **Update** button instead.
 - `node shared/apply-shell.js [id]` — puts those into the games' Android projects and copies hub.js.
 - The scores are kept by a Cloudflare Worker in `C:UsersDevliquidgames-scores` (its README
   says how to remove a player). A new game needs its boards added there in `src/games.js`.
+
+## Adding an app (Free Apps tab)
+
+Apps are listed in `apps.json`, with their pictures in `apps/<id>/` (icon, banner, screenshots as
+JPEGs about 720 px wide). Each entry has the description (intro, sections of bullet points, fine
+print), a `windows` download and an `android` link. The Windows button looks up the newest
+installer on the app's GitHub Releases when the page opens (`repo` + an `asset` name pattern), so
+a new release needs no change here; `fallback` is used if GitHub can't be reached.
+
+Breaker 40 CB's Android version is in closed testing, so its button opens the tester sign-up link.
+When it's public on Google Play, change `android.url` to
+https://play.google.com/store/apps/details?id=com.breaker40.cb and drop the note.
 
 ## Layout
 
