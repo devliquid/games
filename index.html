@@ -175,7 +175,7 @@
 </main>
 <script>
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-fetch('games.json').then(r => r.json()).then(games => {
+fetch('games.json', { cache: 'no-cache' }).then(r => r.json()).then(games => {
   document.getElementById('games').innerHTML = games.map(g => `
     <article class="game">
       <div class="top"><img src="${esc(g.icon)}" alt="">
@@ -217,7 +217,7 @@ function dlCard(a, d, di) {
     <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
     ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
 }
-fetch('apps.json').then(r => r.json()).then(apps => {
+fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
   document.getElementById('apps').innerHTML = apps.map(a => `
     <article class="app" id="app-${esc(a.id)}">
       <img class="banner" src="${esc(a.banner)}" alt="${esc(a.name)}">
