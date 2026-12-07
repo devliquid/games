@@ -107,6 +107,59 @@
   #zoom{position:fixed;inset:0;z-index:50;background:#000d;display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
   #zoom[hidden]{display:none}
   #zoom img{max-width:100%;max-height:100%;border-radius:16px}
+
+  /* ---------- Free Apps: a calmer, easier-to-read look (the games keep their colours) ---------- */
+  body.apps-mode{--bg:#10141a;--card:#171c24;--card2:#1b212a;--ink:#e8edf2;--mute:#9ba7b3;--gold:#e8edf2;--mint:#5fd0b2;--accent:#4cc3a3;--line:#ffffff17;
+    background:#10141a;font-family:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px}
+  body.apps-mode h1{font-family:Fredoka,system-ui,sans-serif;font-weight:600}
+  body.apps-mode h1 span{background:none;color:var(--ink)}
+  body.apps-mode header{margin-bottom:22px}
+  body.apps-mode nav.pages a{background:none}
+  body.apps-mode nav.pages a[aria-selected="true"]{background:var(--ink);color:#10141a;box-shadow:none}
+  body.apps-mode .btn{background:var(--accent);color:#08201a;box-shadow:none;border-radius:10px}
+  body.apps-mode .btn:hover{filter:brightness(1.08)}
+  body.apps-mode .btn.alt{background:none;color:var(--ink);border:1px solid #ffffff38}
+  body.apps-mode code{background:#ffffff12}
+  /* the app bar: every app one click away, pinned while you scroll */
+  .appbar{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px;margin:0 auto 18px;max-width:860px;background:#10141aeb;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;scrollbar-width:thin}
+  .appbar a{flex:none;display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:10px;border:1px solid transparent;color:var(--mute);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+  .appbar a img{width:34px;height:34px;border-radius:9px}
+  .appbar a:hover{background:#ffffff0b;color:var(--ink)}
+  .appbar a[aria-current="true"]{background:#ffffff12;border-color:#ffffff2a;color:var(--ink)}
+  .appbar a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  /* one app at a time */
+  #page-apps .app{background:var(--card);border-radius:16px;box-shadow:none;scroll-margin-top:84px}
+  #page-apps .app[hidden]{display:none}
+  #page-apps .app>img.banner{aspect-ratio:1024/400;background:#0c1015}
+  #page-apps .app .body{padding:22px;gap:20px}
+  #page-apps .app h2{margin:0;font-size:24px}
+  #page-apps .app h3{color:var(--ink);font-size:16px}
+  #page-apps .tag{color:var(--mute);font-size:15px}
+  #page-apps .top img{width:64px;height:64px;border-radius:14px;box-shadow:none}
+  .plats{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .plats span{font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+  #page-apps .dl>div{background:#ffffff07;border-radius:12px}
+  #page-apps .dl h3{font-size:15px}
+  #page-apps .desc{color:#c9d2db;font-size:16px}
+  #page-apps .shots img,#page-apps .shots button{border-radius:10px;box-shadow:none}
+  #page-apps .feat{gap:16px}
+  #page-apps .feat>div{background:#ffffff05;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  #page-apps .app ul{padding-left:18px}
+  #page-apps .app li{margin:5px 0;font-size:15px}
+  .pager{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+  .pager a{color:var(--mute);text-decoration:none;font-size:15px}
+  .pager a b{color:var(--ink);font-weight:600}
+  .pager a:hover b{text-decoration:underline}
+  .pager .next{margin-left:auto;text-align:right}
+  /* install help folds away until you need it */
+  #page-apps details.help{margin:12px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 22px;max-width:860px}
+  #page-apps details.help.first{margin-top:36px}
+  #page-apps details.help summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  #page-apps details.help summary::-webkit-details-marker{display:none}
+  #page-apps details.help summary::after{content:"▾";color:var(--mute);transition:transform .2s}
+  #page-apps details.help[open] summary::after{transform:rotate(180deg)}
+  #page-apps details.help>:last-child{margin-bottom:18px}
+  #page-apps details.help p{color:var(--mute);margin:0 0 10px}
 </style>
 </head>
 <body>
@@ -152,28 +205,29 @@
     <p>Handy apps made for friends and family, for Android, Windows and Linux.</p>
     <div class="badges"><span class="badge">No ads</span><span class="badge">No purchases</span><span class="badge">No account</span><span class="badge">No tracking</span></div>
   </header>
+  <nav class="appbar" id="appbar" aria-label="Apps"></nav>
   <div id="apps"></div>
 
-  <section class="help" id="install-windows">
-    <h2>Installing on Windows</h2>
+  <details class="help first" id="install-windows">
+    <summary>Help installing on Windows</summary>
     <ol>
-      <li>Click <b>Download for Windows</b> and open the file when it has downloaded.</li>
+      <li>Click <b>Download for Windows</b> and open the file when it has downloaded. If it's a <b>.zip</b>, open it, click <b>Extract all</b>, then open the app inside.</li>
       <li>If Windows says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Windows says this about apps from small makers that haven't bought a code-signing certificate.</li>
       <li>Follow the installer. The app keeps itself up to date after that.</li>
     </ol>
-  </section>
+  </details>
 
-  <section class="help" id="install-linux">
-    <h2>Installing on Linux</h2>
+  <details class="help" id="install-linux">
+    <summary>Help installing on Linux</summary>
     <ol>
       <li><b>AppImage</b> (any distro): make it runnable with <code>chmod +x Breaker40-CB-*.AppImage</code>, or tick <b>Allow executing file as program</b> in the file's Properties, then double-click it.</li>
       <li>If it says FUSE is missing, install it with <code>sudo apt install libfuse2t64</code> (<code>libfuse2</code> on Ubuntu 22.04 and older).</li>
       <li><b>.deb</b> (Ubuntu, Mint, Debian): run <code>sudo apt install ./breaker40-cb_*.deb</code>. It shows up in the app menu as Breaker 40 CB.</li>
     </ol>
-  </section>
+  </details>
 
-  <section class="help" id="install-base">
-    <h2>Running your own base station</h2>
+  <details class="help" id="install-base">
+    <summary>Breaker 40 CB: running your own base station</summary>
     <p>You don't need one: the radio connects to the free hosted base station by itself. Run your own if you want a private set of channels for your family or friends.</p>
     <ol>
       <li><b>Windows:</b> open <b>Breaker40-BaseStation.exe</b> (click <b>More info</b>, then <b>Run anyway</b> if Windows warns you). It shows the addresses to use and who's on. If Windows Firewall asks, click <b>Allow</b>.</li>
@@ -181,7 +235,7 @@
       <li>On each radio, open <b>SETUP</b>, type the base station computer's address (such as <code>192.168.1.20</code>) under <b>Base station address</b> and click <b>Connect</b>.</li>
       <li>To reach it from outside your home, forward TCP port <b>7140</b> on your router to that computer.</li>
     </ol>
-  </section>
+  </details>
   </div>
   <div id="zoom" hidden><img alt=""></div>
 
@@ -224,6 +278,13 @@ function showPage() {
     document.getElementById('tab-' + id).setAttribute('aria-selected', on);
   }
   document.title = apps ? 'Free Apps' : 'Free Games';
+  document.body.classList.toggle('apps-mode', apps);
+  if (location.hash.startsWith('#app-')) {
+    showApp(location.hash.slice(5));
+    const art = document.getElementById(location.hash.slice(1));   // switching from far down the page: start at the top of the app
+    if (art && art.getBoundingClientRect().top < 0) art.scrollIntoView({ block: 'start' });
+  }
+  else if (location.hash.startsWith('#install-')) { const d = document.querySelector(location.hash); if (d) d.open = true; }
 }
 window.addEventListener('hashchange', showPage); showPage();
 
@@ -240,12 +301,30 @@ function dlCard(a, d, di) {
     <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
     ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
 }
+var appIds = [];   // var: showPage() runs before this line
+// one app shows at a time; the bar at the top (and the links at the bottom) move between them
+function showApp(id) {
+  if (!appIds || !appIds.length) return;   // the list may not be loaded (or even declared) yet
+  if (!appIds.includes(id)) id = appIds.includes(showApp.current) ? showApp.current : appIds[0];
+  showApp.current = id;
+  for (const el of document.querySelectorAll('#apps .app')) el.hidden = el.id !== 'app-' + id;
+  for (const a of document.querySelectorAll('#appbar a')) {
+    const on = a.getAttribute('href') === '#app-' + id;
+    a.setAttribute('aria-current', on);
+    if (on) a.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+}
+const pagerLink = (a, cls, label) => a ? `<a class="${cls}" href="#app-${esc(a.id)}">${label}<br><b>${esc(a.name)}</b></a>` : '';
 fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
-  document.getElementById('apps').innerHTML = apps.map(a => `
-    <article class="app" id="app-${esc(a.id)}">
+  appIds = apps.map(a => a.id);
+  document.getElementById('appbar').innerHTML = apps.map(a =>
+    `<a href="#app-${esc(a.id)}" title="${esc(a.tagline)}"><img src="${esc(a.icon)}" alt="">${esc(a.name)}</a>`).join('');
+  document.getElementById('apps').innerHTML = apps.map((a, i) => `
+    <article class="app" id="app-${esc(a.id)}" hidden>
       <img class="banner" src="${esc(a.banner)}" alt="${esc(a.name)}">
       <div class="body">
-        <div class="top"><img src="${esc(a.icon)}" alt=""><div><h2>${esc(a.name)}</h2><p class="tag">${esc(a.tagline)}</p></div></div>
+        <div class="top"><img src="${esc(a.icon)}" alt=""><div><h2>${esc(a.name)}</h2><p class="tag">${esc(a.tagline)}</p>
+          <div class="plats">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}</div></div></div>
         <div class="dl">
           ${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}
         </div>
@@ -258,8 +337,10 @@ fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
           ${a.manual ? `<a href="${esc(a.manual)}">User manual</a>` : ''}
           ${a.privacy ? `<a href="${esc(a.privacy)}">Privacy</a>` : ''}
         </div>
+        ${apps.length > 1 ? `<nav class="pager" aria-label="More apps">${pagerLink(apps[i - 1], 'prev', '← Previous app')}${pagerLink(apps[i + 1], 'next', 'Next app →')}</nav>` : ''}
       </div>
     </article>`).join('');
+  showApp(location.hash.startsWith('#app-') ? location.hash.slice(5) : null);
   // download buttons always point at the newest files on the app's GitHub Releases
   for (const a of apps) for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {
     releaseOf(d.repo).then(rel => d.files.forEach((f, fi) => {
