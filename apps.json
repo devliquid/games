@@ -131,5 +131,175 @@
     },
     "manual": "https://github.com/devliquid/cb-radio/blob/main/MANUAL.md",
     "privacy": "https://github.com/devliquid/cb-radio/blob/main/PRIVACY.md"
+  },
+  {
+    "id": "stillward",
+    "name": "Stillward",
+    "tagline": "Quiet antivirus protection that never gets in your way",
+    "icon": "apps/stillward/icon.png",
+    "banner": "apps/stillward/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/stillward/screenshot-1.jpg",
+      "apps/stillward/screenshot-2.jpg",
+      "apps/stillward/screenshot-3.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "needs": "Windows 10 or 11, 64-bit",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "url": "https://github.com/devliquid/games/releases/download/stillward-v1.0.0/Stillward-1.0.0-win-x64.zip"
+          }
+        ],
+        "note": "Version 1.0.0, a 102 MB zip. Unzip it, double-click Stillward.exe and choose Install (no admin rights needed). If Windows SmartScreen warns about an unknown publisher, click More info, then Run anyway."
+      }
+    ],
+    "intro": "Stillward watches over your PC alongside Microsoft Defender, the antivirus built into Windows, without ever stopping you mid-task. It checks files after they are saved, explains anything odd in plain words, and lets you decide what happens.",
+    "sections": [
+      {
+        "title": "Never in your way",
+        "items": [
+          "Files are checked after they are saved, never locked or blocked",
+          "Only very serious threats are moved to quarantine on their own, and one click puts them back",
+          "Everything else waits on a review list for whenever suits you",
+          "Quiet while you work, game or watch something full-screen: notes wait until you are done",
+          "\"This is a false positive\" is one click, and it is remembered"
+        ]
+      },
+      {
+        "title": "Catches the sneaky stuff",
+        "items": [
+          "Quick scan and Deep scan, or drop any file or folder on it",
+          "A privacy check for keyloggers, secret screenshots, clipboard snooping and hidden camera or microphone use",
+          "Spots remote-control tools that phone scammers ask people to install",
+          "Finds hijacked web proxy and hosts settings, and odd startup programs and scheduled tasks",
+          "Uses Microsoft Defender’s own engine too, so you get its full threat list"
+        ]
+      },
+      {
+        "title": "Explains everything",
+        "items": [
+          "Every finding comes with a plain suggestion of what to do",
+          "Optional Ask AI: a second opinion on how serious something is, with your own Anthropic API key",
+          "Shows you exactly what would be sent first; your files never leave the PC",
+          "Protection health page: Defender, firewall, updates and more, checked in one place",
+          "Simple view by default, with advanced tools and a command line for the technical folks"
+        ]
+      }
+    ],
+    "footer": [
+      "Free forever: no account, no ads, no subscription, nothing expires.",
+      "Stillward is meant to run with Microsoft Defender, not instead of it. If you use another antivirus now, the Protection health page shows how to switch."
+    ]
+  },
+  {
+    "id": "frems",
+    "name": "FREMS",
+    "tagline": "Reach and control your own computers from anywhere",
+    "icon": "apps/frems/icon.png",
+    "banner": "apps/frems/banner.jpg",
+    "screenshots": [
+      "apps/frems/screenshot-1.jpg",
+      "apps/frems/screenshot-2.jpg",
+      "apps/frems/screenshot-3.jpg",
+      "apps/frems/screenshot-4.jpg",
+      "apps/frems/screenshot-5.jpg",
+      "apps/frems/screenshot-6.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/longreach-releases",
+        "needs": "Windows 10 or 11",
+        "fallbackVersion": "0.4.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^FREMS-Setup-x64.exe$",
+            "fallback": "https://github.com/devliquid/longreach-releases/releases/download/v0.4.0/FREMS-Setup-x64.exe",
+            "note": "installer"
+          },
+          {
+            "label": "Portable version (no install)",
+            "asset": "^FREMS-Portable-x64.exe$",
+            "fallback": "https://github.com/devliquid/longreach-releases/releases/download/v0.4.0/FREMS-Portable-x64.exe"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/longreach-releases",
+        "needs": "64-bit Linux",
+        "fallbackVersion": "0.4.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^FREMS-x86_64.AppImage$",
+            "fallback": "https://github.com/devliquid/longreach-releases/releases/download/v0.4.0/FREMS-x86_64.AppImage",
+            "note": "AppImage for any distro"
+          },
+          {
+            "label": "Plain program file",
+            "asset": "^longreach-linux-x64$",
+            "fallback": "https://github.com/devliquid/longreach-releases/releases/download/v0.4.0/longreach-linux-x64"
+          }
+        ]
+      },
+      {
+        "platform": "Android",
+        "repo": "devliquid/longreach-releases",
+        "needs": "Android 8 or newer",
+        "fallbackVersion": "0.4.0",
+        "files": [
+          {
+            "label": "Download for Android",
+            "asset": "^FREMS-Android.apk$",
+            "fallback": "https://github.com/devliquid/longreach-releases/releases/download/v0.4.0/FREMS-Android.apk",
+            "note": "controls your computers"
+          }
+        ]
+      }
+    ],
+    "intro": "FREMS lets you see and use your own computers from wherever you are. Every device gets a 9-digit ID: type it on another computer or your phone, and you see its screen and use its mouse and keyboard as if you were sitting there. Handy for helping family with their computer, or reaching your home PC from work.",
+    "sections": [
+      {
+        "title": "Remote control",
+        "items": [
+          "See the other screen live and use its mouse and keyboard, on every monitor",
+          "Hear its sound, chat, and copy text and files through the clipboard",
+          "Send files both ways, or use the two-pane file manager",
+          "Draw on the other screen to point things out, and record a session as a video"
+        ]
+      },
+      {
+        "title": "Reach your devices",
+        "items": [
+          "Connect from anywhere by ID, or directly on your home network with no internet at all",
+          "An address book with your own names, groups, pins and notes",
+          "Wake a sleeping computer, and reach the sign-in screen with the optional background service",
+          "A private VPN between two of your devices while you are connected"
+        ]
+      },
+      {
+        "title": "Safe and yours",
+        "items": [
+          "Everything is encrypted end to end: not even the relay can see your screen",
+          "Someone has to click Accept, or you use a password with optional two-step codes",
+          "Only allow your own devices, and the person at the computer always sees who is connected",
+          "Eleven looks, from professional to playful, and windows that rearrange as you resize them"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. FREMS updates itself, and every update is checked against its signature before it is installed.",
+      "Windows and Linux computers can be seen and controlled; the Android app controls your other devices but does not share the phone's own screen."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/longreach-releases/releases/latest"
+    }
   }
 ]
