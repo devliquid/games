@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Reef Guard</title>
+<style>
+@font-face{font-family:Fredoka;src:url("fonts/Fredoka.ttf") format("truetype");font-weight:300 700;font-style:normal;font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#062c4a}
+body{font-family:Fredoka,"Trebuchet MS",system-ui,sans-serif;color:#fff;display:flex;justify-content:center}
+#app{position:relative;width:100%;max-width:560px;height:100%;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 8px) 8px calc(env(safe-area-inset-bottom) + 8px);gap:6px;background:#062c4a}
+#top{display:flex;align-items:center;gap:8px;min-height:46px}
+#mid{flex:1;display:flex;justify-content:space-around;align-items:center;text-align:center}
+#mid small{display:block;font-size:11px;letter-spacing:2px;color:#8fdcf0}
+#mid b{font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
+#lives{font-size:15px;color:#ffb36b}
+.ic{width:46px;height:46px;border-radius:14px;border:1px solid #ffffff30;background:#ffffff14;color:#fff;font:600 20px Fredoka,sans-serif;padding:0;flex:none}
+#wrap{position:relative;flex:1;min-height:0}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:#02142acc;z-index:5}
+.ov.on{display:flex}
+.card{width:100%;max-width:380px;max-height:94%;overflow:auto;background:linear-gradient(160deg,#f2fbff,#d6f0f7);color:#0b3550;border:3px solid #fff;border-radius:26px;padding:20px;text-align:center;box-shadow:0 20px 50px #000c,0 0 0 6px #ff8a5c44;animation:pop .25s}
+.card.wait{pointer-events:none}
+@keyframes pop{from{transform:scale(.88);opacity:0}}
+.card h1{margin:2px 0;font-size:46px;color:#ff6f4a;text-shadow:0 3px 0 #a8341a33;line-height:1.05}
+.card h2{margin:0 0 8px;font-size:30px;color:#0e7fa8}
+.card p,.card li{color:#2e5670;font-size:15px;margin:6px 0;text-align:left}
+.card ul{padding-left:20px;margin:8px 0}
+.btn{display:block;width:100%;margin-top:10px;border:0;border-radius:16px;padding:13px;font:700 19px Fredoka,sans-serif;color:#fff;background:linear-gradient(#ffa07a,#ff6f4a);box-shadow:0 4px 0 #b8432a;text-shadow:0 2px 0 #0002}
+.btn.alt{background:linear-gradient(#5fd3f0,#1597c4);box-shadow:0 4px 0 #0b6688}
+.btn.dim{color:#2e5670;text-shadow:none;background:linear-gradient(#fff,#e0f1f7);box-shadow:0 4px 0 #a5c9d6}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.row{display:flex;gap:8px;margin:8px 0}
+.row div{flex:1;background:#fff;border:2px solid #c3e4ef;border-radius:14px;padding:6px 4px}
+.row small{display:block;color:#5d8399;font-size:12px;letter-spacing:1px}
+.row b{font-size:24px;color:#0b3550;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;margin:4px 0;padding:4px 12px;border-radius:999px;background:#ffd23f;color:#7a4a00;font-weight:700;font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+td{padding:6px 4px;border-bottom:1px solid #c3e4ef88;color:#2e5670;font-size:14px;text-align:left}
+td:first-child{color:#ff6f4a;font-weight:700;width:26px}
+td:nth-child(2){text-align:right;font-weight:700;color:#0b3550;padding-right:10px}
+.muted{color:#5d8399 !important;font-size:14px !important;text-align:center !important}
+.pics{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;text-align:left;margin:8px 0}
+.pics canvas{width:34px;height:34px;background:#0b4a70;border-radius:10px}
+.pics span{color:#2e5670;font-size:14px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="top">
+    <button class="ic" id="pauseBtn" aria-label="Pause">❚❚</button>
+    <div id="mid">
+      <div><small>SCORE</small><b id="scoreTxt">0</b></div>
+      <div><small>WAVE</small><b id="waveTxt">1</b></div>
+      <div><small>SUBS</small><b id="lives">●●●</b></div>
+    </div>
+    <button class="ic" id="soundBtn" aria-label="Sound">♪</button>
+  </div>
+  <div id="wrap"><canvas id="cv"></canvas></div>
+  <div class="ov" id="ov"><div class="card" id="card"></div></div>
+</div>
+
+<script src="engine.js"></script>
+<script src="hub.js"></script>
+<script>
+"use strict";
+const E = ENGINE, $ = s => document.querySelector(s);
+const NAMES = { crab: "Pinch crab", puffer: "Puffer", jelly: "Jelly", shell: "Shell crab" };
+
+// ---------- save ----------
+const SAVE = "reefguard.v1";
+let S = { runs: [], top: 0, topWave: 0, games: 0, sound: true, help: false, game: null };
+try { Object.assign(S, JSON.parse(localStorage.getItem(SAVE) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(SAVE, JSON.stringify(S)); } catch (e) {} };
+
+// ---------- sound ----------
+let AC = null;
+function tone(f, dur = .1, type = "triangle", vol = .1, delay = 0, slide = 0) {
+  if (!S.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume();
+    const t = AC.currentTime + delay, o = AC.createOscillator(), g = AC.createGain();
+    o.type = type; o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(f * slide, t + dur);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    o.connect(g).connect(AC.destination); o.start(t); o.stop(t + dur + .02);
+  } catch (e) {}
+}
+const sfx = {
+  shoot: () => tone(520, .07, "sine", .03, 0, 1.8),
+  march: n => tone(n ? 150 : 175, .07, "sine", .05, 0, .8),
+  pop: k => { tone({ crab: 600, puffer: 760, jelly: 900, shell: 480 }[k], .1, "sine", .07, 0, 1.6); tone(300, .12, "triangle", .04, .03, .5); },
+  crack: () => tone(380, .06, "square", .03, 0, .7),
+  drop: () => tone(260, .08, "triangle", .02, 0, .6),
+  crumble: () => tone(140, .07, "square", .02, 0, .6),
+  ouch: () => { tone(220, .25, "sawtooth", .07, 0, .4); tone(110, .35, "square", .06, .05, .5); },
+  turtle: () => [392, 494, 587].forEach((f, i) => tone(f, .12, "sine", .04, i * .12)),
+  treasure: () => [784, 988, 1175, 1568].forEach((f, i) => tone(f, .1, "triangle", .07, i * .06)),
+  pearl: () => [1046, 1318, 1568, 2093].forEach((f, i) => tone(f, .1, "sine", .06, i * .05)),
+  life: () => [523, 784, 1046].forEach((f, i) => tone(f, .16, "triangle", .08, i * .1)),
+  wave: () => [523, 659, 784].forEach((f, i) => tone(f, .14, "triangle", .06, i * .08)),
+  over: () => [392, 330, 262, 196].forEach((f, i) => tone(f, .3, "triangle", .09, i * .18)),
+  tick: () => tone(660, .08, "sine", .06),
+};
+
+// ---------- layout ----------
+const cv = $("#cv"), ctx = cv.getContext("2d");
+let cw = 0, ch = 0, dpr = 1, s = 1, ox = 0, oy = 0;
+function resize() {
+  const r = cv.getBoundingClientRect(); dpr = Math.min(2, window.devicePixelRatio || 1);
+  cw = r.width; ch = r.height; cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr);
+  s = Math.min(cw / E.W, ch / E.H); ox = (cw - E.W * s) / 2; oy = (ch - E.H * s) / 2;
+}
+window.addEventListener("resize", resize);
+
+// ---------- background: light rays, drifting bubbles, sand and seaweed ----------
+const FLOATS = [];
+for (let i = 0; i < 26; i++) FLOATS.push({ x: Math.random() * E.W, y: Math.random() * E.H, r: 1 + Math.random() * 2.5, v: 12 + Math.random() * 20, w: Math.random() * 6 });
+const WEEDS = [[18, 46, "#2fae6a"], [44, 30, "#46c47e"], [128, 26, "#2fae6a"], [236, 38, "#46c47e"], [306, 50, "#2fae6a"], [338, 28, "#46c47e"]];
+
+// ---------- game state ----------
+// state: menu | play | countdown | paused | over
+let G = null, state = "menu", T = 0, shake = 0, flash = 0, sparks = [], rings = [], texts = [], cdT = 0, runId = 0;
+function newGame() {
+  G = E.create({}); runId++; S.game = null; save();
+  state = "play"; sparks = []; rings = []; texts = []; closeOv(); updateTop(); sfx.wave();
+}
+function cont() {
+  if (!S.game) return menu();
+  G = S.game; G.events = []; runId++; S.game = null; save();
+  sparks = []; rings = []; texts = []; closeOv(); updateTop();
+  state = "countdown"; cdT = 0; sfx.tick();
+}
+function updateTop() {
+  $("#scoreTxt").textContent = G ? G.score.toLocaleString() : "0";
+  $("#waveTxt").textContent = G ? G.wave : "1";
+  $("#lives").textContent = G ? (G.lives > 5 ? "●×" + G.lives : "●".repeat(Math.max(0, G.lives))) : "●●●";
+  $("#soundBtn").style.opacity = S.sound ? 1 : .45;
+}
+function say(text, x, y, color = "#fff", big = false, life = 1.1) { texts.push({ text, x, y, color, big, t: 0, life }); }
+function burst(x, y, colors, n = 12, sp = 150) {
+  for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, v = sp * (.3 + Math.random() * .9); sparks.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, t: 0, life: .3 + Math.random() * .45, c: colors[i % colors.length], r: 1.5 + Math.random() * 2.5 }); }
+}
+const COLORS = { crab: ["#ff7a5a", "#c8402a"], puffer: ["#ffd35a", "#d99a1a"], jelly: ["#ff9ad8", "#c84f9e"], shell: ["#b48cff", "#6c45c4"] };
+function handleEvents() {
+  for (const e of G.events) {
+    if (e.type === "shoot") sfx.shoot();
+    else if (e.type === "march") sfx.march(e.n);
+    else if (e.type === "kill") { sfx.pop(e.kind); burst(e.x, e.y, [...COLORS[e.kind], "#fff"], 12); rings.push({ x: e.x, y: e.y, r: 8, t: 0, c: "#ffffffaa" }); say("+" + e.pts, e.x, e.y - 10, "#fff"); }
+    else if (e.type === "crack") { sfx.crack(); burst(e.x, e.y, ["#b48cff", "#fff"], 6, 90); }
+    else if (e.type === "drop") sfx.drop();
+    else if (e.type === "crumble") { sfx.crumble(); burst(e.x, e.y, ["#ff8fa0", "#ffc2a8"], 6, 70); }
+    else if (e.type === "splat") burst(e.x, E.H - 22, ["#e8d6a0", "#c9b27a"], 5, 50);
+    else if (e.type === "ouch") { sfx.ouch(); shake = 12; flash = .8; burst(G.sub.x, E.SUB_Y, ["#ff8a5c", "#fff", "#ffd35a"], 20, 190); if (e.lives > 0) say(e.lives === 1 ? "Last sub!" : "Ouch!", E.W / 2, E.H * .55, "#ffb0a0", true); }
+    else if (e.type === "turtle") sfx.turtle();
+    else if (e.type === "turtleHit") { sfx.treasure(); burst(e.x, e.y, ["#ffe066", "#5fd38a", "#fff"], 18, 160); say("Treasure! +" + e.pts, Math.max(70, Math.min(E.W - 70, e.x)), e.y + 22, "#ffe066"); }
+    else if (e.type === "pearl") { sfx.pearl(); say("Bubble blaster!", E.W / 2, E.H * .62, "#bff4ff", true, 1.4); rings.push({ x: G.sub.x, y: E.SUB_Y, r: 16, t: 0, c: "#bff4ff" }); }
+    else if (e.type === "life") { sfx.life(); say("Extra sub!", E.W / 2, E.H * .5, "#ffd35a", true, 1.4); }
+    else if (e.type === "wave") { if (e.wave > 1) sfx.wave(); }
+    else if (e.type === "waveClear") { if (e.bonus) say("Perfect wave! +" + e.bonus, E.W / 2, E.H * .45, "#7dffc0", true, 1.6); S.topWave = Math.max(S.topWave, e.wave); }
+    else if (e.type === "reached") { shake = 16; flash = 1; say("They reached the reef!", E.W / 2, E.H * .5, "#ffb0a0", true, 2); }
+    else if (e.type === "over") gameOver();
+  }
+  G.events = [];
+  updateTop();
+}
+function gameOver() {
+  state = "over"; S.games++; S.game = null;
+  sfx.over();
+  const best = G.score > S.top && G.score > 0;
+  if (best) S.top = G.score;
+  S.topWave = Math.max(S.topWave, G.wave);
+  S.runs.push({ score: G.score, wave: G.wave, date: new Date().toISOString().slice(0, 10) });
+  S.runs.sort((a, b) => b.score - a.score); S.runs = S.runs.slice(0, 15); save();
+  if (G.score > 0) HUB.submit("score", G.score);
+  HUB.submit("wave", G.wave);
+  updateTop();
+  const id = runId;
+  setTimeout(() => {
+    if (id !== runId || state !== "over") return;
+    show(`<h2>Game over</h2>
+      <div class="row"><div><small>SCORE</small><b>${G.score.toLocaleString()}</b></div><div><small>WAVE</small><b>${G.wave}</b></div></div>
+      ${best ? `<div class="badge">New high score!</div>` : `<p class="muted">Best: ${S.top.toLocaleString()} · furthest wave ${S.topWave}</p>`}
+      <p class="muted">${G.kills} critters bubbled</p>
+      <button class="btn" onclick="newGame()">Play again</button><button class="btn alt" onclick="HUB.open('score')">Scoreboard</button><button class="btn dim" onclick="menu()">Menu</button>`);
+    const card = $("#card"); card.classList.add("wait"); setTimeout(() => card.classList.remove("wait"), 600);
+  }, 1300);
+}
+
+// ---------- overlays ----------
+function show(html) { const c = $("#card"); c.className = "card"; c.innerHTML = html; $("#ov").classList.add("on"); }
+function closeOv() { $("#ov").classList.remove("on"); }
+function menu() {
+  if (G && (state === "play" || state === "paused" || state === "countdown")) { S.game = G; save(); }
+  state = "menu"; runId++; G = null; updateTop();
+  const c = S.game;
+  show(`<h1>Reef Guard</h1><p class="muted">Keep the critter school away from your reef!</p>
+    ${c ? `<button class="btn alt" onclick="cont()">Continue · wave ${c.wave}</button>` : ""}
+    <button class="btn" onclick="newGame()">${c ? "New game" : "Play"}</button>
+    <p class="muted">High score ${S.top.toLocaleString()} · furthest wave ${Math.max(1, S.topWave)}</p>
+    <button class="btn alt" onclick="HUB.open('score')">Online scoreboard</button>
+    <button class="btn dim" onclick="scores()">My high scores</button>
+    <button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="HUB.home()">Play a different game</button>`);
+}
+function scores() {
+  show(`<h2>High scores</h2>
+    <div class="row"><div><small>BEST SCORE</small><b>${S.top.toLocaleString()}</b></div><div><small>FURTHEST WAVE</small><b>${Math.max(1, S.topWave)}</b></div></div>
+    ${S.runs.length ? `<table>${S.runs.slice(0, 10).map((r, i) => `<tr><td>${i + 1}</td><td>${r.score.toLocaleString()}</td><td>Wave ${r.wave}<br><small>${r.date}</small></td></tr>`).join("")}</table>` : `<p class="muted">No games yet. Dive in!</p>`}
+    <p class="muted">${S.games} game${S.games === 1 ? "" : "s"} played</p>
+    <button class="btn" onclick="menu()">Back</button>`);
+}
+function help() {
+  show(`<h2>How to play</h2><ul>
+    <li><b>Slide your finger</b> left and right anywhere to steer your sub. It blows bubbles by itself.</li>
+    <li>A school of critters swims back and forth, a little lower each time it turns. <b>Bubble them all</b> before they reach the reef at the bottom.</li>
+    <li>Dodge what they drop. Hide under the <b>coral rocks</b>: they crumble a bit with every hit, and your bubbles go right through them.</li>
+    <li>The fewer critters are left, the faster they swim.</li>
+    <li>Bubble the <b>treasure turtle</b> at the top for 50 to 300 points and a <b>pearl</b>. Catch the pearl for a fast bubble blaster.</li>
+    <li>You get an extra sub every 2,000 points, and a <b>Perfect wave</b> bonus for a wave without a hit.</li></ul>
+    <div class="pics">${["jelly", "shell", "puffer", "crab"].map(k => `<canvas data-kind="${k}" width="68" height="68"></canvas><span><b>${NAMES[k]}</b>: ${E.KINDS[k].pts} points${k === "shell" ? ", takes 2 bubbles" : ""}</span>`).join("")}
+    <canvas data-turtle="1" width="68" height="68"></canvas><span><b>Treasure turtle</b>: 50 to 300 points and a pearl</span></div>
+    <p><b>Keys:</b> arrows or A and D steer, P pauses. With a mouse, the sub follows it.</p>
+    <button class="btn" onclick="${state === "paused" ? "pause()" : "menu()"}">Back</button>`);
+  document.querySelectorAll("canvas[data-kind]").forEach(c => { const g = c.getContext("2d"); g.translate(34, 36); g.scale(1.9, 1.9); drawCritter(g, { kind: c.dataset.kind, x: 0, y: 0, hp: E.KINDS[c.dataset.kind].hp, flash: 0 }, 0); });
+  document.querySelectorAll("canvas[data-turtle]").forEach(c => { const g = c.getContext("2d"); g.translate(34, 36); g.scale(1.5, 1.5); drawTurtle(g, { x: 0, y: 0, vx: 1, t: .3 }); });
+}
+function pause() {
+  if (!G || !["play", "countdown"].includes(state)) return;
+  state = "paused"; S.game = G; save(); updateTop();
+  show(`<h2>Paused</h2><p class="muted">Wave ${G.wave} · ${G.score.toLocaleString()} points</p>
+    <button class="btn" onclick="resume()">Resume</button><button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="menu()">Menu</button>`);
+}
+function resume() { if (state !== "paused") return; S.game = null; save(); closeOv(); state = "countdown"; cdT = 0; sfx.tick(); updateTop(); }
+$("#pauseBtn").onclick = () => state === "play" || state === "countdown" ? pause() : state === "paused" ? resume() : null;
+$("#soundBtn").onclick = () => { S.sound = !S.sound; save(); updateTop(); if (S.sound) sfx.pearl(); };
+window.rgBack = () => {
+  if (state === "play" || state === "countdown") { pause(); return true; }
+  if (state === "paused") { resume(); return true; }
+  if (state === "over") { menu(); return true; }
+  if ($("#ov").classList.contains("on") && !/<h1>/.test($("#card").innerHTML)) { menu(); return true; }
+  return false;
+};
+document.addEventListener("visibilitychange", () => { if (document.hidden && (state === "play" || state === "countdown")) pause(); });
+
+// ---------- controls: slide anywhere (the sub moves with the finger), mouse follows ----------
+let drag = null;
+const toWorldX = cx => { const r = cv.getBoundingClientRect(); return (cx - r.left - ox) / s; };
+cv.addEventListener("pointerdown", e => {
+  if (!G || state !== "play") return;
+  e.preventDefault(); cv.setPointerCapture(e.pointerId);
+  drag = { id: e.pointerId, x: e.clientX, sx: G.sub.x };
+});
+cv.addEventListener("pointermove", e => {
+  if (!G || state !== "play") return;
+  if (e.pointerType === "mouse") { E.moveSub(G, toWorldX(e.clientX)); return; }
+  if (!drag || drag.id !== e.pointerId) return;
+  E.moveSub(G, drag.sx + (e.clientX - drag.x) / s * 1.3);
+  if (G.sub.x <= E.SUB_HW + 4 || G.sub.x >= E.W - E.SUB_HW - 4) drag = { ...drag, x: e.clientX, sx: G.sub.x };
+});
+const endDrag = e => { if (drag && drag.id === e.pointerId) drag = null; };
+cv.addEventListener("pointerup", endDrag); cv.addEventListener("pointercancel", endDrag);
+const keys = {};
+document.addEventListener("keydown", e => {
+  if (e.key === "p" || e.key === "P" || e.key === "Escape") { $("#pauseBtn").click(); return; }
+  if (e.key === " " && state === "menu" && /<h1>/.test($("#card").innerHTML)) { e.preventDefault(); (S.game ? cont : newGame)(); return; }
+  if (e.key === "Enter" && state === "over" && !$("#card").classList.contains("wait")) newGame();
+  keys[e.key.toLowerCase()] = true; if (e.key.startsWith("Arrow") || e.key === " ") e.preventDefault();
+});
+document.addEventListener("keyup", e => { keys[e.key.toLowerCase()] = false; });
+
+// ---------- drawing ----------
+function eyes(g, x, y, sep, r, look = 0) {
+  for (const sx of [-1, 1]) {
+    g.fillStyle = "#fff"; g.beginPath(); g.arc(x + sx * sep, y, r, 0, 7); g.fill();
+    g.fillStyle = "#10243a"; g.beginPath(); g.arc(x + sx * sep + look, y + r * .2, r * .55, 0, 7); g.fill();
+  }
+}
+// f: the march frame (0 or 1), so every critter has two poses
+function drawCritter(g, c, f) {
+  const [c0, c1] = COLORS[c.kind];
+  g.save(); g.translate(c.x, c.y);
+  if (c.flash > 0) g.filter = "brightness(2)";
+  if (c.kind === "crab") {
+    g.strokeStyle = c1; g.lineWidth = 2.2; g.lineCap = "round";
+    for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(sx * 6, 3 + i * 2); g.lineTo(sx * (12 + (f ? 1 : 0)), 6 + i * 3 + (f ? -1 : 1) * (i - 1)); g.stroke(); }
+    // claws: up on one frame, out on the other
+    for (const sx of [-1, 1]) {
+      const cx = sx * (f ? 13 : 11), cy = f ? -9 : -5;
+      g.beginPath(); g.moveTo(sx * 7, -1); g.lineTo(cx, cy + 3); g.stroke();
+      g.fillStyle = c0; g.beginPath(); g.arc(cx, cy, 4.2, 0, 7); g.fill();
+      g.fillStyle = "#0b4a70"; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + sx * 4, cy - 3); g.lineTo(cx + sx * 4.5, cy + 1); g.fill();
+    }
+    const gr = g.createRadialGradient(-3, -3, 1, 0, 0, 11); gr.addColorStop(0, "#ffb39c"); gr.addColorStop(1, c0);
+    g.fillStyle = gr; g.beginPath(); g.ellipse(0, 1, 10, 7, 0, 0, 7); g.fill();
+    g.strokeStyle = c1; g.lineWidth = 1.6; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 3, -4); g.lineTo(sx * 4, -9); g.stroke(); }
+    eyes(g, 0, -9.5, 4, 2.6);
+  } else if (c.kind === "puffer") {
+    const r = f ? 10.5 : 9.5;
+    g.strokeStyle = c1; g.lineWidth = 1.6;
+    for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.beginPath(); g.moveTo(Math.cos(a) * r * .9, Math.sin(a) * r * .9); g.lineTo(Math.cos(a) * (r + 3), Math.sin(a) * (r + 3)); g.stroke(); }
+    const gr = g.createRadialGradient(-3, -3, 1, 0, 0, r); gr.addColorStop(0, "#fff2b8"); gr.addColorStop(1, c0);
+    g.fillStyle = gr; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill();
+    g.fillStyle = "#fff8dd"; g.beginPath(); g.ellipse(0, r * .45, r * .7, r * .4, 0, 0, Math.PI); g.fill();
+    g.fillStyle = c1; for (const sx of [-1, 1]) { g.beginPath(); g.ellipse(sx * (r + 1), 1, 2.5, f ? 4.5 : 2.5, 0, 0, 7); g.fill(); }
+    eyes(g, 0, -2, 4, 2.8);
+    g.fillStyle = "#c8402a"; g.beginPath(); g.ellipse(0, 4, 2, f ? 2.2 : 1.4, 0, 0, 7); g.fill();
+  } else if (c.kind === "jelly") {
+    g.strokeStyle = c0; g.lineWidth = 2; g.lineCap = "round";
+    for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(i * 3.5, 2); g.quadraticCurveTo(i * 3.5 + (f ? 3 : -3), 8, i * 3.5, 14); g.stroke(); }
+    const gr = g.createRadialGradient(-3, -6, 1, 0, -2, 12); gr.addColorStop(0, "#ffe2f4"); gr.addColorStop(1, c0);
+    g.fillStyle = gr; g.beginPath(); g.moveTo(-11, 3); g.bezierCurveTo(-11, f ? -15 : -13, 11, f ? -15 : -13, 11, 3);
+    for (let i = 0; i <= 4; i++) g.lineTo(11 - i * 5.5, i % 2 ? 5 : 2.5); g.closePath(); g.fill();
+    g.fillStyle = "#ffffff88"; g.beginPath(); g.ellipse(-5, -7, 3, 1.8, -.5, 0, 7); g.fill();
+    eyes(g, 0, -3, 4, 2.4);
+  } else if (c.kind === "shell") {
+    g.strokeStyle = "#8a5a3a"; g.lineWidth = 2; g.lineCap = "round";
+    for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 6, 6); g.lineTo(sx * (11 + (f ? 1 : -1)), 11); g.stroke(); }
+    g.fillStyle = "#ff9a6a"; g.beginPath(); g.ellipse(0, 7, 7, 4, 0, 0, 7); g.fill();
+    const gr = g.createRadialGradient(-4, -6, 1, 0, -2, 13); gr.addColorStop(0, "#e6d6ff"); gr.addColorStop(1, c0);
+    g.fillStyle = gr; g.beginPath(); g.arc(0, -2, 11, 0, 7); g.fill();
+    g.strokeStyle = c1; g.lineWidth = 2; g.beginPath();
+    for (let a = 0; a < 11; a += .3) { const rr = 9.5 - a * .8; g.lineTo(Math.cos(a + (f ? .3 : 0)) * rr, -2 + Math.sin(a + (f ? .3 : 0)) * rr); } g.stroke();
+    if (c.hp < E.KINDS.shell.hp) { g.strokeStyle = "#10243a"; g.lineWidth = 1.4; g.beginPath(); g.moveTo(-6, -11); g.lineTo(-2, -5); g.lineTo(-5, -1); g.lineTo(0, 4); g.stroke(); }
+    eyes(g, 0, 6, 3.5, 2.2);
+  }
+  g.restore();
+}
+function drawTurtle(g, tu) {
+  g.save(); g.translate(tu.x, tu.y); if (tu.vx < 0) g.scale(-1, 1);
+  const fl = Math.sin(tu.t * 6) * .5;
+  g.fillStyle = "#5fd38a";
+  for (const [x, y, a] of [[8, 7, .5 + fl], [-8, 7, 2.6 - fl], [8, -7, -.5 - fl], [-8, -7, -2.6 + fl]]) { g.save(); g.translate(x, y); g.rotate(a); g.beginPath(); g.ellipse(5, 0, 7, 3, 0, 0, 7); g.fill(); g.restore(); }
+  g.beginPath(); g.arc(17, 0, 5.5, 0, 7); g.fill();
+  g.fillStyle = "#fff"; g.beginPath(); g.arc(19, -2, 2, 0, 7); g.fill(); g.fillStyle = "#10243a"; g.beginPath(); g.arc(19.6, -1.8, 1.1, 0, 7); g.fill();
+  const gr = g.createRadialGradient(-3, -4, 2, 0, 0, 14); gr.addColorStop(0, "#c9e88a"); gr.addColorStop(1, "#3f8f4a");
+  g.fillStyle = gr; g.beginPath(); g.ellipse(0, 0, 14, 10, 0, 0, 7); g.fill();
+  g.strokeStyle = "#2f6f3a"; g.lineWidth = 1.2; g.beginPath(); g.moveTo(-6, -8); g.lineTo(-4, 0); g.lineTo(-6, 8); g.moveTo(6, -8); g.lineTo(4, 0); g.lineTo(6, 8); g.moveTo(-4, 0); g.lineTo(4, 0); g.stroke();
+  // a pearl on its back
+  const pg = g.createRadialGradient(-1, -2, .5, 0, -1, 4); pg.addColorStop(0, "#fff"); pg.addColorStop(1, "#bfe6ff");
+  g.fillStyle = pg; g.beginPath(); g.arc(0, -1, 3.6, 0, 7); g.fill();
+  g.restore();
+}
+function drawSub(g, sub) {
+  if (sub.inv > 0 && Math.sin(T * 30) > .2 && state === "play") return;
+  g.save(); g.translate(sub.x, E.SUB_Y);
+  // tower and periscope
+  g.fillStyle = "#e85a38"; g.beginPath(); g.roundRect(-6, -15, 12, 9, 3); g.fill();
+  g.strokeStyle = "#e85a38"; g.lineWidth = 2.4; g.beginPath(); g.moveTo(2, -15); g.lineTo(2, -21); g.lineTo(6, -21); g.stroke();
+  // body
+  const gr = g.createLinearGradient(0, -9, 0, 9); gr.addColorStop(0, "#ffb08a"); gr.addColorStop(.5, "#ff7a50"); gr.addColorStop(1, "#c8402a");
+  g.fillStyle = gr; g.beginPath(); g.ellipse(0, 0, 17, 9, 0, 0, 7); g.fill();
+  g.fillStyle = "#ffd35a"; g.fillRect(-17, 1, 34, 2.5);
+  // portholes
+  for (const x of [-7, 0, 7]) { g.fillStyle = "#fff"; g.beginPath(); g.arc(x, -2, 3, 0, 7); g.fill(); g.fillStyle = "#5fd3f0"; g.beginPath(); g.arc(x, -2, 2, 0, 7); g.fill(); }
+  // propeller
+  const p = Math.sin(T * 40) * 4;
+  g.fillStyle = "#ffd35a"; g.beginPath(); g.ellipse(-19, 0, 2, Math.abs(p) + 1, 0, 0, 7); g.fill();
+  if (sub.rapid > 0) { const a = sub.rapid < 2 && Math.sin(T * 16) > 0 ? .25 : .6; g.strokeStyle = `rgba(191,244,255,${a})`; g.lineWidth = 2; g.beginPath(); g.arc(0, -4, 24, Math.PI * 1.1, Math.PI * 1.9); g.stroke(); }
+  g.restore();
+}
+function drawDrop(g, d) {
+  if (d.type === "pebble") {
+    g.fillStyle = "#9aa6b2"; g.beginPath(); g.ellipse(d.x, d.y, 4.5, 3.8, d.t * 4, 0, 7); g.fill();
+    g.fillStyle = "#cfd8e0"; g.beginPath(); g.arc(d.x - 1.2, d.y - 1.2, 1.3, 0, 7); g.fill();
+  } else if (d.type === "spike") {
+    g.fillStyle = "#c86bff"; g.beginPath(); g.moveTo(d.x, d.y + 7); g.lineTo(d.x + 2.6, d.y - 5); g.lineTo(d.x - 2.6, d.y - 5); g.fill();
+  } else {
+    g.strokeStyle = "#fff36b"; g.lineWidth = 2.4; g.lineJoin = "round"; g.beginPath();
+    g.moveTo(d.x - 3, d.y - 8); g.lineTo(d.x + 3, d.y - 3); g.lineTo(d.x - 3, d.y + 2); g.lineTo(d.x + 2, d.y + 7); g.stroke();
+    g.fillStyle = "#fff36b44"; g.beginPath(); g.arc(d.x, d.y, 7, 0, 7); g.fill();
+  }
+}
+function drawCoral(g, rk) {
+  for (let y = 0; y < E.CH; y++) for (let x = 0; x < E.CW; x++) {
+    if (!rk.cells[y * E.CW + x]) continue;
+    const px = rk.x + x * E.CELL, py = rk.y + y * E.CELL;
+    g.fillStyle = (x + y) % 3 === 0 ? "#ff8fa0" : (x * 7 + y) % 4 === 0 ? "#ffb08a" : "#f06b86";
+    g.fillRect(px, py, E.CELL + .4, E.CELL + .4);
+    if (y === 0 || !rk.cells[(y - 1) * E.CW + x]) { g.fillStyle = "#ffd0d8"; g.fillRect(px, py, E.CELL + .4, 1.2); }
+  }
+}
+function draw() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, cw, ch);
+  ctx.translate(ox, oy); ctx.scale(s, s);
+  if (shake > .3) { ctx.translate((Math.random() - .5) * shake, (Math.random() - .5) * shake); shake *= .86; }
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, E.W, E.H); ctx.clip();
+  const sea = ctx.createLinearGradient(0, 0, 0, E.H); sea.addColorStop(0, "#1a8fbf"); sea.addColorStop(.45, "#0b5a8a"); sea.addColorStop(1, "#062c4a");
+  ctx.fillStyle = sea; ctx.fillRect(0, 0, E.W, E.H);
+  // light rays
+  for (let i = 0; i < 4; i++) {
+    const x = 40 + i * 95 + Math.sin(T * .3 + i) * 15;
+    ctx.fillStyle = "rgba(255,255,255,.05)"; ctx.beginPath(); ctx.moveTo(x - 14, 0); ctx.lineTo(x + 14, 0); ctx.lineTo(x + 60, E.H * .75); ctx.lineTo(x + 10, E.H * .75); ctx.fill();
+  }
+  for (const b of FLOATS) { ctx.strokeStyle = "rgba(255,255,255,.28)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(b.x + Math.sin(T + b.w) * 3, b.y, b.r, 0, 7); ctx.stroke(); }
+  // the danger line: how close the school is to the reef
+  if (G) {
+    let low = 0; for (const c of G.critters) low = Math.max(low, c.y + c.hh);
+    const near = Math.max(0, Math.min(1, (low - (E.FLOOR - 140)) / 140));
+    ctx.strokeStyle = `rgba(255,${180 - near * 120},${160 - near * 120},${.25 + near * .5})`; ctx.setLineDash([6, 6]); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(0, E.FLOOR); ctx.lineTo(E.W, E.FLOOR); ctx.stroke(); ctx.setLineDash([]);
+  }
+  // sand and seaweed
+  for (const [x, h, c] of WEEDS) {
+    ctx.strokeStyle = c; ctx.lineWidth = 5; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(x, E.H - 16);
+    for (let k = 1; k <= 4; k++) ctx.lineTo(x + Math.sin(T * 1.5 + k + x) * 4, E.H - 16 - h * k / 4); ctx.stroke();
+  }
+  const sand = ctx.createLinearGradient(0, E.H - 22, 0, E.H); sand.addColorStop(0, "#f2dc9a"); sand.addColorStop(1, "#c9a862");
+  ctx.fillStyle = sand; ctx.beginPath(); ctx.moveTo(0, E.H - 16);
+  for (let x = 0; x <= E.W; x += 20) ctx.lineTo(x, E.H - 18 + Math.sin(x * .05) * 3); ctx.lineTo(E.W, E.H); ctx.lineTo(0, E.H); ctx.fill();
+  if (G) {
+    for (const rk of G.coral) drawCoral(ctx, rk);
+    if (G.turtle) drawTurtle(ctx, G.turtle);
+    for (const it of G.items) {
+      const pg = ctx.createRadialGradient(it.x - 2, it.y - 2, 1, it.x, it.y, 7); pg.addColorStop(0, "#fff"); pg.addColorStop(1, "#9fdcff");
+      ctx.fillStyle = "#bff4ff44"; ctx.beginPath(); ctx.arc(it.x, it.y, 10 + Math.sin(T * 8) * 1.5, 0, 7); ctx.fill();
+      ctx.fillStyle = pg; ctx.beginPath(); ctx.arc(it.x, it.y, 6, 0, 7); ctx.fill();
+    }
+    for (const c of G.critters) drawCritter(ctx, c, G.march.frame);
+    // your bubbles
+    for (const b of G.bubbles) {
+      ctx.strokeStyle = "#e8fbff"; ctx.lineWidth = 1.6; ctx.fillStyle = "#bff4ff55";
+      ctx.beginPath(); ctx.arc(b.x, b.y, 4.5, 0, 7); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(b.x - 1.5, b.y - 1.5, 1.2, 0, 7); ctx.fill();
+      ctx.fillStyle = "#e8fbff88"; ctx.beginPath(); ctx.arc(b.x + 1, b.y + 9, 1.6, 0, 7); ctx.fill();
+    }
+    if (state !== "over") drawSub(ctx, G.sub);
+    for (const d of G.drops) drawDrop(ctx, d);
+  }
+  for (const r of rings) { const a = 1 - r.t / .4; if (a <= 0) continue; ctx.globalAlpha = a; ctx.strokeStyle = r.c; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(r.x, r.y, r.r + r.t * 90, 0, 7); ctx.stroke(); }
+  ctx.globalAlpha = 1;
+  for (const p of sparks) { const a = 1 - p.t / p.life; if (a <= 0) continue; ctx.globalAlpha = a; ctx.fillStyle = p.c; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill(); }
+  ctx.globalAlpha = 1;
+  ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
+  if (G && G.banner > 0 && state !== "over") {
+    const a = Math.min(1, G.banner / .4);
+    ctx.globalAlpha = a; ctx.font = "700 40px Fredoka,sans-serif"; ctx.lineWidth = 8; ctx.strokeStyle = "#062c4acc";
+    const msg = "Wave " + G.wave;
+    ctx.strokeText(msg, E.W / 2, E.H * .62); ctx.fillStyle = "#ffb36b"; ctx.fillText(msg, E.W / 2, E.H * .62);
+    ctx.font = "600 17px Fredoka,sans-serif"; ctx.lineWidth = 5;
+    const sub = G.wave === 1 ? "Slide anywhere to steer" : (G.wave - 1) % 4 === 0 ? "Fresh coral rocks!" : "Here they come…";
+    ctx.strokeText(sub, E.W / 2, E.H * .62 + 34); ctx.fillStyle = "#fff"; ctx.fillText(sub, E.W / 2, E.H * .62 + 34);
+    ctx.globalAlpha = 1;
+  }
+  for (const t of texts) {
+    const a = t.t < t.life - .4 ? 1 : Math.max(0, (t.life - t.t) / .4), sc = t.t < .12 ? t.t / .12 : 1;
+    ctx.globalAlpha = a; ctx.font = `700 ${(t.big ? 26 : 13) * sc}px Fredoka,sans-serif`;
+    const x = Math.max(60, Math.min(E.W - 60, t.x)), y = t.y - t.t * (t.big ? 14 : 34);
+    ctx.lineWidth = t.big ? 6 : 4; ctx.strokeStyle = "#062c4acc"; ctx.strokeText(t.text, x, y); ctx.fillStyle = t.color; ctx.fillText(t.text, x, y);
+  }
+  ctx.globalAlpha = 1;
+  if (state === "countdown") {
+    const n = 3 - Math.floor(cdT / .5);
+    ctx.font = "700 76px Fredoka,sans-serif"; ctx.lineWidth = 10; ctx.strokeStyle = "#062c4acc"; ctx.strokeText(n, E.W / 2, E.H * .62); ctx.fillStyle = "#ffb36b"; ctx.fillText(n, E.W / 2, E.H * .62);
+  }
+  if (flash > 0) { ctx.fillStyle = `rgba(255,255,255,${flash * .45})`; ctx.fillRect(0, 0, E.W, E.H); }
+  ctx.restore();
+}
+
+// ---------- loop ----------
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now; T += dt;
+  for (const b of FLOATS) { b.y -= b.v * dt; if (b.y < -5) { b.y = E.H + 5; b.x = Math.random() * E.W; } }
+  if (G && state === "play") {
+    const kx = (keys.arrowright || keys.d ? 1 : 0) - (keys.arrowleft || keys.a ? 1 : 0);
+    if (kx) E.moveSub(G, G.sub.x + kx * 260 * dt);
+    E.tick(G, dt); if (G.events.length) handleEvents();
+  } else if (state === "countdown") {
+    const before = Math.floor(cdT / .5); cdT += dt;
+    if (cdT >= 1.5) { state = "play"; updateTop(); } else if (Math.floor(cdT / .5) !== before) sfx.tick();
+  }
+  flash = Math.max(0, flash - dt * 3);
+  for (const r of rings) r.t += dt; rings = rings.filter(r => r.t < .4);
+  for (const p of sparks) { p.t += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= .97; p.vy *= .97; }
+  sparks = sparks.filter(p => p.t < p.life).slice(-400);
+  for (const t of texts) t.t += dt; texts = texts.filter(t => t.t < t.life);
+  draw();
+  requestAnimationFrame(frame);
+}
+resize(); updateTop();
+HUB.init({ game: "reef-guard", accent: "#ff6f4a" });
+HUB.sync({ score: S.top || 0, wave: S.topWave || 0 });
+if (!S.help) { S.help = true; save(); help(); } else menu();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

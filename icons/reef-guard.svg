@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Reef Guard: the little orange sub blowing a bubble at a pink jelly, over coral -->
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a8fbf"/><stop offset=".6" stop-color="#0b5a8a"/><stop offset="1" stop-color="#062c4a"/></linearGradient>
+    <radialGradient id="jelly" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffe2f4"/><stop offset="1" stop-color="#ff9ad8"/></radialGradient>
+    <linearGradient id="sub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb08a"/><stop offset=".5" stop-color="#ff7a50"/><stop offset="1" stop-color="#c8402a"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sea)"/>
+  <path d="M150 0h60l90 380h-60z M330 0h40l60 300h-40z" fill="#fff" opacity=".06"/>
+  <g stroke="#ff9ad8" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M212 190q14 30 0 62"/><path d="M240 192q14 30 0 66"/><path d="M268 192q-14 30 0 66"/><path d="M296 190q-14 30 0 62"/>
+  </g>
+  <path d="M190 192c0-80 132-80 132 0l-16 10-17-10-17 10-16-10-17 10-17-10-16 10z" fill="url(#jelly)"/>
+  <ellipse cx="224" cy="140" rx="16" ry="9" fill="#fff" opacity=".55" transform="rotate(-30 224 140)"/>
+  <circle cx="236" cy="168" r="12" fill="#fff"/><circle cx="276" cy="168" r="12" fill="#fff"/>
+  <circle cx="237" cy="171" r="7" fill="#10243a"/><circle cx="277" cy="171" r="7" fill="#10243a"/>
+  <g fill="#bff4ff" fill-opacity=".35" stroke="#e8fbff" stroke-width="5">
+    <circle cx="256" cy="300" r="20"/><circle cx="244" cy="352" r="9"/>
+  </g>
+  <circle cx="249" cy="293" r="5" fill="#fff"/>
+  <g fill="#f06b86">
+    <path d="M40 470v-50h16v-20h30v20h16v50z"/><path d="M410 470v-50h16v-20h30v20h16v50z"/>
+  </g>
+  <rect x="226" y="372" width="44" height="30" rx="10" fill="#e85a38"/>
+  <path d="M258 372v-22h16" stroke="#e85a38" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <ellipse cx="256" cy="420" rx="86" ry="40" fill="url(#sub)"/>
+  <rect x="170" y="424" width="172" height="10" fill="#ffd35a"/>
+  <g fill="#fff"><circle cx="216" cy="410" r="14"/><circle cx="256" cy="410" r="14"/><circle cx="296" cy="410" r="14"/></g>
+  <g fill="#5fd3f0"><circle cx="216" cy="410" r="9"/><circle cx="256" cy="410" r="9"/><circle cx="296" cy="410" r="9"/></g>
+  <ellipse cx="162" cy="420" rx="9" ry="22" fill="#ffd35a"/>
+</svg>

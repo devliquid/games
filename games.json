@@ -1,5 +1,19 @@
 [
     {
+        "id":  "reef-guard",
+        "name":  "Reef Guard",
+        "tagline":  "Keep the critter school away from your reef",
+        "description":  "Steer a little orange sub along the sea floor. It blows bubbles by itself. A school of crabs, puffers, jellies and shell crabs swims back and forth above you, a little lower each time it turns, and faster as it shrinks. Dodge what they drop, hide under coral rocks that crumble bit by bit, and bubble the treasure turtle for bonus points and a pearl that turns on a fast bubble blaster. Extra subs every 2,000 points, Perfect-wave bonuses and a saved game you can continue.",
+        "version":  "1.0",
+        "android":  "8.0",
+        "apk":  "https://github.com/devliquid/games/releases/download/reef-guard-v1.0/ReefGuard-1.0.apk",
+        "apkSize":  "1.7 MB",
+        "play":  "play/reef-guard/",
+        "icon":  "icons/reef-guard.svg",
+        "qr":  "qr/reef-guard.svg",
+        "added":  "2026-12-07"
+    },
+    {
         "id":  "star-sweeper",
         "name":  "Star Sweeper",
         "tagline":  "Sweep the grumpy critters out of space",
