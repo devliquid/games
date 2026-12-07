@@ -203,6 +203,7 @@ function menu() {
     <button class="btn dim" onclick="S.toys=!S.toys;save();menu()">Beach toys: ${S.toys ? "on" : "off"}</button>` : ""}
     <button class="btn alt" onclick="HUB.open()">Online scoreboard</button>
     <button class="btn dim" onclick="help()">How to play</button>
+    <button class="btn dim" onclick="HUB.home()">Play a different game</button>
     <p class="muted" style="margin-top:10px">${S.mode === "rally" ? "Best solo rally: " + S.bestSolo : `Wins vs computer: ${totalW} · longest rally: ${S.bestRally}`}</p>`);
 }
 function totalWins() { return Object.values(S.wins).reduce((a, b) => a + b, 0); }
