@@ -227,13 +227,13 @@
           {
             "label": "Download for Windows",
             "asset": "^FREMS-Setup-x64.exe$",
-            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.0/FREMS-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.1/FREMS-Setup-x64.exe",
             "note": "installer"
           },
           {
             "label": "Portable version (no install)",
             "asset": "^FREMS-Portable-x64.exe$",
-            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.0/FREMS-Portable-x64.exe"
+            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.1/FREMS-Portable-x64.exe"
           }
         ]
       },
@@ -246,13 +246,13 @@
           {
             "label": "Download for Linux",
             "asset": "^FREMS-x86_64.AppImage$",
-            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.0/FREMS-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.1/FREMS-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": "Plain program file",
             "asset": "^frems-linux-x64$",
-            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.0/frems-linux-x64"
+            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.1/frems-linux-x64"
           }
         ]
       },
@@ -265,7 +265,7 @@
           {
             "label": "Download for Android",
             "asset": "^FREMS-Android.apk$",
-            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.0/FREMS-Android.apk",
+            "fallback": "https://github.com/devliquid/frems-releases/releases/download/v0.5.1/FREMS-Android.apk",
             "note": "controls your computers"
           }
         ]
