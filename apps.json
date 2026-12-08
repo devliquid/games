@@ -398,5 +398,73 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/driveforge-releases/releases/latest"
     }
+  },
+  {
+    "id": "wherebox",
+    "name": "Wherebox",
+    "tagline": "Track every parcel from any carrier, in one list",
+    "icon": "apps/wherebox/icon.png",
+    "banner": "apps/wherebox/banner.jpg",
+    "screenshots": [
+      "apps/wherebox/screenshot-1.jpg",
+      "apps/wherebox/screenshot-2.jpg",
+      "apps/wherebox/screenshot-3.jpg",
+      "apps/wherebox/screenshot-4.jpg",
+      "apps/wherebox/screenshot-5.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Android",
+        "repo": "devliquid/wherebox-releases",
+        "needs": "Android 8 or newer",
+        "fallbackVersion": "1.0.0",
+        "files": [
+          {
+            "label": "Download for Android",
+            "asset": "^Wherebox-[0-9.]+\\.apk$",
+            "fallback": "https://github.com/devliquid/wherebox-releases/releases/download/v1.0.0/Wherebox-1.0.0.apk",
+            "note": "APK: open it on your phone and allow the install"
+          }
+        ]
+      }
+    ],
+    "intro": "Wherebox keeps all your parcels in one place, whoever is carrying them. Paste or scan a tracking number, and it works out the carrier and shows where the parcel is, from the first scan to your door.",
+    "sections": [
+      {
+        "title": "Add parcels in seconds",
+        "items": [
+          "Paste a tracking number, or scan the barcode or QR code on the label with the camera",
+          "Finds the carrier from the number: USPS, UPS, FedEx, DHL, Amazon, Cainiao, Royal Mail and national post offices everywhere",
+          "Or pick it yourself from more than 3,600 carriers worldwide",
+          "Give each parcel a name, like \"Hiking boots\", so you know what is coming"
+        ]
+      },
+      {
+        "title": "Always up to date",
+        "items": [
+          "See every parcel's status and latest scan at a glance",
+          "A full timeline of every scan, with times and places",
+          "Pull down to refresh, or let it check by itself every few hours",
+          "A notification when a parcel is out for delivery, ready for pickup or delivered"
+        ]
+      },
+      {
+        "title": "Tidy and simple",
+        "items": [
+          "Delivered parcels move to Archived by themselves after a few days",
+          "One tap opens the carrier's own tracking page for any parcel",
+          "Light and dark looks that follow your phone",
+          "Keeps itself up to date: tap Install when a new version is out"
+        ]
+      }
+    ],
+    "footer": [
+      "No account with us, no ads, no tracking of you. Your parcels are kept only on your phone.",
+      "Live updates come from 17TRACK, a tracking service that follows thousands of carriers. Make your own free 17TRACK API account and paste its key in Wherebox's Settings (the app shows how). Without a key, every parcel still opens on its carrier's tracking page."
+    ],
+    "more": {
+      "label": "All versions",
+      "url": "https://github.com/devliquid/wherebox-releases/releases"
+    }
   }
 ]
