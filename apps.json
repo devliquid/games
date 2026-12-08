@@ -309,5 +309,94 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/longreach-releases/releases/latest"
     }
+  },
+  {
+    "id": "driveforge",
+    "name": "DriveForge",
+    "tagline": "Pool your drives, build RAID and look after every disk",
+    "icon": "apps/driveforge/icon.png",
+    "banner": "apps/driveforge/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/driveforge/screenshot-1.jpg",
+      "apps/driveforge/screenshot-2.jpg",
+      "apps/driveforge/screenshot-3.jpg",
+      "apps/driveforge/screenshot-4.jpg",
+      "apps/driveforge/screenshot-5.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/driveforge-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.12",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^driveforge-windows-x64\\.exe$",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.12/driveforge-windows-x64.exe",
+            "note": "open it, then Settings → Install for this user"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/driveforge-releases",
+        "needs": "64-bit Linux",
+        "fallbackVersion": "0.1.12",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^DriveForge-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.12/DriveForge-x86_64.AppImage",
+            "note": "AppImage for any distro"
+          },
+          {
+            "label": "Plain program file",
+            "asset": "^driveforge-linux-x64$",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.12/driveforge-linux-x64"
+          }
+        ]
+      }
+    ],
+    "intro": "DriveForge joins your drives into one big drive without erasing anything: every file stays a plain file on its own disk, so you can unplug a drive and still read it anywhere. It also builds real RAID arrays, keeps an eye on every drive's health, and has handy tools for partitions, copying disks and making bootable USB sticks.",
+    "sections": [
+      {
+        "title": "Pools and RAID",
+        "items": [
+          "Pool drives of any size into one drive letter or folder; nothing on them is erased",
+          "Keep two or more copies of the folders that matter, so a dead drive loses nothing",
+          "Fast drives can take new files first, and the pool balances itself over time",
+          "Real RAID 0, 1, 5, 6 and 10 built with Windows' or Linux's own RAID, so arrays work even without DriveForge"
+        ]
+      },
+      {
+        "title": "Drive Scanner",
+        "items": [
+          "Reads every drive's health counters, temperature and wear, and warns early",
+          "A slow, gentle surface scan finds bad spots before they eat your files",
+          "Files on damaged spots are rescued from a second copy when there is one",
+          "Optional email alerts and a daily status report"
+        ]
+      },
+      {
+        "title": "Drive tools",
+        "items": [
+          "See every disk and partition at a glance, colour-coded: system drives in red, blank drives in black",
+          "Create, format, resize, split and delete partitions; system partitions are locked",
+          "Copy a whole disk or partition onto a bigger drive",
+          "Make a bootable USB stick from an ISO or disk image, Windows installers included",
+          "Speed test, a map of what fills a drive, and a duplicate file finder"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. DriveForge updates itself, and every update is checked before it is installed.",
+      "Anything that erases a drive asks you to type ERASE and asks for administrator approval first. Twelve colour themes, light and dark."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/driveforge-releases/releases/latest"
+    }
   }
 ]
