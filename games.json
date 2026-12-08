@@ -1,5 +1,19 @@
 [
     {
+        "id":  "just-a-button",
+        "name":  "Just a Button",
+        "tagline":  "Whatever you do, don\u0027t press the button",
+        "description":  "It\u0027s just a button. Please don\u0027t press it. Every press gets a new, crankier reply as the button moves, hides, dodges, naps, locks itself and builds decoys, for 1,000 presses. What happens on press 1,000? You\u0027ll have to find out.",
+        "version":  "1.0",
+        "android":  "8.0",
+        "apk":  "https://github.com/devliquid/games/releases/download/just-a-button-v1.0/JustaButton-1.0.apk",
+        "apkSize":  "1.7 MB",
+        "play":  "play/just-a-button/",
+        "icon":  "icons/just-a-button.svg",
+        "qr":  "qr/just-a-button.svg",
+        "added":  "2026-12-08"
+    },
+    {
         "id":  "sneaky-steps",
         "name":  "Sneaky Steps",
         "tagline":  "A sneaky platformer where nothing is what it seems",
