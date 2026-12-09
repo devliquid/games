@@ -95,6 +95,7 @@
   .shots button{flex:none;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;scroll-snap-align:start}
   .shots img{display:block;height:340px;width:auto;aspect-ratio:9/16;border-radius:14px;box-shadow:0 4px 14px #0006;background:#1a1410}
   .shots.wide img{aspect-ratio:1120/733;height:min(300px,55vw)}  /* computer apps: wide screenshots */
+  .shots img.wide{aspect-ratio:1120/733;height:auto;width:min(520px,85vw)}  /* one wide picture in a row of phone pictures (name starts with "desktop-") */
   .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
   .dl>div{background:#ffffff0d;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
   .dl h3{margin:0;color:var(--ink);font-size:17px}
@@ -329,7 +330,7 @@ fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
           ${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}
         </div>
         <p class="desc">${esc(a.intro)}</p>
-        <div class="shots${a.wideShots ? ' wide' : ''}">${a.screenshots.map((s, i) => `<button data-zoom="${esc(s)}" aria-label="Bigger picture ${i + 1}"><img src="${esc(s)}" alt="${esc(a.name)} picture ${i + 1}" loading="lazy"></button>`).join('')}</div>
+        <div class="shots${a.wideShots ? ' wide' : ''}">${a.screenshots.map((s, i) => `<button data-zoom="${esc(s)}" aria-label="Bigger picture ${i + 1}"><img src="${esc(s)}"${!a.wideShots && /(^|\/)desktop-[^/]*$/.test(s) ? ' class="wide"' : ''} alt="${esc(a.name)} picture ${i + 1}" loading="lazy"></button>`).join('')}</div>
         <div class="feat">${a.sections.map(x => `<div><h3>${esc(x.title)}</h3><ul>${x.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>
         ${(a.footer || []).map(f => `<p class="fine">${esc(f)}</p>`).join('')}
         <div class="links">

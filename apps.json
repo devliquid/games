@@ -477,6 +477,10 @@
     "icon": "apps/watchgrid/icon.png",
     "banner": "apps/watchgrid/banner.jpg",
     "screenshots": [
+      "apps/watchgrid/desktop-1.jpg",
+      "apps/watchgrid/desktop-2.jpg",
+      "apps/watchgrid/desktop-3.jpg",
+      "apps/watchgrid/desktop-4.jpg",
       "apps/watchgrid/screenshot-1.jpg",
       "apps/watchgrid/screenshot-2.jpg",
       "apps/watchgrid/screenshot-3.jpg",
