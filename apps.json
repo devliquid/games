@@ -329,12 +329,12 @@
         "platform": "Windows",
         "repo": "devliquid/driveforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.12",
+        "fallbackVersion": "0.1.16",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^driveforge-windows-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.12/driveforge-windows-x64.exe",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.16/driveforge-windows-x64.exe",
             "note": "open it, then Settings → Install for this user"
           }
         ]
@@ -343,18 +343,18 @@
         "platform": "Linux",
         "repo": "devliquid/driveforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.1.12",
+        "fallbackVersion": "0.1.16",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DriveForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.12/DriveForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.16/DriveForge-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": "Plain program file",
             "asset": "^driveforge-linux-x64$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.12/driveforge-linux-x64"
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.16/driveforge-linux-x64"
           }
         ]
       }
@@ -367,7 +367,8 @@
           "Pool drives of any size into one drive letter or folder; nothing on them is erased",
           "Keep two or more copies of the folders that matter, so a dead drive loses nothing",
           "Fast drives can take new files first, and the pool balances itself over time",
-          "Real RAID 0, 1, 5, 6 and 10 built with Windows' or Linux's own RAID, so arrays work even without DriveForge"
+          "Real RAID 0, 1, 5, 6 and 10 built with Windows' or Linux's own RAID, so arrays work even without DriveForge",
+          "Each array gets an activity light, a live speed graph and a warning at 90% full, a desktop pop-up if a drive drops out, and an optional monthly parity check"
         ]
       },
       {
@@ -376,6 +377,7 @@
           "Reads every drive's health counters, temperature and wear, and warns early",
           "A slow, gentle surface scan finds bad spots before they eat your files",
           "Files on damaged spots are rescued from a second copy when there is one",
+          "Finds file system problems and repairs them with one Repair button",
           "Optional email alerts and a daily status report"
         ]
       },
@@ -386,7 +388,7 @@
           "Create, format, resize, split and delete partitions; system partitions are locked",
           "Copy a whole disk or partition onto a bigger drive",
           "Make a bootable USB stick from an ISO or disk image, Windows installers included",
-          "Speed test, a map of what fills a drive, and a duplicate file finder"
+          "A drive speed test with sequential and random reads and writes, a map of what fills a drive, and a duplicate file finder"
         ]
       }
     ],
