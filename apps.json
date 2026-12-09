@@ -510,9 +510,14 @@
         "files": [
           {
             "label": "Download for Linux",
+            "asset": "^WatchGrid-[0-9.]+-linux-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-0.1.0-linux-x86_64.AppImage",
+            "note": "AppImage for any distro: make it executable and open it"
+          },
+          {
+            "label": ".deb for Ubuntu, Mint, Debian",
             "asset": "^WatchGrid-[0-9.]+-linux-amd64\\.deb$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-0.1.0-linux-amd64.deb",
-            "note": ".deb for Ubuntu, Mint, Debian"
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-0.1.0-linux-amd64.deb"
           },
           {
             "label": "Portable copy (.tar.gz)",
@@ -575,6 +580,37 @@
     "more": {
       "label": "All versions",
       "url": "https://github.com/devliquid/watchgrid-releases/releases"
+    },
+    "compat": {
+      "title": "Works with these cameras",
+      "intro": "WatchGrid works with cameras that offer ONVIF or an RTSP video stream, which is most cameras that plug into power. Cameras that only work through their maker's cloud cannot be used.",
+      "rows": [
+        {
+          "brand": "Tapo",
+          "works": "Most Tapo cameras that plug in: C100, C110, C200, C210, C220, C225, C310, C320WS, C500, C510W, C520WS and similar",
+          "how": "In the Tapo app, open the camera, then Advanced settings → Camera account, and make a user name and password. WatchGrid finds the camera by itself."
+        },
+        {
+          "brand": "Tapo battery",
+          "works": "Not the battery cameras C410, C420, C425 and D230. The D225, D235 and TD25 work only when wired to power with always-on mode.",
+          "how": "Battery cameras switch their stream off to save power."
+        },
+        {
+          "brand": "Wyze",
+          "works": "Wyze Cam v2, v3 and v4",
+          "how": "Install Wyze's RTSP firmware (v2 and v3) or the RTSP update (v4), turn on RTSP in the Wyze app, then add the camera with the RTSP address the app shows."
+        },
+        {
+          "brand": "Other makers",
+          "works": "Most ONVIF or RTSP cameras, for example Reolink (wired models), Amcrest, Hikvision, Dahua and Annke",
+          "how": "ONVIF cameras are found by themselves. For others, paste the camera's RTSP address."
+        },
+        {
+          "brand": "Not supported",
+          "works": "Cloud-only cameras and doorbells such as Ring, Nest, Blink and Arlo",
+          "how": "They do not give out a video stream on your own network."
+        }
+      ]
     }
   }
 ]

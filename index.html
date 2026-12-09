@@ -145,6 +145,14 @@
   #page-apps .shots img,#page-apps .shots button{border-radius:10px;box-shadow:none}
   #page-apps .feat{gap:16px}
   #page-apps .feat>div{background:#ffffff05;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  /* "works with" table (apps.json compat) */
+  .compat{margin-top:18px;background:#ffffff05;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .compat h3{margin:0 0 6px}.compat>p{margin:0 0 10px;color:var(--mute)}
+  .compat table{width:100%;border-collapse:collapse}
+  .compat th{text-align:left;vertical-align:top;white-space:nowrap;padding:10px 14px 10px 0;width:1%}
+  .compat td{padding:10px 0;vertical-align:top}.compat tr+tr>*{border-top:1px solid var(--line)}
+  .compat td span{display:block;color:var(--mute);font-size:14px;margin-top:3px}
+  @media (max-width:560px){.compat tr,.compat th,.compat td{display:block;width:auto}.compat th{padding-bottom:0}.compat tr+tr>td{border-top:0}}
   #page-apps .app ul{padding-left:18px}
   #page-apps .app li{margin:5px 0;font-size:15px}
   .pager{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:16px}
@@ -332,6 +340,7 @@ fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
         <p class="desc">${esc(a.intro)}</p>
         <div class="shots${a.wideShots ? ' wide' : ''}">${a.screenshots.map((s, i) => `<button data-zoom="${esc(s)}" aria-label="Bigger picture ${i + 1}"><img src="${esc(s)}"${!a.wideShots && /(^|\/)desktop-[^/]*$/.test(s) ? ' class="wide"' : ''} alt="${esc(a.name)} picture ${i + 1}" loading="lazy"></button>`).join('')}</div>
         <div class="feat">${a.sections.map(x => `<div><h3>${esc(x.title)}</h3><ul>${x.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>
+        ${a.compat ? `<div class="compat"><h3>${esc(a.compat.title)}</h3>${a.compat.intro ? `<p>${esc(a.compat.intro)}</p>` : ''}<table>${a.compat.rows.map(r => `<tr><th>${esc(r.brand)}</th><td><b>${esc(r.works)}</b><span>${esc(r.how || '')}</span></td></tr>`).join('')}</table></div>` : ''}
         ${(a.footer || []).map(f => `<p class="fine">${esc(f)}</p>`).join('')}
         <div class="links">
           ${a.more ? `<a href="${esc(a.more.url)}">${esc(a.more.label)}</a>` : ''}
