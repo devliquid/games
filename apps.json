@@ -469,5 +469,73 @@
       "label": "All versions",
       "url": "https://github.com/devliquid/wherebox-releases/releases"
     }
+  },
+  {
+    "id": "watchgrid",
+    "name": "WatchGrid",
+    "tagline": "Watch your security cameras from your phone, with no cloud",
+    "icon": "apps/watchgrid/icon.png",
+    "banner": "apps/watchgrid/banner.jpg",
+    "screenshots": [
+      "apps/watchgrid/screenshot-1.jpg",
+      "apps/watchgrid/screenshot-2.jpg",
+      "apps/watchgrid/screenshot-3.jpg",
+      "apps/watchgrid/screenshot-4.jpg",
+      "apps/watchgrid/screenshot-5.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Android",
+        "repo": "devliquid/watchgrid-releases",
+        "needs": "Android 8 or newer",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Android",
+            "asset": "^WatchGrid-[0-9.]+\\.apk$",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-0.1.0.apk",
+            "note": "APK: open it on your phone and allow the install"
+          }
+        ]
+      }
+    ],
+    "intro": "WatchGrid is the phone app for the WatchGrid video recorder, which runs on a computer in your home. See every camera live, get an alert with a picture when someone comes to the door, and scroll back through the recordings. Everything stays in your home: no cloud, no subscription.",
+    "sections": [
+      {
+        "title": "Live cameras",
+        "items": [
+          "All your cameras in one grid, with a fresh picture of each",
+          "Tap one for smooth live video, with HD for detail or SD for a weak signal",
+          "Pinch to zoom in on the picture",
+          "Turn cameras that can move: hold an arrow, or tap a saved position",
+          "Talk through cameras that have a speaker"
+        ]
+      },
+      {
+        "title": "Alerts that matter",
+        "items": [
+          "An alert with a picture when a person, car, animal or parcel shows up",
+          "Ignores shadows, swaying trees and parked cars",
+          "Hears glass breaking, barking and smoke alarms too",
+          "Every event comes with a short video clip"
+        ]
+      },
+      {
+        "title": "Recordings",
+        "items": [
+          "Scroll a timeline of the whole day and drag to any moment",
+          "Jump from an alert straight to that moment in the recording",
+          "Family members can get their own account that only watches, without changing settings"
+        ]
+      }
+    ],
+    "footer": [
+      "Needs the WatchGrid recorder on a Windows or Linux computer at home; the phone app connects to it. The computer version is coming to this page soon.",
+      "To watch while you're away, install the free Tailscale app on the computer and the phone. No ads, no account with us, and your video never leaves your home."
+    ],
+    "more": {
+      "label": "All versions",
+      "url": "https://github.com/devliquid/watchgrid-releases/releases"
+    }
   }
 ]
