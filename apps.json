@@ -473,7 +473,7 @@
   {
     "id": "watchgrid",
     "name": "WatchGrid",
-    "tagline": "Watch your security cameras from your phone, with no cloud",
+    "tagline": "A video recorder for your security cameras, with smart alerts and no cloud",
     "icon": "apps/watchgrid/icon.png",
     "banner": "apps/watchgrid/banner.jpg",
     "screenshots": [
@@ -484,6 +484,39 @@
       "apps/watchgrid/screenshot-5.jpg"
     ],
     "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/watchgrid-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^WatchGrid-Setup-[0-9.]+\\.exe$",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-Setup-0.1.0.exe",
+            "note": "installs for you only, no admin needed"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/watchgrid-releases",
+        "needs": "64-bit Linux",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^WatchGrid-[0-9.]+-linux-amd64\\.deb$",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-0.1.0-linux-amd64.deb",
+            "note": ".deb for Ubuntu, Mint, Debian"
+          },
+          {
+            "label": "Portable copy (.tar.gz)",
+            "asset": "^WatchGrid-[0-9.]+-linux-x64\\.tar\\.gz$",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.0/WatchGrid-0.1.0-linux-x64.tar.gz"
+          }
+        ]
+      },
       {
         "platform": "Android",
         "repo": "devliquid/watchgrid-releases",
@@ -499,38 +532,40 @@
         ]
       }
     ],
-    "intro": "WatchGrid is the phone app for the WatchGrid video recorder, which runs on a computer in your home. See every camera live, get an alert with a picture when someone comes to the door, and scroll back through the recordings. Everything stays in your home: no cloud, no subscription.",
+    "intro": "WatchGrid turns a Windows or Linux computer in your home into a video recorder for your security cameras. It finds your cameras on the network, records them, and uses AI on the computer itself to spot people, cars, animals and parcels. Watch from the computer, any web browser at home, or the phone app. Everything stays in your home: no cloud, no subscription.",
     "sections": [
+      {
+        "title": "Set up in minutes",
+        "items": [
+          "Finds the cameras on your network by itself: ONVIF cameras and anything with an RTSP stream",
+          "Add a camera, draw the areas to watch, and pick what counts, all with clicks",
+          "Records around the clock or only when something happens",
+          "Keeps the last day on a fast drive and moves older footage to a bigger one or a NAS",
+          "Keeps itself up to date: one click installs a new version"
+        ]
+      },
       {
         "title": "Live cameras",
         "items": [
-          "All your cameras in one grid, with a fresh picture of each",
-          "Tap one for smooth live video, with HD for detail or SD for a weak signal",
-          "Pinch to zoom in on the picture",
-          "Turn cameras that can move: hold an arrow, or tap a saved position",
-          "Talk through cameras that have a speaker"
+          "All your cameras in one grid, on the computer, in a browser or on your phone",
+          "Smooth live video, with HD for detail or SD for a weak signal",
+          "Zoom into the picture, and turn cameras that can move",
+          "Talk through cameras that have a speaker, or sound a siren"
         ]
       },
       {
-        "title": "Alerts that matter",
+        "title": "Alerts and recordings",
         "items": [
-          "An alert with a picture when a person, car, animal or parcel shows up",
-          "Ignores shadows, swaying trees and parked cars",
+          "An alert with a picture when a person, car, animal or parcel shows up, while ignoring shadows, swaying trees and parked cars",
           "Hears glass breaking, barking and smoke alarms too",
-          "Every event comes with a short video clip"
-        ]
-      },
-      {
-        "title": "Recordings",
-        "items": [
-          "Scroll a timeline of the whole day and drag to any moment",
-          "Jump from an alert straight to that moment in the recording",
-          "Family members can get their own account that only watches, without changing settings"
+          "Alerts on your phone, by email, by text message or to your own smart home",
+          "Every event has a short video clip, and a timeline lets you drag to any moment of the day",
+          "Accounts for family that only watch, guest links that expire, and a log of who did what"
         ]
       }
     ],
     "footer": [
-      "Needs the WatchGrid recorder on a Windows or Linux computer at home; the phone app connects to it. The computer version is coming to this page soon.",
+      "Install WatchGrid on a computer that stays on, then add the phone app and sign in to it. Cameras from most makers work.",
       "To watch while you're away, install the free Tailscale app on the computer and the phone. No ads, no account with us, and your video never leaves your home."
     ],
     "more": {
