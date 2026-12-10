@@ -648,5 +648,91 @@
         }
       ]
     }
-  }
+  },
+    {
+        "id": "techsweep",
+        "name": "DevLiquid TechSweep",
+        "tagline": "A PC repair bench toolkit: triage, tune-up, crash analysis and tickets",
+        "icon": "apps/techsweep/icon.png",
+        "banner": "apps/techsweep/banner.jpg",
+        "wideShots": true,
+        "screenshots": [
+            "apps/techsweep/screenshot-1.jpg",
+            "apps/techsweep/screenshot-2.jpg",
+            "apps/techsweep/screenshot-3.jpg",
+            "apps/techsweep/screenshot-4.jpg",
+            "apps/techsweep/screenshot-5.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/techsweep-releases",
+                "needs": "Windows 10 or 11, 64-bit",
+                "fallbackVersion": "1.1.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^TechSweep-[0-9.]+-win-x64\\.zip$",
+                        "fallback": "https://github.com/devliquid/techsweep-releases/releases/download/v1.1.0/TechSweep-1.1.0-win-x64.zip",
+                        "note": "zip: unzip to a folder or USB stick, open TechSweep.bat"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/techsweep-releases",
+                "needs": "64-bit Linux",
+                "fallbackVersion": "1.1.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^TechSweep-[0-9.]+-linux-x64\\.zip$",
+                        "fallback": "https://github.com/devliquid/techsweep-releases/releases/download/v1.1.0/TechSweep-1.1.0-linux-x64.zip",
+                        "note": "zip: unzip, then run bash techsweep.sh"
+                    }
+                ]
+            }
+        ],
+        "intro": "TechSweep is a toolkit for anyone who fixes computers, from a repair shop to the family helper. Put it on a USB stick, and in a few minutes you know what is wrong with a PC, have the customer's files safely backed up, and have it cleaned up and tuned, with a ticket and a receipt to show for it.",
+        "sections": [
+            {
+                "title": "Find out what's wrong",
+                "items": [
+                    "One-click intake report: drive health, battery wear, temperatures, blue screens and event log errors on one page",
+                    "The intake tool runs straight from the USB stick, nothing to install",
+                    "Crash and log analyzer explains blue screens and crash dumps in plain English",
+                    "Works offline with built-in rules, or ask Claude or a local AI model for a root cause",
+                    "Burn-in test for CPU, memory and graphics, with heat and throttling alerts"
+                ]
+            },
+            {
+                "title": "Fix it",
+                "items": [
+                    "Verified backup before a wipe: user folders, bookmarks, Outlook files, Wi-Fi profiles and product keys, every copy checked",
+                    "Tune-Up runs DISM, SFC, disk checks, cleanup and app updates in one go",
+                    "Bloatware remover and an optional telemetry switch-off, with an undo",
+                    "Virus scan with Stillward built in",
+                    "Presets, a dry-run mode and a receipt to hand to the customer"
+                ]
+            },
+            {
+                "title": "Run the bench",
+                "items": [
+                    "Ticket tracker for your shop network, with a printable QR label for every PC",
+                    "Scan the label with your phone to add notes and before and after photos",
+                    "Customer check-in kiosk turns 'it's slow and makes a noise' into tech notes",
+                    "PC build quotes with a parts compatibility check",
+                    "Updates itself with one click and keeps your tickets and settings"
+                ]
+            }
+        ],
+        "footer": [
+            "Free: no account, no ads, nothing expires.",
+            "Tune-Up and the analyzer need Python 3.10 or newer, and the bench tickets need Node.js 22 or newer. The bench tickets admin PIN starts as 0000: change it on first run."
+        ],
+        "more": {
+            "label": "All versions",
+            "url": "https://github.com/devliquid/techsweep-releases/releases"
+        }
+    }
 ]
