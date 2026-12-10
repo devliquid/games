@@ -330,12 +330,12 @@
         "platform": "Windows",
         "repo": "devliquid/driveforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.16",
+        "fallbackVersion": "0.1.17",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^driveforge-windows-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.16/driveforge-windows-x64.exe",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.17/driveforge-windows-x64.exe",
             "note": "open it, then Settings → Install for this user"
           }
         ]
@@ -344,18 +344,18 @@
         "platform": "Linux",
         "repo": "devliquid/driveforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.1.16",
+        "fallbackVersion": "0.1.17",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DriveForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.16/DriveForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.17/DriveForge-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": "Plain program file",
             "asset": "^driveforge-linux-x64$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.16/driveforge-linux-x64"
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.17/driveforge-linux-x64"
           }
         ]
       }
@@ -369,7 +369,7 @@
           "Keep two or more copies of the folders that matter, so a dead drive loses nothing",
           "Fast drives can take new files first, and the pool balances itself over time",
           "Real RAID 0, 1, 5, 6 and 10 built with Windows' or Linux's own RAID, so arrays work even without DriveForge",
-          "Each array gets an activity light, a live speed graph and a warning at 90% full, a desktop pop-up if a drive drops out, and an optional monthly parity check"
+          "Each array gets an activity light, a live speed graph and a warning at 90% full, a desktop pop-up if a drive drops out or Windows takes the array offline, and an optional monthly parity check"
         ]
       },
       {
