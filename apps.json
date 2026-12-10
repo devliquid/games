@@ -616,6 +616,7 @@
       "label": "All versions",
       "url": "https://github.com/devliquid/watchgrid-releases/releases"
     },
+  "manual": "apps/watchgrid/WatchGrid-User-Manual.pdf",
     "compat": {
       "title": "Works with these cameras",
       "intro": "WatchGrid works with cameras that offer ONVIF or an RTSP video stream, which is most cameras that plug into power. Cameras that only work through their maker's cloud cannot be used.",
