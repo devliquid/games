@@ -492,12 +492,12 @@
         "platform": "Windows",
         "repo": "devliquid/watchgrid-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.13",
+        "fallbackVersion": "0.1.14",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^WatchGrid-Setup-[0-9.]+\\.exe$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-Setup-0.1.13.exe",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-Setup-0.1.14.exe",
             "note": "installs for you only, no admin needed"
           }
         ]
@@ -506,23 +506,23 @@
         "platform": "Linux",
         "repo": "devliquid/watchgrid-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.1.13",
+        "fallbackVersion": "0.1.14",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^WatchGrid-[0-9.]+-linux-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13-linux-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14-linux-x86_64.AppImage",
             "note": "AppImage for any distro: make it executable and open it"
           },
           {
             "label": ".deb for Ubuntu, Mint, Debian",
             "asset": "^WatchGrid-[0-9.]+-linux-amd64\\.deb$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13-linux-amd64.deb"
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14-linux-amd64.deb"
           },
           {
             "label": "Portable copy (.tar.gz)",
             "asset": "^WatchGrid-[0-9.]+-linux-x64\\.tar\\.gz$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13-linux-x64.tar.gz"
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14-linux-x64.tar.gz"
           }
         ]
       },
@@ -530,23 +530,23 @@
         "platform": "Raspberry Pi",
         "repo": "devliquid/watchgrid-releases",
         "needs": "Raspberry Pi 4 or 5 with 64-bit Raspberry Pi OS",
-        "fallbackVersion": "0.1.13",
+        "fallbackVersion": "0.1.14",
         "files": [
           {
             "label": "Download for Raspberry Pi",
             "asset": "^WatchGrid-[0-9.]+-linux-arm64\\.deb$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13-linux-arm64.deb",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14-linux-arm64.deb",
             "note": ".deb: install it with sudo apt install ./WatchGrid-*.deb"
           },
           {
             "label": "AppImage",
             "asset": "^WatchGrid-[0-9.]+-linux-aarch64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13-linux-aarch64.AppImage"
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14-linux-aarch64.AppImage"
           },
           {
             "label": "Portable copy (.tar.gz)",
             "asset": "^WatchGrid-[0-9.]+-linux-arm64\\.tar\\.gz$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13-linux-arm64.tar.gz"
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14-linux-arm64.tar.gz"
           }
         ]
       },
@@ -554,12 +554,12 @@
         "platform": "Android",
         "repo": "devliquid/watchgrid-releases",
         "needs": "Android 8 or newer",
-        "fallbackVersion": "0.1.13",
+        "fallbackVersion": "0.1.14",
         "files": [
           {
             "label": "Download for Android",
             "asset": "^WatchGrid-[0-9.]+\\.apk$",
-            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.13/WatchGrid-0.1.13.apk",
+            "fallback": "https://github.com/devliquid/watchgrid-releases/releases/download/v0.1.14/WatchGrid-0.1.14.apk",
             "note": "APK: open it on your phone and allow the install"
           }
         ]
