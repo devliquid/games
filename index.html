@@ -298,7 +298,7 @@ function showPage() {
 window.addEventListener('hashchange', showPage); showPage();
 
 // ---------- apps ----------
-const fmtMB = n => (n / 1048576).toFixed(0) + ' MB';
+const fmtMB = n => n < 1048576 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(0) + ' MB';
 const releases = {};   // one GitHub lookup per repo, shared by its buttons
 const releaseOf = repo => releases[repo] || (releases[repo] = fetch(`https://api.github.com/repos/${repo}/releases/latest`).then(r => r.ok ? r.json() : Promise.reject()));
 // one platform's box: the main button, any other files as small links, and a line about it

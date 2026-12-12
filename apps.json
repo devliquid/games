@@ -745,5 +745,127 @@
             "label": "All versions",
             "url": "https://github.com/devliquid/techsweep-releases/releases"
         }
+    },
+    {
+        "id": "comms",
+        "name": "comms",
+        "tagline": "Chat, voice calls and screen sharing with your people, private by default",
+        "icon": "apps/comms/icon.png",
+        "banner": "apps/comms/banner.jpg",
+        "screenshots": [
+            "apps/comms/desktop-1.jpg",
+            "apps/comms/desktop-2.jpg",
+            "apps/comms/desktop-3.jpg",
+            "apps/comms/desktop-4.jpg",
+            "apps/comms/screenshot-1.jpg",
+            "apps/comms/screenshot-2.jpg",
+            "apps/comms/screenshot-3.jpg",
+            "apps/comms/screenshot-4.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/comms-releases",
+                "needs": "Windows 10 or 11, 64-bit",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^comms-windows-x64\\.exe$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.0/comms-windows-x64.exe",
+                        "note": "open it, nothing to install"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/comms-releases",
+                "needs": "64-bit Linux with Chrome, Chromium, Edge, Brave or Firefox",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^comms-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.0/comms-x86_64.AppImage",
+                        "note": "AppImage for any distro: make it executable and open it"
+                    },
+                    {
+                        "label": "AppImage for 64-bit ARM",
+                        "asset": "^comms-aarch64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.0/comms-aarch64.AppImage"
+                    }
+                ]
+            },
+            {
+                "platform": "Android",
+                "repo": "devliquid/comms-releases",
+                "needs": "Android 8 or newer",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Android",
+                        "asset": "^comms-android\\.apk$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.0/comms-android.apk",
+                        "note": "APK: open it on your phone and allow the install"
+                    }
+                ]
+            },
+            {
+                "platform": "Your own server",
+                "repo": "devliquid/comms-releases",
+                "needs": "A Linux server or a spare PC; free cloud servers work too",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Server program (x64)",
+                        "asset": "^comms-linux-x64$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.0/comms-linux-x64",
+                        "note": "run comms serve; the Windows app can also host from its Settings"
+                    },
+                    {
+                        "label": "Server program (ARM)",
+                        "asset": "^comms-linux-arm64$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.0/comms-linux-arm64"
+                    }
+                ]
+            }
+        ],
+        "intro": "comms is a place to talk with your friends, family or group: text channels, voice calls and screen sharing, in a small, fast app. Private conversations are end-to-end encrypted, and you can run your own comms server so your chats live on a computer you control.",
+        "sections": [
+            {
+                "title": "Talk",
+                "items": [
+                    "Spaces with channels, channels inside channels, and true threads for side conversations",
+                    "A built-in wiki in every space for rules, guides and notes",
+                    "Send pictures, videos and files up to hundreds of megabytes",
+                    "Mentions, unread markers and notifications"
+                ]
+            },
+            {
+                "title": "Voice and screen sharing",
+                "items": [
+                    "Clear voice at up to 128 kbit/s, straight between you and the people in the call",
+                    "Share your screen at up to 4K and 60 frames a second from a computer, with its sound; phones can watch",
+                    "Turn anyone up to 400% or down, filter their background noise, and pick which speakers or headset each person plays on",
+                    "Calls keep going on your phone with the screen off"
+                ]
+            },
+            {
+                "title": "Private and yours",
+                "items": [
+                    "Private conversations, their calls and files are end-to-end encrypted: the server cannot read them",
+                    "Run your own server with one program, then talk with people on other comms servers too (name@server)",
+                    "No ads, no tracking, no data collection"
+                ]
+            }
+        ],
+        "footer": [
+            "No ads, no tracking. comms updates itself on Windows, Linux and Android, and every update is checked before it is installed.",
+            "To start, sign in to a comms server: someone's own, or host one from the Windows app's Settings with one switch."
+        ],
+        "more": {
+            "label": "All downloads",
+            "url": "https://github.com/devliquid/comms-releases/releases/latest"
+        }
     }
 ]
