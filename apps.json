@@ -866,6 +866,7 @@
         "more": {
             "label": "All downloads",
             "url": "https://github.com/devliquid/comms-releases/releases/latest"
-        }
+        },
+  "changes": "apps/comms/changes.json"
     }
 ]

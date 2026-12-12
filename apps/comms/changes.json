@@ -1,0 +1,59 @@
+[
+  {
+    "version": "0.1.3",
+    "date": "2026-12-12",
+    "groups": [
+      {
+        "title": "Fixes",
+        "items": [
+          "Microphone test: your settings and Hear myself take effect while the test runs",
+          "No echo cancellation while you listen to yourself, so you hear what others will hear"
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.2",
+    "date": "2026-12-12",
+    "groups": [
+      {
+        "title": "New",
+        "items": [
+          "Voice typing: a microphone button by every message box",
+          "Push to talk in calls",
+          "Hosts can add a note next to their file size limit, and the sign-in box shows the limit"
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.1",
+    "date": "2026-12-12",
+    "groups": [
+      {
+        "title": "Fixes",
+        "items": [
+          "Sign-up explains the name rule and names the character that isn't allowed",
+          "Invisible characters from copy and paste are removed from names",
+          "Host owners can remove an account with comms delete-user"
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-12",
+    "groups": [
+      {
+        "title": "First version",
+        "items": [
+          "Spaces with text channels, channels inside channels, threads and a wiki",
+          "Voice calls, camera and screen sharing straight between people, up to 4K and 60 frames a second with sound",
+          "Private conversations, their calls and files are end-to-end encrypted",
+          "Run your own host with one program, and talk with people on other hosts (name@host)",
+          "Windows app, Linux AppImage and Android app, each updating itself"
+        ]
+      }
+    ]
+  }
+]

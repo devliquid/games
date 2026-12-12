@@ -134,6 +134,18 @@
   #page-apps .app>img.banner{aspect-ratio:1024/400;background:#0c1015}
   #page-apps .app .body{padding:22px;gap:20px}
   #page-apps .app h2{margin:0;font-size:24px}
+  #page-apps .app h2 .ver{font-size:13px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+  /* what each version changed (apps.json changes) */
+  .changes{background:#ffffff05;border:1px solid var(--line);border-radius:12px;padding:0 16px}
+  .changes>summary{cursor:pointer;padding:14px 0;font-weight:600;font-size:16px;color:var(--ink);list-style:none;display:flex;justify-content:space-between}
+  .changes>summary::-webkit-details-marker{display:none}
+  .changes>summary::after{content:"▾";color:var(--mute);transition:transform .2s}
+  .changes[open]>summary::after{transform:rotate(180deg)}
+  .changes .v{border-top:1px solid var(--line);padding:12px 0}
+  .changes .v h4{margin:0 0 4px;font-size:15px;color:var(--ink)}
+  .changes .v h4 small{color:var(--mute);font-weight:400;margin-left:6px}
+  .changes .v h5{margin:8px 0 0;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);font-weight:600}
+  #page-apps .changes ul{margin:4px 0 0}
   #page-apps .app h3{color:var(--ink);font-size:16px}
   #page-apps .tag{color:var(--mute);font-size:15px}
   #page-apps .top img{width:64px;height:64px;border-radius:14px;box-shadow:none}
@@ -311,6 +323,10 @@ function dlCard(a, d, di) {
     ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
 }
 var appIds = [];   // var: showPage() runs before this line
+// the version shown by the app's name: its newest listed change, else its download's version
+const verOf = a => ((a.downloads || []).find(d => d.fallbackVersion) || {}).fallbackVersion || '';
+// an app's list of changes can be its own file ("changes": "apps/x/changes.json"), loaded when the page is
+const changesHtml = list => `<summary>What's new in each version</summary>${list.map(v => `<div class="v"><h4>Version ${esc(v.version)}${v.date ? `<small>${esc(new Date(v.date + 'T12:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }))}</small>` : ''}</h4>${v.groups.map(g => `<h5>${esc(g.title)}</h5><ul>${g.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>`).join('')}</div>`).join('')}`;
 // one app shows at a time; the bar at the top (and the links at the bottom) move between them
 function showApp(id) {
   if (!appIds || !appIds.length) return;   // the list may not be loaded (or even declared) yet
@@ -332,7 +348,7 @@ fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
     <article class="app" id="app-${esc(a.id)}" hidden>
       <img class="banner" src="${esc(a.banner)}" alt="${esc(a.name)}">
       <div class="body">
-        <div class="top"><img src="${esc(a.icon)}" alt=""><div><h2>${esc(a.name)}</h2><p class="tag">${esc(a.tagline)}</p>
+        <div class="top"><img src="${esc(a.icon)}" alt=""><div><h2>${esc(a.name)}${verOf(a) ? `<span class="ver" data-ver="${esc(a.id)}">v${esc(verOf(a))}</span>` : ''}</h2><p class="tag">${esc(a.tagline)}</p>
           <div class="plats">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}</div></div></div>
         <div class="dl">
           ${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}
@@ -341,6 +357,7 @@ fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
         <div class="shots${a.wideShots ? ' wide' : ''}">${a.screenshots.map((s, i) => `<button data-zoom="${esc(s)}" aria-label="Bigger picture ${i + 1}"><img src="${esc(s)}"${!a.wideShots && /(^|\/)desktop-[^/]*$/.test(s) ? ' class="wide"' : ''} alt="${esc(a.name)} picture ${i + 1}" loading="lazy"></button>`).join('')}</div>
         <div class="feat">${a.sections.map(x => `<div><h3>${esc(x.title)}</h3><ul>${x.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>
         ${a.compat ? `<div class="compat"><h3>${esc(a.compat.title)}</h3>${a.compat.intro ? `<p>${esc(a.compat.intro)}</p>` : ''}<table>${a.compat.rows.map(r => `<tr><th>${esc(r.brand)}</th><td><b>${esc(r.works)}</b><span>${esc(r.how || '')}</span></td></tr>`).join('')}</table></div>` : ''}
+        ${a.changes ? `<details class="changes" data-changes="${esc(a.id)}" hidden></details>` : ''}
         ${(a.footer || []).map(f => `<p class="fine">${esc(f)}</p>`).join('')}
         <div class="links">
           ${a.more ? `<a href="${esc(a.more.url)}">${esc(a.more.label)}</a>` : ''}
@@ -351,11 +368,20 @@ fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
       </div>
     </article>`).join('');
   showApp(location.hash.startsWith('#app-') ? location.hash.slice(5) : null);
+  for (const a of apps) if (a.changes) {
+    (Array.isArray(a.changes) ? Promise.resolve(a.changes) : fetch(a.changes, { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject())).then(list => {
+      list = list.filter(v => v.date);   // only versions that are out
+      const el = document.querySelector(`[data-changes="${a.id}"]`); if (!el || !list.length) return;
+      el.innerHTML = changesHtml(list); el.hidden = false;
+    }).catch(() => {});
+  }
   // download buttons always point at the newest files on the app's GitHub Releases
   for (const a of apps) for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {
     releaseOf(d.repo).then(rel => d.files.forEach((f, fi) => {
       const file = f.asset && rel.assets.find(x => new RegExp(f.asset).test(x.name)); if (!file) return;
       const el = document.querySelector(`[data-dl="${a.id}|${di}|${fi}"]`); el.href = file.browser_download_url;
+      const tag = rel.tag_name.replace(/^v/, ''), ver = document.querySelector(`[data-ver="${a.id}"]`);
+      if (ver && di === 0 && fi === 0) ver.textContent = 'v' + tag;
       if (fi === 0) document.querySelector(`[data-dl-meta="${a.id}|${di}"]`).textContent = `Version ${rel.tag_name.replace(/^v/, '')} · ${fmtMB(file.size)}${f.note ? ' · ' + f.note : ''} · ${d.needs}`;
     })).catch(() => {});
   }
