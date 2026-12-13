@@ -229,7 +229,7 @@
   <nav class="appbar" id="appbar" aria-label="Apps"></nav>
   <div id="apps"></div>
 
-  <details class="help first" id="install-windows">
+  <details class="help first" id="install-windows" data-plat="Windows" hidden>
     <summary>Help installing on Windows</summary>
     <ol>
       <li>Click <b>Download for Windows</b> and open the file when it has downloaded. If it's a <b>.zip</b>, open it, click <b>Extract all</b>, then open the app inside.</li>
@@ -238,16 +238,16 @@
     </ol>
   </details>
 
-  <details class="help" id="install-linux">
+  <details class="help" id="install-linux" data-plat="Linux" hidden>
     <summary>Help installing on Linux</summary>
     <ol>
-      <li><b>AppImage</b> (any distro): make it runnable with <code>chmod +x Breaker40-CB-*.AppImage</code>, or tick <b>Allow executing file as program</b> in the file's Properties, then double-click it.</li>
-      <li>If it says FUSE is missing, install it with <code>sudo apt install libfuse2t64</code> (<code>libfuse2</code> on Ubuntu 22.04 and older).</li>
-      <li><b>.deb</b> (Ubuntu, Mint, Debian): run <code>sudo apt install ./breaker40-cb_*.deb</code>. It shows up in the app menu as Breaker 40 CB.</li>
+      <li data-appimage><b>AppImage</b> (any distro): make it runnable with <code>chmod +x</code> and the file's name, or tick <b>Allow executing file as program</b> in the file's Properties, then double-click it.</li>
+      <li data-appimage>If it says FUSE is missing, install it with <code>sudo apt install libfuse2t64</code> (<code>libfuse2</code> on Ubuntu 22.04 and older).</li>
+      <li data-deb><b>.deb</b> (Ubuntu, Mint, Debian): run <code>sudo apt install ./</code> followed by the file's name. The app then shows up in the app menu.</li>
     </ol>
   </details>
 
-  <details class="help" id="install-base">
+  <details class="help" id="install-base" data-app="breaker-40-cb" hidden>
     <summary>Breaker 40 CB: running your own base station</summary>
     <p>You don't need one: the radio connects to the free hosted base station by itself. Run your own if you want a private set of channels for your family or friends.</p>
     <ol>
@@ -323,6 +323,24 @@ function dlCard(a, d, di) {
     ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
 }
 var appIds = [];   // var: showPage() runs before this line
+var appById = {};
+// the help boxes under the apps: only the ones that fit the app on show
+function helpFor(a) {
+  if (!a) return;
+  const plats = (a.downloads || []).map(d => d.platform);
+  const files = (a.downloads || []).flatMap(d => d.files || []);
+  for (const el of document.querySelectorAll('#page-apps details.help')) {
+    el.hidden = el.dataset.app ? el.dataset.app !== a.id : !plats.some(p => p.startsWith(el.dataset.plat));
+    if (location.hash === '#' + el.id) el.hidden = false;
+  }
+  const has = re => files.some(f => re.test((f.asset || '') + ' ' + (f.fallback || '')));
+  for (const li of document.querySelectorAll('#install-linux [data-deb]')) li.hidden = !has(/\.deb/);
+  for (const li of document.querySelectorAll('#install-linux [data-appimage]')) li.hidden = !has(/AppImage/);
+  const linux = document.getElementById('install-linux');
+  if (![...linux.querySelectorAll('li')].some(li => !li.hidden)) linux.hidden = true;
+  const shown = [...document.querySelectorAll('#page-apps details.help')].filter(el => !el.hidden);
+  shown.forEach((el, i) => el.classList.toggle('first', i === 0));
+}
 // the version shown by the app's name: its newest listed change, else its download's version
 const verOf = a => ((a.downloads || []).find(d => d.fallbackVersion) || {}).fallbackVersion || '';
 // an app's list of changes can be its own file ("changes": "apps/x/changes.json"), loaded when the page is
@@ -332,6 +350,7 @@ function showApp(id) {
   if (!appIds || !appIds.length) return;   // the list may not be loaded (or even declared) yet
   if (!appIds.includes(id)) id = appIds.includes(showApp.current) ? showApp.current : appIds[0];
   showApp.current = id;
+  helpFor(appById[id]);
   for (const el of document.querySelectorAll('#apps .app')) el.hidden = el.id !== 'app-' + id;
   for (const a of document.querySelectorAll('#appbar a')) {
     const on = a.getAttribute('href') === '#app-' + id;
@@ -342,6 +361,7 @@ function showApp(id) {
 const pagerLink = (a, cls, label) => a ? `<a class="${cls}" href="#app-${esc(a.id)}">${label}<br><b>${esc(a.name)}</b></a>` : '';
 fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(apps => {
   appIds = apps.map(a => a.id);
+  appById = Object.fromEntries(apps.map(a => [a.id, a]));
   document.getElementById('appbar').innerHTML = apps.map(a =>
     `<a href="#app-${esc(a.id)}" title="${esc(a.tagline)}"><img src="${esc(a.icon)}" alt="">${esc(a.name)}</a>`).join('');
   document.getElementById('apps').innerHTML = apps.map((a, i) => `
