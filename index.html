@@ -56,6 +56,8 @@
   .note{color:var(--mute);font-size:15px;margin-top:14px}
   code{background:#0004;border-radius:6px;padding:1px 6px;font-size:14px}
   footer{text-align:center;color:var(--mute);font-size:14px;margin-top:40px}
+  footer a.lock{text-decoration:none;opacity:.35;margin-left:6px;filter:grayscale(1)}
+  footer a.lock:hover,footer a.lock:focus-visible{opacity:.9;filter:none}
   noscript{display:block;text-align:center;color:var(--gold)}
   .btn.sb{flex:0 0 100%;background:none;color:var(--ink);border:1px solid var(--line);box-shadow:none;padding:9px 14px}
   section.boards{margin-top:56px;background:#ffffff0a;border:1px solid var(--line);border-radius:22px;padding:26px}
@@ -315,7 +317,7 @@
   </div>
   </div>
 
-  <footer>Made with care. Fonts: Fredoka, SIL Open Font License.</footer>
+  <footer>Made with care. Fonts: Fredoka, SIL Open Font License. <a class="lock" href="https://private-area.games-scores.workers.dev" title="Sign in" aria-label="Sign in" rel="nofollow">🔒</a></footer>
 </main>
 <script>
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
