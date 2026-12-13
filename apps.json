@@ -869,5 +869,105 @@
             "url": "https://github.com/devliquid/comms-releases/releases/latest"
         },
   "changes": "apps/comms/changes.json"
+    },
+    {
+        "id": "shareyard",
+        "name": "Shareyard",
+        "tagline": "Share folders from your Linux computer with every computer in the house",
+        "icon": "apps/shareyard/icon.png",
+        "banner": "apps/shareyard/banner.jpg",
+        "wideShots": true,
+        "manual": "https://github.com/devliquid/shareyard-releases/releases/latest/download/shareyard-guide.pdf",
+        "screenshots": [
+            "apps/shareyard/screenshot-1.jpg",
+            "apps/shareyard/screenshot-2.jpg",
+            "apps/shareyard/screenshot-3.jpg",
+            "apps/shareyard/screenshot-4.jpg",
+            "apps/shareyard/screenshot-5.jpg",
+            "apps/shareyard/screenshot-6.jpg",
+            "apps/shareyard/screenshot-7.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Linux · Classic",
+                "repo": "devliquid/shareyard-releases",
+                "needs": "Ubuntu, Mint, Debian; nothing extra needed",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download Shareyard",
+                        "asset": "^Shareyard-Classic-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.0/Shareyard-Classic-x86_64.AppImage",
+                        "note": "plain and simple; pick this one if you're not sure"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux · GTK",
+                "repo": "devliquid/shareyard-releases",
+                "needs": "Ubuntu 24.04, Debian 13, Mint 22 or newer",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download Shareyard GTK",
+                        "asset": "^Shareyard-GTK-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.0/Shareyard-GTK-x86_64.AppImage",
+                        "note": "modern GNOME look"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux · Qt",
+                "repo": "devliquid/shareyard-releases",
+                "needs": "Ubuntu 22.04, Debian 12 or newer",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download Shareyard Qt",
+                        "asset": "^Shareyard-Qt-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.0/Shareyard-Qt-x86_64.AppImage",
+                        "note": "KDE-style look"
+                    }
+                ]
+            }
+        ],
+        "intro": "Shareyard lets the Windows PCs, Macs, phones and other Linux computers in your home open folders on your Linux computer, with passwords and without typing a single command. It sets up Samba for you, adds the people, and sorts out the folder permissions that usually make sharing fail. It comes in three looks that all do the same things: Classic, GTK and Qt. Pick the one you like.",
+        "sections": [
+            {
+                "title": "Shares",
+                "items": [
+                    "Share any folder in a few clicks; a new folder is made for you",
+                    "Choose who can open each share, and whether they can change files or only look",
+                    "Guest shares for things everyone may see, like films and music",
+                    "Stop sharing any time: the folder and its files always stay"
+                ]
+            },
+            {
+                "title": "People and permissions",
+                "items": [
+                    "Add family members with their own Samba name and password; they can't log in to the computer itself",
+                    "Folder permissions are set for you, new files included, and taken back when you remove someone",
+                    "A Check button shows who can really use a folder right now",
+                    "Never touches permissions you set yourself, and refuses system folders"
+                ]
+            },
+            {
+                "title": "Safe and simple",
+                "items": [
+                    "Shows the exact address to type on Windows, Mac and Linux, with Copy buttons",
+                    "Installs Samba for you and opens the firewall for it when needed",
+                    "Keeps a backup of the settings before every change; go back with one click",
+                    "Your own notes in Samba's settings file are kept exactly as they are"
+                ]
+            }
+        ],
+        "footer": [
+            "No account, no ads, no tracking. Shareyard updates itself, and every update is checked before it is installed.",
+            "Each download is a single AppImage file: allow it to run as a program, then double-click it. The guide explains every step with pictures."
+        ],
+        "more": {
+            "label": "All downloads",
+            "url": "https://github.com/devliquid/shareyard-releases/releases/latest"
+        }
     }
 ]
