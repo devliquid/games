@@ -773,7 +773,7 @@
                     {
                         "label": "Download for Windows",
                         "asset": "^comms-windows-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.6/comms-windows-x64.exe",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.7/comms-windows-x64.exe",
                         "note": "open it, nothing to install"
                     }
                 ]
@@ -787,13 +787,13 @@
                     {
                         "label": "Download for Linux",
                         "asset": "^comms-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.6/comms-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.7/comms-x86_64.AppImage",
                         "note": "AppImage for any distro: make it executable and open it"
                     },
                     {
                         "label": "AppImage for 64-bit ARM",
                         "asset": "^comms-aarch64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.6/comms-aarch64.AppImage"
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.7/comms-aarch64.AppImage"
                     }
                 ]
             },
@@ -806,7 +806,7 @@
                     {
                         "label": "Download for Android",
                         "asset": "^comms-android\\.apk$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.6/comms-android.apk",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.7/comms-android.apk",
                         "note": "APK: open it on your phone and allow the install"
                     }
                 ]
@@ -820,13 +820,13 @@
                     {
                         "label": "Server program (x64)",
                         "asset": "^comms-linux-x64$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.6/comms-linux-x64",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.7/comms-linux-x64",
                         "note": "run comms serve; the Windows app can also host from its Settings"
                     },
                     {
                         "label": "Server program (ARM)",
                         "asset": "^comms-linux-arm64$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.6/comms-linux-arm64"
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.7/comms-linux-arm64"
                     }
                 ]
             }
