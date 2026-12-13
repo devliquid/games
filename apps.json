@@ -892,12 +892,12 @@
                 "platform": "Linux · Classic",
                 "repo": "devliquid/shareyard-releases",
                 "needs": "Ubuntu, Mint, Debian; nothing extra needed",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.1.1",
                 "files": [
                     {
                         "label": "Download Shareyard",
                         "asset": "^Shareyard-Classic-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.0/Shareyard-Classic-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.1/Shareyard-Classic-x86_64.AppImage",
                         "note": "plain and simple; pick this one if you're not sure"
                     }
                 ]
@@ -906,12 +906,12 @@
                 "platform": "Linux · GTK",
                 "repo": "devliquid/shareyard-releases",
                 "needs": "Ubuntu 24.04, Debian 13, Mint 22 or newer",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.1.1",
                 "files": [
                     {
                         "label": "Download Shareyard GTK",
                         "asset": "^Shareyard-GTK-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.0/Shareyard-GTK-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.1/Shareyard-GTK-x86_64.AppImage",
                         "note": "modern GNOME look"
                     }
                 ]
@@ -920,12 +920,12 @@
                 "platform": "Linux · Qt",
                 "repo": "devliquid/shareyard-releases",
                 "needs": "Ubuntu 22.04, Debian 12 or newer",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.1.1",
                 "files": [
                     {
                         "label": "Download Shareyard Qt",
                         "asset": "^Shareyard-Qt-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.0/Shareyard-Qt-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/shareyard-releases/releases/download/v0.1.1/Shareyard-Qt-x86_64.AppImage",
                         "note": "KDE-style look"
                     }
                 ]
