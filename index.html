@@ -81,6 +81,7 @@
   nav.pages a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--mute);font-weight:600;font-size:18px;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:#ffffff0a}
   nav.pages a[aria-selected="true"]{color:#2a1240;background:linear-gradient(90deg,var(--pink),var(--gold));border-color:transparent;box-shadow:0 6px 18px #0005}
   nav.pages a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  @media (max-width:520px){nav.pages{gap:6px}nav.pages a{font-size:14px;padding:8px 12px;gap:5px;white-space:nowrap}}
   .page[hidden]{display:none}
   /* apps */
   .app{max-width:860px;margin:0 auto;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px #0005}
@@ -108,6 +109,27 @@
   #zoom{position:fixed;inset:0;z-index:50;background:#000d;display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
   #zoom[hidden]{display:none}
   #zoom img{max-width:100%;max-height:100%;border-radius:16px}
+
+  /* ---------- Requests ---------- */
+  .req-form,.req-thanks{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:16px}
+  .req-form label{display:flex;flex-direction:column;gap:6px;font-weight:600;color:var(--ink)}
+  .req-form small{font-weight:400;color:var(--mute)}
+  .req-form input:not([type=radio]):not([type=checkbox]),.req-form textarea{font:inherit;font-weight:400;color:var(--ink);background:#0000002e;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .req-form textarea{resize:vertical;min-height:120px}
+  .req-form input:focus,.req-form textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+  .req-form fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .req-form legend{font-weight:600;color:var(--ink);margin-bottom:8px;padding:0;width:100%}
+  .req-form fieldset label{flex-direction:row;align-items:center;gap:8px;font-weight:400}
+  .req-form fieldset input{width:18px;height:18px;accent-color:var(--accent)}
+  .req-form .req-count{align-self:flex-end;font-size:13px}
+  .req-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .req-form .btn{align-self:flex-start;border:0;font:inherit;font-weight:600;cursor:pointer}
+  .req-form .btn:disabled{opacity:.6;cursor:wait}
+  .req-msg{margin:0;min-height:1.4em;color:#ff9d9d}.req-msg.ok{color:var(--mint)}
+  .req-fine{margin:0;font-size:14px;color:var(--mute)}
+  .req-thanks{text-align:center;align-items:center}.req-thanks h2{margin:0}.req-thanks p{margin:0;color:var(--mute)}
+  .req-thanks .btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+  .req-form[hidden],.req-thanks[hidden]{display:none}
 
   /* ---------- Free Apps: a calmer, easier-to-read look (the games keep their colours) ---------- */
   body.apps-mode{--bg:#10141a;--card:#171c24;--card2:#1b212a;--ink:#e8edf2;--mute:#9ba7b3;--gold:#e8edf2;--mint:#5fd0b2;--accent:#4cc3a3;--line:#ffffff17;
@@ -188,6 +210,7 @@
   <nav class="pages" role="tablist" aria-label="Pages">
     <a href="#games" role="tab" id="tab-games" aria-controls="page-games">🎮 Free Games</a>
     <a href="#apps" role="tab" id="tab-apps" aria-controls="page-apps">📻 Free Apps</a>
+    <a href="#requests" role="tab" id="tab-requests" aria-controls="page-requests">💡 Requests</a>
   </nav>
 
   <div class="page" id="page-games" role="tabpanel" aria-labelledby="tab-games">
@@ -260,6 +283,38 @@
   </div>
   <div id="zoom" hidden><img alt=""></div>
 
+  <div class="page" id="page-requests" role="tabpanel" aria-labelledby="tab-requests" hidden>
+  <header>
+    <h1><span>Requests</span></h1>
+    <p>Is there a game you'd love to play, or an app that would make life easier? Tell me about it. Every idea gets read, and the ones that get made turn up on this page, free.</p>
+  </header>
+  <form id="req-form" class="req-form" novalidate>
+    <fieldset class="kind"><legend>What is it?</legend>
+      <label><input type="radio" name="kind" value="game" checked> 🎮 A game</label>
+      <label><input type="radio" name="kind" value="app"> 📻 An app</label>
+    </fieldset>
+    <label>Give it a name or a short title<input id="req-title" maxlength="80" placeholder="For example: a slot-car racing game" autocomplete="off"></label>
+    <label>What should it do?<textarea id="req-details" maxlength="2000" rows="6" placeholder="How it works, what you'd like in it, who it's for. Any detail helps."></textarea><small class="req-count" id="req-count">0 / 2000</small></label>
+    <fieldset class="dev"><legend>Where would you use it? <small>(tick any)</small></legend>
+      <label><input type="checkbox" value="Android"> Android phone or tablet</label>
+      <label><input type="checkbox" value="Windows"> Windows PC</label>
+      <label><input type="checkbox" value="Linux"> Linux</label>
+      <label><input type="checkbox" value="Browser"> In the web browser</label>
+      <label><input type="checkbox" value="Not sure"> Not sure</label>
+    </fieldset>
+    <label>Your name <small>(optional, so I know who asked)</small><input id="req-name" maxlength="40" autocomplete="given-name"></label>
+    <label class="hp" aria-hidden="true">Website<input id="req-website" tabindex="-1" autocomplete="off"></label>
+    <button class="btn" id="req-send">Send my idea</button>
+    <p class="req-msg" id="req-msg" role="status"></p>
+    <p class="req-fine">Requests go privately to the maker; nobody else sees them, and nothing is published. Please leave out web links and anything private. No account, no email address, no tracking.</p>
+  </form>
+  <div class="req-thanks" id="req-thanks" hidden>
+    <h2>Thank you! 💡</h2>
+    <p>Your idea is on its way. If it gets made, it will show up on the Free Games or Free Apps page.</p>
+    <button class="btn alt" id="req-again" type="button">Send another idea</button>
+  </div>
+  </div>
+
   <footer>Made with care. Fonts: Fredoka, SIL Open Font License.</footer>
 </main>
 <script>
@@ -294,12 +349,13 @@ fetch('games.json', { cache: 'no-cache' }).then(r => r.json()).then(games => {
 // ---------- tabs ----------
 function showPage() {
   const apps = location.hash === '#apps' || location.hash.startsWith('#app-') || location.hash === '#install-windows' || location.hash === '#install-linux' || location.hash === '#install-base';
-  for (const [id, on] of [['games', !apps], ['apps', apps]]) {
+  const reqs = location.hash === '#requests';
+  for (const [id, on] of [['games', !apps && !reqs], ['apps', apps], ['requests', reqs]]) {
     document.getElementById('page-' + id).hidden = !on;
     document.getElementById('tab-' + id).setAttribute('aria-selected', on);
   }
-  document.title = apps ? 'Free Apps' : 'Free Games';
-  document.body.classList.toggle('apps-mode', apps);
+  document.title = apps ? 'Free Apps' : reqs ? 'Requests' : 'Free Games';
+  document.body.classList.toggle('apps-mode', apps || reqs);
   if (location.hash.startsWith('#app-')) {
     showApp(location.hash.slice(5));
     const art = document.getElementById(location.hash.slice(1));   // switching from far down the page: start at the top of the app
@@ -417,6 +473,33 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') zoom.hidden 
 
 // ---------- scoreboards (from the score service) ----------
 const API = 'https://free-games-scores.games-scores.workers.dev';
+
+// ---------- requests (sent to the score service, read in the private area) ----------
+(() => {
+  const form = document.getElementById('req-form'), msg = document.getElementById('req-msg'), opened = Date.now();
+  const title = document.getElementById('req-title'), details = document.getElementById('req-details');
+  details.addEventListener('input', () => { document.getElementById('req-count').textContent = details.value.length + ' / 2000'; });
+  const ERR = { title: 'Please give it a name or a short title.', details: 'Please say a little more about what it should do.', links: 'Please leave out web links.',
+    'too-many': "That's plenty of ideas for one day, thank you! Try again tomorrow.", busy: 'Lots of ideas came in today. Please try again tomorrow.' };
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); msg.className = 'req-msg'; msg.textContent = '';
+    if (title.value.trim().length < 3) { msg.textContent = ERR.title; title.focus(); return; }
+    if (details.value.trim().length < 10) { msg.textContent = ERR.details; details.focus(); return; }
+    const btn = document.getElementById('req-send'); btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const r = await fetch(API + '/v1/request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+        kind: form.querySelector('input[name=kind]:checked').value, title: title.value, details: details.value,
+        devices: [...form.querySelectorAll('.dev input:checked')].map(i => i.value), name: document.getElementById('req-name').value,
+        website: document.getElementById('req-website').value, ms: Date.now() - opened }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(ERR[d.error] || 'That didn\'t go through. Please try again in a moment.');
+      form.reset(); document.getElementById('req-count').textContent = '0 / 2000';
+      form.hidden = true; document.getElementById('req-thanks').hidden = false;
+    } catch (err) { msg.textContent = err.message.startsWith('Failed') || err.message.includes('NetworkError') ? 'No connection. Please try again in a moment.' : err.message; }
+    btn.disabled = false; btn.textContent = 'Send my idea';
+  });
+  document.getElementById('req-again').onclick = () => { document.getElementById('req-thanks').hidden = true; form.hidden = false; title.focus(); };
+})();
 const $ = id => document.getElementById(id);
 const sb = { game: null, board: null, span: 'all', data: {} };
 function boards(games) {
