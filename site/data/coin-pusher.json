@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#3a0710",
+    "bg2": "#7a0d1e",
+    "surface": "#2c0f22",
+    "ink": "#ffffff",
+    "mute": "#f1dbe6",
+    "accent": "#ffcc33",
+    "accent2": "#ff4d6d",
+    "onAccent": "#2a0a10",
+    "font": "Fredoka",
+    "fontFile": "play/coin-pusher/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/coin-pusher/1.jpg",
+      "title": "Drop the coins",
+      "text": "Tap or hold on the machine to drop coins, and slide to aim. The pusher shoves the pile toward the edge."
+    },
+    {
+      "src": "site/shots/coin-pusher/2.jpg",
+      "title": "How to play",
+      "text": "Everything about the pusher, the bonus gate, prizes and bumping. Just for fun: no real money."
+    },
+    {
+      "src": "site/shots/coin-pusher/3.jpg",
+      "title": "Bonus wheel",
+      "text": "Drop a coin through the moving BONUS gate to spin the wheel for coin showers, towers, prizes and more."
+    },
+    {
+      "src": "site/shots/coin-pusher/4.jpg",
+      "title": "Card collection",
+      "text": "Push cards over the edge to fill the Space and Ocean sets. A full set pays 500 tickets."
+    },
+    {
+      "src": "site/shots/coin-pusher/5.jpg",
+      "title": "Prize shop",
+      "text": "Spend your tickets on new cabinets, from Neon Blue to Candy Pink."
+    },
+    {
+      "src": "site/shots/coin-pusher/6.jpg",
+      "title": "New cabinet",
+      "text": "The same game in a fresh look. This is the Neon Blue cabinet with the side walls up."
+    }
+  ]
+}

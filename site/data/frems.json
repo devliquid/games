@@ -1,0 +1,64 @@
+{
+  "kind": "app",
+  "device": "phone",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0b1422",
+    "bg2": "#0d182b",
+    "surface": "#12203a",
+    "ink": "#e6edf7",
+    "mute": "#8ea2c0",
+    "accent": "#5eead4",
+    "accent2": "#f9b44e",
+    "onAccent": "#062a26",
+    "font": "\"Segoe UI Variable\", \"Segoe UI\", system-ui, -apple-system, Roboto, Ubuntu, sans-serif",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "apps/frems/screenshot-1.jpg",
+      "title": "Connect to a device",
+      "text": "Type another device's 9-digit ID and tap Connect. Your own ID is shown below, ready to share.",
+      "hotspots": [
+        { "x": 51.5, "y": 2.1, "w": 20.7, "h": 4.4, "to": 2, "label": "Settings tab" }
+      ]
+    },
+    {
+      "src": "apps/frems/screenshot-2.jpg",
+      "title": "Your address book",
+      "text": "Keep your devices under your own names, in groups, with pins and notes. One tap connects.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/frems/screenshot-5.jpg",
+      "title": "Settings",
+      "text": "Name this device and choose who may connect: people can ask and someone here accepts, or only your own device IDs get in.",
+      "hotspots": [
+        { "x": 32.0, "y": 2.1, "w": 19.4, "h": 4.4, "to": 0, "label": "Devices tab" }
+      ]
+    },
+    {
+      "src": "apps/frems/screenshot-3.jpg",
+      "title": "Pick a look",
+      "text": "Eleven looks, from professional to playful. A new look changes every FREMS window at once.",
+      "hotspots": [
+        { "x": 8.3, "y": 28.1, "w": 40.3, "h": 13.8, "to": 5, "label": "Boardroom look" },
+        { "x": 8.3, "y": 74.7, "w": 40.3, "h": 13.8, "to": 4, "label": "Sunset look" }
+      ]
+    },
+    {
+      "src": "apps/frems/screenshot-4.jpg",
+      "title": "Sunset look",
+      "text": "The same address book in the warm Sunset look.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/frems/screenshot-6.jpg",
+      "title": "Boardroom look",
+      "text": "A crisp, businesslike look for the office computer.",
+      "hotspots": [
+        { "x": 54.6, "y": 2.1, "w": 20.9, "h": 4.4, "to": 2, "label": "Settings tab" }
+      ]
+    }
+  ]
+}

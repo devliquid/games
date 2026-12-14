@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#0b1030",
+    "bg2": "#1b2a6b",
+    "surface": "#161d4a",
+    "ink": "#ffffff",
+    "mute": "#9fb4ff",
+    "accent": "#3fd6b4",
+    "accent2": "#7d95ff",
+    "onAccent": "#0b1030",
+    "font": "Fredoka",
+    "fontFile": "play/star-sweeper/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/star-sweeper/1.jpg",
+      "title": "Ready for launch",
+      "text": "The start menu. Play a new game, carry on a saved one or look at the scoreboard."
+    },
+    {
+      "src": "site/shots/star-sweeper/2.jpg",
+      "title": "Know your critters",
+      "text": "Slide to fly and the rocket fires by itself. Here are the critters you'll meet and the power-ups to catch."
+    },
+    {
+      "src": "site/shots/star-sweeper/3.jpg",
+      "title": "Sweep the first wave",
+      "text": "Gloops wobble down from the top. Sweep them all to start the next wave."
+    },
+    {
+      "src": "site/shots/star-sweeper/4.jpg",
+      "title": "Full power",
+      "text": "Catch power-ups for up to four guns, a shield and extra bombs. The waves keep getting busier."
+    },
+    {
+      "src": "site/shots/star-sweeper/5.jpg",
+      "title": "The Mega Gloop",
+      "text": "Every 5th wave the crowned Mega Gloop shows up. Dodge its glowing shots and pop it."
+    },
+    {
+      "src": "site/shots/star-sweeper/6.jpg",
+      "title": "Game over",
+      "text": "When your ships are gone you see your score, your wave and how many critters you swept."
+    }
+  ]
+}

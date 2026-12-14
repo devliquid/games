@@ -1,0 +1,80 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#04111f",
+    "bg2": "#071a2c",
+    "surface": "#0a1c30",
+    "ink": "#d6e8f7",
+    "mute": "#7f9dbb",
+    "accent": "#38c8ff",
+    "accent2": "#1679c9",
+    "onAccent": "#04111f",
+    "font": "\"Segoe UI Variable\", \"Segoe UI\", system-ui, -apple-system, Ubuntu, Cantarell, sans-serif",
+    "radius": 6
+  },
+  "shots": [
+    {
+      "src": "apps/driveforge/screenshot-1.jpg",
+      "title": "Overview",
+      "text": "Your pools, RAID arrays and recent alerts on one page, with live read and write speeds for each array.",
+      "hotspots": [
+        { "x": 0.7, "y": 23.9, "w": 18.2, "h": 4.8, "to": 1, "label": "RAID" },
+        { "x": 0.7, "y": 53.2, "w": 18.2, "h": 4.8, "to": 2, "label": "Partitions" },
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" },
+        { "x": 0.7, "y": 78.9, "w": 18.2, "h": 4.8, "to": 5, "label": "Settings" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-2.jpg",
+      "title": "RAID arrays",
+      "text": "Real RAID built with the computer's own RAID engine, so arrays keep working even without DriveForge. Each one shows its drives and a live speed graph.",
+      "hotspots": [
+        { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 53.2, "w": 18.2, "h": 4.8, "to": 2, "label": "Partitions" },
+        { "x": 0.7, "y": 58.7, "w": 18.2, "h": 4.8, "to": 3, "label": "Copy drives" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-4.jpg",
+      "title": "Partitions",
+      "text": "Every disk and how it is divided, colour-coded so system drives stand out. Click a partition to see what you can do with it.",
+      "hotspots": [
+        { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 58.7, "w": 18.2, "h": 4.8, "to": 3, "label": "Copy drives" },
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-5.jpg",
+      "title": "Copy drives",
+      "text": "Copy a whole disk onto a bigger one, or turn an installer image into a bootable USB stick.",
+      "hotspots": [
+        { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 53.2, "w": 18.2, "h": 4.8, "to": 2, "label": "Partitions" },
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-3.jpg",
+      "title": "Drive speed test",
+      "text": "Measures how fast a drive reads and writes, in big steady chunks and small random ones.",
+      "hotspots": [
+        { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 58.7, "w": 18.2, "h": 4.8, "to": 3, "label": "Copy drives" },
+        { "x": 0.7, "y": 78.9, "w": 18.2, "h": 4.8, "to": 5, "label": "Settings" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-6.jpg",
+      "title": "Settings",
+      "text": "Check for updates, start DriveForge when you sign in, and set up email alerts. Comes in many colour looks, light and dark.",
+      "hotspots": [
+        { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 23.9, "w": 18.2, "h": 4.8, "to": 1, "label": "RAID" },
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" }
+      ]
+    }
+  ]
+}

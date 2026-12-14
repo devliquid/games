@@ -1,7 +1,9 @@
 # Free Games & Apps
 
-Free games and apps for friends and family. Two tabs: **Free Games** (download for Android, or
-play in the browser) and **Free Apps** (`#apps`).
+Free games and apps for friends and family. The home page lists every game and app; each one has
+its own page in its own colours: a game's page (`game/<id>/`) plays the game inside an Android phone
+on the page, with captioned screenshots and its scoreboard; an app's page (`app/<id>/`) has a
+click-through demo of its real screens, its downloads and install help. Requests are at `#requests`.
 No ads, no purchases, no sign-up. Each game has online scoreboards.
 
 **Page:** https://devliquid.github.io/games/
@@ -52,6 +54,19 @@ used if GitHub can't be reached.
 Breaker 40 CB's Android version is in closed testing, so its button opens the tester sign-up link.
 When it's public on Google Play, change the Android `url` in its downloads to
 https://play.google.com/store/apps/details?id=com.breaker40.cb and drop the note.
+
+## Each game's and app's own page
+
+- `site/data/<id>.json` — the page's colours (`theme`), its captioned pictures (`shots`), and for apps
+  the demo: `device` (`phone`, `desktop`, or `bare` for pictures that already show a phone) and
+  `hotspots` on each picture (x/y/w/h in % of the picture, `to` = the picture they lead to).
+  Games set `landscape: true` when they play sideways. Game pictures live in `site/shots/<id>/`.
+- `node tools/build-pages.js` — writes `game/<id>/index.html`, `app/<id>/index.html` and
+  `site/cards.json` (the home page's cards). `add-game.ps1` runs it; run it by hand after changing
+  `apps.json` or a data file.
+- `site/site.css`, `site/common.js` (top bar, downloads, scoreboard, picture viewer), `site/item.js`
+  (draws a game or app page, the phone and the demo).
+- Old links still work: `#app-<id>` goes to `app/<id>/`, `#apps`/`#games`/`#requests` scroll the home page.
 
 ## Layout
 

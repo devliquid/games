@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#3b2a5c",
+    "bg2": "#6a4c9c",
+    "surface": "#4b3873",
+    "ink": "#ffffff",
+    "mute": "#e3d4ff",
+    "accent": "#ff5d8a",
+    "accent2": "#a77bff",
+    "onAccent": "#2a1433",
+    "font": "Fredoka",
+    "fontFile": "play/block-bop/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/block-bop/1.jpg",
+      "title": "Welcome to the toy box",
+      "text": "The start menu. Play, look at your best score or check the scoreboard."
+    },
+    {
+      "src": "site/shots/block-bop/2.jpg",
+      "title": "Toys to catch",
+      "text": "Slide to move the cart and tap to launch the ball. Gold blocks drop toys like a wide cart or triple ball."
+    },
+    {
+      "src": "site/shots/block-bop/3.jpg",
+      "title": "Bop every block",
+      "text": "Bounce the ball off the little wooden cart and bop every painted block to clear the level."
+    },
+    {
+      "src": "site/shots/block-bop/4.jpg",
+      "title": "Big Heart",
+      "text": "Each level has its own picture. The shiny gold block always drops a toy."
+    },
+    {
+      "src": "site/shots/block-bop/5.jpg",
+      "title": "Triple ball!",
+      "text": "In the Castle level a triple ball toy turns one ball into three. Sticky cart and wide cart toys are falling too."
+    },
+    {
+      "src": "site/shots/block-bop/6.jpg",
+      "title": "Game over",
+      "text": "Lose all three lives and you see your score, your level and your best combo."
+    }
+  ]
+}

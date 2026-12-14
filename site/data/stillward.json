@@ -1,0 +1,47 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0e141b",
+    "bg2": "#0a1016",
+    "surface": "#1a2530",
+    "ink": "#e6edf3",
+    "mute": "#8b9aab",
+    "accent": "#2dd4bf",
+    "accent2": "#60a5fa",
+    "onAccent": "#06201e",
+    "font": "\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif",
+    "radius": 8
+  },
+  "shots": [
+    {
+      "src": "apps/stillward/screenshot-1.jpg",
+      "title": "You're protected",
+      "text": "The home page shows at a glance that all is well, with one-click scans and a quick count of anything waiting for you.",
+      "hotspots": [
+        { "x": 0.9, "y": 16.4, "w": 19.2, "h": 4.8, "to": 1, "label": "Scan" },
+        { "x": 0.9, "y": 21.8, "w": 19.2, "h": 4.8, "to": 2, "label": "Privacy check" },
+        { "x": 78.7, "y": 65.1, "w": 17.3, "h": 14.2, "to": 2, "label": "Privacy check card" }
+      ]
+    },
+    {
+      "src": "apps/stillward/screenshot-3.jpg",
+      "title": "Scan anything",
+      "text": "Start a quick or deep scan, or just drop a file or folder on the page to have it checked.",
+      "hotspots": [
+        { "x": 0.9, "y": 10.9, "w": 19.2, "h": 4.8, "to": 0, "label": "Home" },
+        { "x": 0.9, "y": 21.8, "w": 19.2, "h": 4.8, "to": 2, "label": "Privacy check" }
+      ]
+    },
+    {
+      "src": "apps/stillward/screenshot-2.jpg",
+      "title": "Privacy check",
+      "text": "Looks for spying programs and remote-control tools, explains what it found in plain words and lets you choose what to do.",
+      "hotspots": [
+        { "x": 0.9, "y": 10.9, "w": 19.2, "h": 4.8, "to": 0, "label": "Home" },
+        { "x": 0.9, "y": 16.4, "w": 19.2, "h": 4.8, "to": 1, "label": "Scan" }
+      ]
+    }
+  ]
+}

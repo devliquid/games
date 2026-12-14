@@ -1,0 +1,97 @@
+// Free Games & Apps: helpers shared by the home page and every game and app page.
+'use strict';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = id => document.getElementById(id);
+const API = 'https://free-games-scores.games-scores.workers.dev';
+const getJSON = u => fetch(u, { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(new Error(u + ' ' + r.status)));
+const ROOT = new URL('./', document.baseURI).href;   // the site's top (item pages set <base href="../../">)
+const pageOf = (kind, id) => `${kind}/${encodeURIComponent(id)}/`;
+
+// ---------- top bar ----------
+function topbar(current) {
+  const links = [['Games', 'index.html#games', 'games'], ['Apps', 'index.html#apps', 'apps'], ['Requests', 'index.html#requests', 'requests']];
+  return `<header class="topbar"><div class="wrap">
+    <a class="home" href="index.html"><span class="logo" aria-hidden="true">★</span><span>Free Games &amp; Apps</span></a>
+    <nav aria-label="Sections">${links.map(([t, h, k]) => `<a href="${h}"${k === current ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
+  </div></header>`;
+}
+const footer = () => `<footer class="foot">Made with care for friends and family. No ads, no purchases, no tracking. Fonts: Fredoka, SIL Open Font License.
+  <a class="lock" href="https://private-area.games-scores.workers.dev" title="Sign in" aria-label="Sign in" rel="nofollow">🔒</a></footer>`;
+
+// ---------- downloads (apps): the buttons find the newest files on the app's GitHub Releases ----------
+const fmtMB = n => n < 1048576 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(0) + ' MB';
+const releases = {};
+const releaseOf = repo => releases[repo] || (releases[repo] = fetch(`https://api.github.com/repos/${repo}/releases/latest`).then(r => r.ok ? r.json() : Promise.reject()));
+const verOf = a => ((a.downloads || []).find(d => d.fallbackVersion) || {}).fallbackVersion || '';
+function dlCard(a, d, di) {
+  const [main, ...rest] = d.files, href = f => esc(f.url || f.fallback), id = fi => `${esc(a.id)}|${di}|${fi}`;
+  const meta = d.repo ? `Version ${esc(d.fallbackVersion)}${main.note ? ' · ' + esc(main.note) : ''} · ${esc(d.needs)}` : `${esc(d.needs)}.${d.note ? ' ' + esc(d.note) : ''}`;
+  return `<div><h3>${esc(d.platform)}</h3>
+    <a class="btn${d.platform === 'Android' ? '' : ''}" data-dl="${id(0)}" href="${href(main)}">${esc(main.label)}</a>
+    <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
+    ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
+}
+function wireDownloads(a) {
+  for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {
+    releaseOf(d.repo).then(rel => d.files.forEach((f, fi) => {
+      const file = f.asset && rel.assets.find(x => new RegExp(f.asset).test(x.name)); if (!file) return;
+      const el = document.querySelector(`[data-dl="${a.id}|${di}|${fi}"]`); if (el) el.href = file.browser_download_url;
+      const tag = rel.tag_name.replace(/^v/, ''), ver = document.querySelector(`[data-ver="${a.id}"]`);
+      if (ver && di === 0 && fi === 0) ver.textContent = 'v' + tag;
+      const m = document.querySelector(`[data-dl-meta="${a.id}|${di}"]`);
+      if (fi === 0 && m) m.textContent = `Version ${tag} · ${fmtMB(file.size)}${f.note ? ' · ' + f.note : ''} · ${d.needs}`;
+    })).catch(() => {});
+  }
+}
+
+// ---------- lightbox: tap a picture to see it bigger, arrows to move along ----------
+const zoom = { list: [], i: 0 };
+function zoomInit() {
+  if ($('zoom')) return;
+  document.body.insertAdjacentHTML('beforeend', `<div id="zoom" hidden role="dialog" aria-modal="true" aria-label="Picture">
+    <button class="nav x" data-z="x" aria-label="Close">✕</button>
+    <button class="nav" data-z="-1" aria-label="Previous picture">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="nav" data-z="1" aria-label="Next picture">›</button></div>`);
+  const z = $('zoom');
+  z.addEventListener('click', e => {
+    const b = e.target.closest('[data-z]');
+    if (b && b.dataset.z !== 'x') zoomShow(zoom.i + +b.dataset.z);
+    else if (b || e.target === z || e.target.tagName === 'IMG') z.hidden = true;
+  });
+  document.addEventListener('keydown', e => {
+    if (z.hidden) return;
+    if (e.key === 'Escape') z.hidden = true;
+    if (e.key === 'ArrowRight') zoomShow(zoom.i + 1);
+    if (e.key === 'ArrowLeft') zoomShow(zoom.i - 1);
+  });
+}
+function zoomOpen(list, i) { zoomInit(); zoom.list = list; zoomShow(i); $('zoom').hidden = false; $('zoom').querySelector('.x').focus(); }
+function zoomShow(i) {
+  const n = zoom.list.length; zoom.i = (i + n) % n; const s = zoom.list[zoom.i], z = $('zoom');
+  z.querySelector('img').src = s.src; z.querySelector('img').alt = s.title || '';
+  z.querySelector('figcaption').innerHTML = s.title ? `<b>${esc(s.title)}</b><span>${esc(s.text || '')}</span>` : '';
+  for (const b of z.querySelectorAll('.nav:not(.x)')) b.hidden = n < 2;
+}
+
+// ---------- scoreboards (from the score service) ----------
+function scoreboard(box, gameId) {
+  const st = { board: null, span: 'all', data: null };
+  box.innerHTML = '<div class="pickb"></div><div class="sbody"><div class="empty">Loading…</div></div>';
+  const tabs = box.querySelector('.pickb'), body = box.querySelector('.sbody');
+  tabs.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.b) st.board = b.dataset.b; else st.span = b.dataset.s; draw(); };
+  fetch(`${API}/v1/game?game=${encodeURIComponent(gameId)}`).then(r => r.ok ? r.json() : Promise.reject()).then(d => { st.data = d; draw(); })
+    .catch(() => { body.innerHTML = '<div class="empty">The scoreboard isn’t reachable right now. Try again in a little while.</div>'; });
+  function draw() {
+    const list = st.data.boards || []; if (!list.length) { body.innerHTML = '<div class="empty">No scoreboards yet.</div>'; return; }
+    if (!list.some(b => b.id === st.board)) st.board = list[0].id;
+    const b = list.find(b => b.id === st.board), span = b.weekly ? st.span : 'all';
+    tabs.innerHTML = list.map(x => `<button data-b="${esc(x.id)}" class="${x.id === b.id ? 'on' : ''}">${esc(x.title)}</button>`).join('')
+      + (b.weekly ? `<span class="gap"></span><button data-s="all" class="${span === 'all' ? 'on' : ''}">All time</button><button data-s="week" class="${span === 'week' ? 'on' : ''}">This week</button>` : '');
+    const rows = ((span === 'week' ? b.week : b.all) || {}).rows || [];
+    const medal = i => ['🥇', '🥈', '🥉'][i] || i + 1;
+    body.innerHTML = rows.length
+      ? `<table class="top10">${rows.map((r, i) => `<tr><td>${medal(i)}</td><td>${esc(r.name)}</td><td>${Number(r.score).toLocaleString()} <small>${esc(b.unit)}</small></td></tr>`).join('')}</table>`
+      : `<div class="empty">No scores yet${span === 'week' ? ' this week' : ''}. Be the first!</div>`;
+  }
+}

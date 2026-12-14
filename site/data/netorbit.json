@@ -1,0 +1,158 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#060a10",
+    "bg2": "#02060a",
+    "surface": "#0b121c",
+    "ink": "#cfe9f5",
+    "mute": "#6f93a9",
+    "accent": "#27e1ff",
+    "accent2": "#2bff88",
+    "onAccent": "#060a10",
+    "font": "\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/netorbit/screenshot-11.jpg",
+      "title": "Your network map",
+      "text": "Your router in the middle and every device as a bubble around it. Who's home shows whose phone is in the house.",
+      "hotspots": [
+        { "x": 53.6, "y": 45.6, "w": 6, "h": 9.5, "to": 1, "label": "Home router" },
+        { "x": 60, "y": 63.1, "w": 6, "h": 9.5, "to": 2, "label": "Garage Camera" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" },
+        { "x": 18.8, "y": 0.8, "w": 5.6, "h": 3.6, "to": 8, "label": "Cameras tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-12.jpg",
+      "title": "Router guard",
+      "text": "Click the router to check it: open UPnP holes, settings that changed by themselves, and its factory password.",
+      "hotspots": [
+        { "x": 96, "y": 6.6, "w": 3, "h": 4.2, "to": 0, "label": "Close panel" },
+        { "x": 53.3, "y": 57.9, "w": 6, "h": 9.5, "to": 2, "label": "Garage Camera" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-13.jpg",
+      "title": "A camera, live",
+      "text": "Watch a camera's live video right on the map, and turn cameras that can move. A pink flash means it's streaming.",
+      "hotspots": [
+        { "x": 96, "y": 6.6, "w": 3, "h": 4.2, "to": 0, "label": "Close panel" },
+        { "x": 18.8, "y": 0.8, "w": 5.6, "h": 3.6, "to": 8, "label": "Cameras tab" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-1.jpg",
+      "title": "Every bubble is a device",
+      "text": "Bubbles grow when a device is busy and dots show uploads and downloads. Click a bubble to see more.",
+      "hotspots": [
+        { "x": 57.5, "y": 14.5, "w": 6, "h": 9.5, "to": 4, "label": "New phone" },
+        { "x": 60, "y": 27.8, "w": 6, "h": 9.5, "to": 5, "label": "Living Room TV" },
+        { "x": 64.6, "y": 55.7, "w": 6, "h": 9.5, "to": 6, "label": "Front Door Camera" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-2.jpg",
+      "title": "A new device joined",
+      "text": "A phone with a private address showed up. NetOrbit guesses it's Grandma's phone and offers to merge the two.",
+      "hotspots": [
+        { "x": 96, "y": 6.6, "w": 3, "h": 4.2, "to": 3, "label": "Close panel" },
+        { "x": 46.2, "y": 27.8, "w": 6, "h": 9.5, "to": 5, "label": "Living Room TV" },
+        { "x": 50.8, "y": 55.7, "w": 6, "h": 9.5, "to": 6, "label": "Front Door Camera" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-3.jpg",
+      "title": "What a device does",
+      "text": "Live speed, the last 24 hours, and what kind of traffic it is, like video, updates or ads.",
+      "hotspots": [
+        { "x": 96, "y": 6.6, "w": 3, "h": 4.2, "to": 3, "label": "Close panel" },
+        { "x": 43.6, "y": 14.5, "w": 6, "h": 9.5, "to": 4, "label": "New phone" },
+        { "x": 50.8, "y": 55.7, "w": 6, "h": 9.5, "to": 6, "label": "Front Door Camera" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-9.jpg",
+      "title": "Camera in the panel",
+      "text": "Cameras get a Camera tab with their live picture, and a Big view button for a larger look.",
+      "hotspots": [
+        { "x": 96, "y": 6.6, "w": 3, "h": 4.2, "to": 3, "label": "Close panel" },
+        { "x": 43.6, "y": 14.5, "w": 6, "h": 9.5, "to": 4, "label": "New phone" },
+        { "x": 46.2, "y": 27.8, "w": 6, "h": 9.5, "to": 5, "label": "Living Room TV" },
+        { "x": 18.8, "y": 0.8, "w": 5.6, "h": 3.6, "to": 8, "label": "Cameras tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-7.jpg",
+      "title": "All devices",
+      "text": "Every device in one list with its address, maker, speed and security grade. Paused devices and bedtimes sit at the top.",
+      "hotspots": [
+        { "x": 9.2, "y": 0.8, "w": 3.6, "h": 3.6, "to": 3, "label": "Map tab" },
+        { "x": 18.8, "y": 0.8, "w": 5.6, "h": 3.6, "to": 8, "label": "Cameras tab" },
+        { "x": 24.7, "y": 0.8, "w": 5.4, "h": 3.6, "to": 9, "label": "Traffic tab" },
+        { "x": 30.4, "y": 0.8, "w": 7.1, "h": 3.6, "to": 11, "label": "Security tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-8.jpg",
+      "title": "Cameras",
+      "text": "All your cameras' live video side by side.",
+      "hotspots": [
+        { "x": 9.2, "y": 0.8, "w": 3.6, "h": 3.6, "to": 3, "label": "Map tab" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" },
+        { "x": 24.7, "y": 0.8, "w": 5.4, "h": 3.6, "to": 9, "label": "Traffic tab" },
+        { "x": 37.8, "y": 0.8, "w": 5.2, "h": 3.6, "to": 12, "label": "History tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-5.jpg",
+      "title": "Traffic and internet health",
+      "text": "Which devices use the most right now, how healthy your internet is, and a speed test that grades lag.",
+      "hotspots": [
+        { "x": 9.2, "y": 0.8, "w": 3.6, "h": 3.6, "to": 3, "label": "Map tab" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" },
+        { "x": 30.4, "y": 0.8, "w": 7.1, "h": 3.6, "to": 11, "label": "Security tab" },
+        { "x": 37.8, "y": 0.8, "w": 5.2, "h": 3.6, "to": 12, "label": "History tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-10.jpg",
+      "title": "Data use",
+      "text": "How much data each day and each device used, with a monthly cap that warns you before you run over.",
+      "hotspots": [
+        { "x": 9.2, "y": 0.8, "w": 3.6, "h": 3.6, "to": 3, "label": "Map tab" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" },
+        { "x": 30.4, "y": 0.8, "w": 7.1, "h": 3.6, "to": 11, "label": "Security tab" },
+        { "x": 37.8, "y": 0.8, "w": 5.2, "h": 3.6, "to": 12, "label": "History tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-4.jpg",
+      "title": "Security check",
+      "text": "Open doors on your network, each with a plain fix, and a warning when a copycat Wi-Fi pretends to be yours.",
+      "hotspots": [
+        { "x": 9.2, "y": 0.8, "w": 3.6, "h": 3.6, "to": 3, "label": "Map tab" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" },
+        { "x": 24.7, "y": 0.8, "w": 5.4, "h": 3.6, "to": 9, "label": "Traffic tab" },
+        { "x": 37.8, "y": 0.8, "w": 5.2, "h": 3.6, "to": 12, "label": "History tab" }
+      ]
+    },
+    {
+      "src": "apps/netorbit/screenshot-6.jpg",
+      "title": "Uptime history",
+      "text": "Which devices dropped off and how often. One that drops a lot may sit in a Wi-Fi dead spot.",
+      "hotspots": [
+        { "x": 9.2, "y": 0.8, "w": 3.6, "h": 3.6, "to": 3, "label": "Map tab" },
+        { "x": 13.3, "y": 0.8, "w": 5.2, "h": 3.6, "to": 7, "label": "Devices tab" },
+        { "x": 24.7, "y": 0.8, "w": 5.4, "h": 3.6, "to": 9, "label": "Traffic tab" },
+        { "x": 30.4, "y": 0.8, "w": 7.1, "h": 3.6, "to": 11, "label": "Security tab" }
+      ]
+    }
+  ]
+}

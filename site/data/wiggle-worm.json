@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#16361f",
+    "bg2": "#2f6e30",
+    "surface": "#22482b",
+    "ink": "#ffffff",
+    "mute": "#c9f0a8",
+    "accent": "#c93f72",
+    "accent2": "#7cc957",
+    "onAccent": "#ffffff",
+    "font": "Fredoka",
+    "fontFile": "play/wiggle-worm/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/wiggle-worm/1.jpg",
+      "title": "Choose your garden",
+      "text": "Pick Classic, No walls or Garden maze, a speed, and one of five worm colors."
+    },
+    {
+      "src": "site/shots/wiggle-worm/2.jpg",
+      "title": "How to play",
+      "text": "Steer to the berries, grow longer and don't bump into the hedge, a rock or your own tail."
+    },
+    {
+      "src": "site/shots/wiggle-worm/3.jpg",
+      "title": "Golden apple",
+      "text": "After every 5th berry a golden apple pops up. Grab it before it fades for 50 points."
+    },
+    {
+      "src": "site/shots/wiggle-worm/4.jpg",
+      "title": "Slow-mo blueberry",
+      "text": "Eat a blueberry and everything slows down for a few seconds. Handy when your worm gets long!"
+    },
+    {
+      "src": "site/shots/wiggle-worm/5.jpg",
+      "title": "Garden maze",
+      "text": "Wiggle around the rocks and eat 10 berries to clear each of the 8 rock gardens."
+    },
+    {
+      "src": "site/shots/wiggle-worm/6.jpg",
+      "title": "Game over",
+      "text": "Bonk! Your score, your worm's length and a new best if you beat it."
+    }
+  ]
+}

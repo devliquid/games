@@ -1,0 +1,109 @@
+{
+  "kind": "app",
+  "device": "phone",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0e1317",
+    "bg2": "#141a1f",
+    "surface": "#1f282e",
+    "ink": "#dee4e8",
+    "mute": "#aeb9c0",
+    "accent": "#5cc8ba",
+    "accent2": "#e8b86a",
+    "onAccent": "#00201c",
+    "font": "\"Segoe UI Variable\", \"Segoe UI\", system-ui, -apple-system, Ubuntu, Roboto, sans-serif",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "apps/watchgrid/screenshot-1.jpg",
+      "title": "All your cameras",
+      "text": "The phone app shows every camera live in a grid. Tap one to open it full size.",
+      "hotspots": [
+        { "x": 3, "y": 13.5, "w": 46, "h": 14.5, "to": 1, "label": "Front gate camera" },
+        { "x": 26, "y": 87, "w": 22, "h": 8, "to": 2, "label": "Events tab" },
+        { "x": 51, "y": 87, "w": 24, "h": 8, "to": 4, "label": "Timeline tab" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/screenshot-2.jpg",
+      "title": "One camera, live",
+      "text": "Watch one camera in HD, zoom in, and turn cameras that can move. Saved spots like Gate or Road are one tap away.",
+      "hotspots": [
+        { "x": 2, "y": 1, "w": 10, "h": 5.5, "to": 0, "label": "Back to cameras" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/screenshot-3.jpg",
+      "title": "Events",
+      "text": "Everything WatchGrid spotted, newest first: people, cars, animals and more, each with a picture.",
+      "hotspots": [
+        { "x": 3, "y": 70.5, "w": 94, "h": 10, "to": 3, "label": "Cat in the back yard" },
+        { "x": 1, "y": 87, "w": 23, "h": 8, "to": 0, "label": "Cameras tab" },
+        { "x": 51, "y": 87, "w": 24, "h": 8, "to": 4, "label": "Timeline tab" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/screenshot-4.jpg",
+      "title": "An event up close",
+      "text": "Each event has a short video clip, what was seen and how sure the AI is. Jump to that moment in the timeline.",
+      "hotspots": [
+        { "x": 2, "y": 4.5, "w": 11, "h": 6, "to": 2, "label": "Back to events" },
+        { "x": 4, "y": 79.5, "w": 92, "h": 5.5, "to": 4, "label": "Open in timeline" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/screenshot-5.jpg",
+      "title": "Timeline",
+      "text": "Drag along the day to any moment of the recording. Coloured marks show when something happened.",
+      "hotspots": [
+        { "x": 1, "y": 87, "w": 23, "h": 8, "to": 0, "label": "Cameras tab" },
+        { "x": 26, "y": 87, "w": 22, "h": 8, "to": 2, "label": "Events tab" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/desktop-1.jpg",
+      "device": "desktop",
+      "title": "Live on the computer",
+      "text": "The same cameras on the computer or in any web browser at home, in a grid you can resize.",
+      "hotspots": [
+        { "x": 1, "y": 14, "w": 17, "h": 5, "to": 6, "label": "Events" },
+        { "x": 1, "y": 19.5, "w": 17, "h": 5, "to": 7, "label": "Recordings" },
+        { "x": 1, "y": 25, "w": 17, "h": 5, "to": 8, "label": "Cameras" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/desktop-2.jpg",
+      "device": "desktop",
+      "title": "Events on the computer",
+      "text": "Every detection with its picture. Filter by people, vehicles, animals, parcels or sounds.",
+      "hotspots": [
+        { "x": 1, "y": 8.6, "w": 17, "h": 5, "to": 5, "label": "Live" },
+        { "x": 1, "y": 19.5, "w": 17, "h": 5, "to": 7, "label": "Recordings" },
+        { "x": 1, "y": 25, "w": 17, "h": 5, "to": 8, "label": "Cameras" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/desktop-3.jpg",
+      "device": "desktop",
+      "title": "Recordings",
+      "text": "Play back any camera and day, scrub along the timeline, and mark a start and end to save a clip.",
+      "hotspots": [
+        { "x": 1, "y": 8.6, "w": 17, "h": 5, "to": 5, "label": "Live" },
+        { "x": 1, "y": 14, "w": 17, "h": 5, "to": 6, "label": "Events" },
+        { "x": 1, "y": 25, "w": 17, "h": 5, "to": 8, "label": "Cameras" }
+      ]
+    },
+    {
+      "src": "apps/watchgrid/desktop-4.jpg",
+      "device": "desktop",
+      "title": "Draw what to watch",
+      "text": "Click corners on the picture to draw a zone. Only things inside it set off an alert.",
+      "hotspots": [
+        { "x": 1, "y": 8.6, "w": 17, "h": 5, "to": 5, "label": "Live" },
+        { "x": 1, "y": 14, "w": 17, "h": 5, "to": 6, "label": "Events" },
+        { "x": 1, "y": 19.5, "w": 17, "h": 5, "to": 7, "label": "Recordings" }
+      ]
+    }
+  ]
+}

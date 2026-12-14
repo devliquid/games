@@ -1,0 +1,49 @@
+{
+  "kind": "app",
+  "device": "bare",
+  "theme": {
+    "mode": "dark",
+    "bg": "#17110c",
+    "bg2": "#2a2019",
+    "surface": "#22242a",
+    "ink": "#f4f5f7",
+    "mute": "#a9adb3",
+    "accent": "#b8291a",
+    "accent2": "#ffb347",
+    "onAccent": "#ffffff",
+    "font": "\"Segoe UI\", Roboto, Arial, system-ui, sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/breaker-40-cb/screenshot-1.jpg",
+      "title": "The Classic radio",
+      "text": "Pick a channel, then hold the big red button and talk. Everyone on the same channel hears you.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/breaker-40-cb/screenshot-2.jpg",
+      "title": "Base Station look",
+      "text": "The talk button can sit at the bottom, the top or right in the middle of the radio, wherever your thumb likes it.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/breaker-40-cb/screenshot-4.jpg",
+      "title": "Police Scanner look",
+      "text": "All 40 CB channels plus the 10 and 12 meter bands, in AM, USB or LSB. The display shows who else is on your channel.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/breaker-40-cb/screenshot-3.jpg",
+      "title": "Army field radio",
+      "text": "One of six looks to choose from: Classic, Base Station, Army, Camo, Tube and Police Scanner.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/breaker-40-cb/screenshot-5.jpg",
+      "title": "Old tube radio",
+      "text": "No account and no ads. Your voice only goes out while you hold the button.",
+      "hotspots": []
+    }
+  ]
+}

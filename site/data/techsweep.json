@@ -1,0 +1,57 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "light",
+    "bg": "#f3f5f8",
+    "bg2": "#e8eef6",
+    "surface": "#ffffff",
+    "ink": "#14202e",
+    "mute": "#5b6b7d",
+    "accent": "#1f6feb",
+    "accent2": "#0b1e33",
+    "onAccent": "#ffffff",
+    "font": "system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/techsweep/screenshot-1.jpg",
+      "title": "The repair bench",
+      "text": "Every computer in the shop as a ticket, sorted by where the repair is at. Click one to open it.",
+      "hotspots": [
+        { "x": 2, "y": 74.5, "w": 96, "h": 10.5, "to": 1, "label": "Ticket T1002" },
+        { "x": 75.5, "y": 1, "w": 5, "h": 6.5, "to": 2, "label": "Quote" }
+      ]
+    },
+    {
+      "src": "apps/techsweep/screenshot-5.jpg",
+      "title": "One ticket",
+      "text": "The customer, the problem, the status, parts and labour, and before and after photos, all on one page. Print a QR label or a receipt.",
+      "hotspots": [
+        { "x": 64, "y": 1, "w": 5.6, "h": 6.5, "to": 0, "label": "Tickets" },
+        { "x": 75.5, "y": 1, "w": 5, "h": 6.5, "to": 2, "label": "Quote" }
+      ]
+    },
+    {
+      "src": "apps/techsweep/screenshot-4.jpg",
+      "title": "Build quotes",
+      "text": "Pick parts for a new PC and get a price. It checks right away that everything fits together.",
+      "hotspots": [
+        { "x": 76.5, "y": 1, "w": 5.2, "h": 6.5, "to": 0, "label": "Tickets" }
+      ]
+    },
+    {
+      "src": "apps/techsweep/screenshot-2.jpg",
+      "title": "Tune-Up",
+      "text": "Tick what to run, like a virus scan, system repairs, disk checks and cleanup, then press Start and let it work.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/techsweep/screenshot-3.jpg",
+      "title": "Crash analyzer",
+      "text": "Feed it crash dumps and logs and it explains in plain English what most likely makes the PC crash.",
+      "hotspots": []
+    }
+  ]
+}

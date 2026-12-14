@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#13294b",
+    "bg2": "#2a5aa0",
+    "surface": "#1f3f6e",
+    "ink": "#ffffff",
+    "mute": "#c9d6ee",
+    "accent": "#3ee0b4",
+    "accent2": "#ffc93c",
+    "onAccent": "#13294b",
+    "font": "Fredoka",
+    "fontFile": "play/word-finder/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/word-finder/1.jpg",
+      "title": "Two games in one",
+      "text": "Word Search and Clue Words, plus backgrounds to unlock with the coins you earn."
+    },
+    {
+      "src": "site/shots/word-finder/2.jpg",
+      "title": "Word Search",
+      "text": "Drag across the letters to mark the hidden words. They can go across, down, diagonally or backwards."
+    },
+    {
+      "src": "site/shots/word-finder/3.jpg",
+      "title": "Level complete",
+      "text": "Find every word to finish the level, earn points and coins, and move on to a new theme."
+    },
+    {
+      "src": "site/shots/word-finder/4.jpg",
+      "title": "Clue Words",
+      "text": "Play relaxed with no timer, or race the clock for 2, 5 or 10 minutes."
+    },
+    {
+      "src": "site/shots/word-finder/5.jpg",
+      "title": "Read the clue",
+      "text": "Tap the letters in order to spell the answer. Stuck? Use a hint or skip."
+    },
+    {
+      "src": "site/shots/word-finder/6.jpg",
+      "title": "New backgrounds",
+      "text": "Spend your coins on new looks like Sunset, Forest and Starry Night."
+    }
+  ]
+}

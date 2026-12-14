@@ -1,0 +1,62 @@
+{
+  "kind": "app",
+  "device": "phone",
+  "theme": {
+    "mode": "light",
+    "bg": "#f6faf9",
+    "bg2": "#e3ebea",
+    "surface": "#e9f0ef",
+    "ink": "#191c1c",
+    "mute": "#3f4948",
+    "accent": "#0e6b68",
+    "accent2": "#c5651a",
+    "onAccent": "#ffffff",
+    "font": "Roboto, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "apps/wherebox/screenshot-1.jpg",
+      "title": "All your parcels",
+      "text": "Every parcel on its way, from any carrier, with its status and latest scan at a glance.",
+      "hotspots": [
+        { "x": 3.0, "y": 19.7, "w": 94.1, "h": 15.3, "to": 1, "label": "Hiking boots parcel" },
+        { "x": 62.2, "y": 86.9, "w": 33.9, "h": 7.7, "to": 2, "label": "Add parcel" },
+        { "x": 89.4, "y": 5.4, "w": 7.8, "h": 4.4, "to": 4, "label": "Settings" }
+      ]
+    },
+    {
+      "src": "apps/wherebox/screenshot-2.jpg",
+      "title": "Every scan, in order",
+      "text": "Tap a parcel for its full timeline with times and places, or open the carrier's own tracking page.",
+      "hotspots": [
+        { "x": 3.3, "y": 5.4, "w": 7.8, "h": 4.4, "to": 0, "label": "Back" }
+      ]
+    },
+    {
+      "src": "apps/wherebox/screenshot-3.jpg",
+      "title": "Add a parcel",
+      "text": "Paste the tracking number or scan the label. Wherebox works out the carrier, and you can give the parcel a name.",
+      "hotspots": [
+        { "x": 67.1, "y": 50.5, "w": 14.4, "h": 3.7, "to": 3, "label": "Change carrier" },
+        { "x": 48.1, "y": 70.0, "w": 14.0, "h": 4.4, "to": 0, "label": "Cancel" }
+      ]
+    },
+    {
+      "src": "apps/wherebox/screenshot-4.jpg",
+      "title": "Pick the carrier",
+      "text": "Not the right carrier? Search more than 3,600 carriers worldwide, or let it find the carrier automatically.",
+      "hotspots": [
+        { "x": 3.7, "y": 5.7, "w": 6.6, "h": 4.0, "to": 2, "label": "Close" }
+      ]
+    },
+    {
+      "src": "apps/wherebox/screenshot-5.jpg",
+      "title": "Settings",
+      "text": "Paste your own free tracking key once, and choose how often parcels are checked in the background.",
+      "hotspots": [
+        { "x": 3.3, "y": 5.4, "w": 7.8, "h": 4.4, "to": 0, "label": "Back" }
+      ]
+    }
+  ]
+}

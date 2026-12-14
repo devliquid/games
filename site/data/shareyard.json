@@ -1,0 +1,74 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "light",
+    "bg": "#f6f7f6",
+    "bg2": "#e3f2e9",
+    "surface": "#ffffff",
+    "ink": "#1d2420",
+    "mute": "#5f6b64",
+    "accent": "#256f46",
+    "accent2": "#2e8a57",
+    "onAccent": "#ffffff",
+    "font": "\"Noto Sans\", Ubuntu, Cantarell, \"DejaVu Sans\", system-ui, sans-serif",
+    "radius": 4
+  },
+  "shots": [
+    {
+      "src": "apps/shareyard/screenshot-1.jpg",
+      "title": "Your shared folders",
+      "text": "Every folder you share, where it lives, and who can open or change it. Add one with Add share.",
+      "hotspots": [
+        { "x": 10, "y": 44.4, "w": 78.6, "h": 3.8, "to": 1, "label": "Homework share" },
+        { "x": 13, "y": 12.5, "w": 6.8, "h": 5, "to": 2, "label": "Users tab" },
+        { "x": 20, "y": 12.5, "w": 7.3, "h": 5, "to": 3, "label": "Server tab" }
+      ]
+    },
+    {
+      "src": "apps/shareyard/screenshot-2.jpg",
+      "title": "Change a share",
+      "text": "Pick the folder, whether people may change files, and who may open it. Shareyard sorts out the folder permissions for you.",
+      "hotspots": [
+        { "x": 51.8, "y": 92.5, "w": 11, "h": 4.9, "to": 0, "label": "Cancel" },
+        { "x": 63.5, "y": 92.5, "w": 11, "h": 4.9, "to": 0, "label": "Save" }
+      ]
+    },
+    {
+      "src": "apps/shareyard/screenshot-5.jpg",
+      "title": "People",
+      "text": "Add family members with their own name and password. They can open shares, but can't log in to the computer itself.",
+      "hotspots": [
+        { "x": 7.3, "y": 12.5, "w": 7.4, "h": 5, "to": 0, "label": "Shares tab" },
+        { "x": 20, "y": 12.5, "w": 7.3, "h": 5, "to": 3, "label": "Server tab" }
+      ]
+    },
+    {
+      "src": "apps/shareyard/screenshot-6.jpg",
+      "title": "How to connect",
+      "text": "Turn sharing on or off, and copy the exact address to type on a Windows PC, a Mac or another Linux computer.",
+      "hotspots": [
+        { "x": 7.3, "y": 12.5, "w": 7.4, "h": 5, "to": 0, "label": "Shares tab" },
+        { "x": 14.9, "y": 12.5, "w": 6.7, "h": 5, "to": 2, "label": "Users tab" }
+      ]
+    },
+    {
+      "src": "apps/shareyard/screenshot-7.jpg",
+      "title": "Seen from another computer",
+      "text": "The shares show up as folders on the other computers in the house, ready to open.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/shareyard/screenshot-3.jpg",
+      "title": "The GTK look",
+      "text": "The same app in its GTK look, for desktops that like rounded, modern windows.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/shareyard/screenshot-4.jpg",
+      "title": "The Qt look",
+      "text": "And in its Qt look. All three looks do exactly the same things, so pick the one you like.",
+      "hotspots": []
+    }
+  ]
+}

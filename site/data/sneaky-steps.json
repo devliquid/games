@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#1d1830",
+    "bg2": "#2c2552",
+    "surface": "#2a2342",
+    "ink": "#ffffff",
+    "mute": "#c9bfe0",
+    "accent": "#ff7a45",
+    "accent2": "#a98bff",
+    "onAccent": "#2a1206",
+    "font": "Fredoka",
+    "fontFile": "play/sneaky-steps/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/sneaky-steps/1.jpg",
+      "title": "Help Pip reach the door",
+      "text": "The start menu. Pick up where you left off, choose a level or see your stars."
+    },
+    {
+      "src": "site/shots/sneaky-steps/2.jpg",
+      "title": "How to play",
+      "text": "Walk with the arrows on the left and jump on the right. Nothing in these rooms is what it looks like."
+    },
+    {
+      "src": "site/shots/sneaky-steps/3.jpg",
+      "title": "Not so fast!",
+      "text": "The very first room already has a trick: the door runs away just as Pip gets close."
+    },
+    {
+      "src": "site/shots/sneaky-steps/4.jpg",
+      "title": "Level done!",
+      "text": "Make it through with few oopses to earn up to three stars, then on to the next room."
+    },
+    {
+      "src": "site/shots/sneaky-steps/5.jpg",
+      "title": "100 rooms to beat",
+      "text": "Ten worlds of ten levels each. New levels open up as you beat the ones before."
+    },
+    {
+      "src": "site/shots/sneaky-steps/6.jpg",
+      "title": "Watch out for saws",
+      "text": "Later worlds bring saws, springs, portals and rooms that flip upside down."
+    }
+  ]
+}

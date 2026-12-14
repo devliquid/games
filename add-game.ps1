@@ -96,6 +96,12 @@ if ($Apk) {
   Remove-Item $tmp
 }
 
+# the game's own page (game/<id>/) and its card on the home page; a new game also needs
+# site/data/<id>.json (colours + captioned screenshots in site/shots/<id>/), see README
+node (Join-Path $site 'tools\build-pages.js')
+if ($LASTEXITCODE) { throw "build-pages failed" }
+if (-not (Test-Path (Join-Path $site "site\data\$Id.json"))) { Write-Warning "No site\data\$Id.json yet: the game's page uses plain colours and has no pictures" }
+
 # git prints warnings (like line endings) on stderr; don't let those stop the script
 $ErrorActionPreference = 'Continue'
 git -C $site add -A 2>$null

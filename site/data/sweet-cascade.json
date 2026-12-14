@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#2a1240",
+    "bg2": "#4b1b5e",
+    "surface": "#3a1752",
+    "ink": "#fff7fb",
+    "mute": "#d9c3e6",
+    "accent": "#d42f68",
+    "accent2": "#3ee0b4",
+    "onAccent": "#ffffff",
+    "font": "Fredoka",
+    "fontFile": "play/sweet-cascade/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/sweet-cascade/1.jpg",
+      "title": "The sweet trail",
+      "text": "Follow the winding trail through 60 levels in 4 lands, and earn up to 3 stars on each one."
+    },
+    {
+      "src": "site/shots/sweet-cascade/2.jpg",
+      "title": "Ready, set, swap",
+      "text": "Every level has its own goal and number of moves. Pick boosters before you start."
+    },
+    {
+      "src": "site/shots/sweet-cascade/3.jpg",
+      "title": "Clear the frosting",
+      "text": "Swap candies to make rows of three or more. Match four in a row to make a Zapper."
+    },
+    {
+      "src": "site/shots/sweet-cascade/4.jpg",
+      "title": "Big cascades",
+      "text": "Rainbow Drops, Poppers and Hummingbirds set off chains of sweet explosions."
+    },
+    {
+      "src": "site/shots/sweet-cascade/5.jpg",
+      "title": "Level complete!",
+      "text": "Reach the goal to win stars and sugar coins, then on to the next level."
+    },
+    {
+      "src": "site/shots/sweet-cascade/6.jpg",
+      "title": "Daily treats",
+      "text": "Come back every day for a treat and grow your streak. Daily quests give extra coins."
+    }
+  ]
+}

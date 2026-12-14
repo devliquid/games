@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#062c4a",
+    "bg2": "#0e5f8a",
+    "surface": "#0b3f63",
+    "ink": "#ffffff",
+    "mute": "#8fdcf0",
+    "accent": "#ff6f4a",
+    "accent2": "#5fd3f0",
+    "onAccent": "#2a0f05",
+    "font": "Fredoka",
+    "fontFile": "play/reef-guard/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/reef-guard/1.jpg",
+      "title": "Guard your reef",
+      "text": "The start menu. Dive in, check your best scores or carry on with a saved game."
+    },
+    {
+      "src": "site/shots/reef-guard/2.jpg",
+      "title": "Meet the critters",
+      "text": "Slide your finger to steer the little sub. Jellies, shell crabs, puffers and crabs are each worth different points."
+    },
+    {
+      "src": "site/shots/reef-guard/3.jpg",
+      "title": "Bubble the school",
+      "text": "The sub blows bubbles by itself. Bubble the critters before the school swims down to the reef."
+    },
+    {
+      "src": "site/shots/reef-guard/4.jpg",
+      "title": "The treasure turtle",
+      "text": "Now and then a treasure turtle swims across the top. Bubble it for bonus points and a pearl."
+    },
+    {
+      "src": "site/shots/reef-guard/5.jpg",
+      "title": "A new wave",
+      "text": "Clear a wave and a bigger school arrives. Hide under the coral rocks when things start falling."
+    },
+    {
+      "src": "site/shots/reef-guard/6.jpg",
+      "title": "Game over",
+      "text": "When your subs run out you see your score and how far you got. Try again to beat it!"
+    }
+  ]
+}

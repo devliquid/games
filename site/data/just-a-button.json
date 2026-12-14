@@ -1,0 +1,44 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#17183a",
+    "bg2": "#2b2f6b",
+    "surface": "#25285a",
+    "ink": "#ffffff",
+    "mute": "#c9cdf2",
+    "accent": "#de2c43",
+    "accent2": "#4fb8ff",
+    "onAccent": "#ffffff",
+    "font": "Fredoka",
+    "fontFile": "play/just-a-button/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/just-a-button/1.jpg",
+      "title": "There is a button",
+      "text": "The start screen. The button already looks unsure about you, and it keeps count of every press."
+    },
+    {
+      "src": "site/shots/just-a-button/2.jpg",
+      "title": "Why did you press it?",
+      "text": "Press the button and it talks back. Every press gets a new reply, and it is not pleased."
+    },
+    {
+      "src": "site/shots/just-a-button/3.jpg",
+      "title": "It changes colour",
+      "text": "As the presses pile up, the button changes colour, grows, shrinks, slides away and gets grumpier."
+    },
+    {
+      "src": "site/shots/just-a-button/4.jpg",
+      "title": "Running out of patience",
+      "text": "Some presses come with special surprises. By now the button is really running out of patience."
+    },
+    {
+      "src": "site/shots/just-a-button/5.jpg",
+      "title": "Which one is real?",
+      "text": "Later on it brings cardboard decoys and the screen starts to crack. Only the real button counts."
+    }
+  ]
+}

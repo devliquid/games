@@ -1,0 +1,156 @@
+{
+ "just-a-button": {
+  "style": "--bg:#17183a;--bg2:#2b2f6b;--surface:#25285a;--ink:#ffffff;--mute:#c9cdf2;--accent:#de2c43;--accent2:#4fb8ff;--on:#ffffff;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/just-a-button/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/just-a-button/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "sneaky-steps": {
+  "style": "--bg:#1d1830;--bg2:#2c2552;--surface:#2a2342;--ink:#ffffff;--mute:#c9bfe0;--accent:#ff7a45;--accent2:#a98bff;--on:#2a1206;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/sneaky-steps/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/sneaky-steps/3.jpg",
+  "landscape": true,
+  "demo": true
+ },
+ "reef-guard": {
+  "style": "--bg:#062c4a;--bg2:#0e5f8a;--surface:#0b3f63;--ink:#ffffff;--mute:#8fdcf0;--accent:#ff6f4a;--accent2:#5fd3f0;--on:#2a0f05;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/reef-guard/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/reef-guard/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "star-sweeper": {
+  "style": "--bg:#0b1030;--bg2:#1b2a6b;--surface:#161d4a;--ink:#ffffff;--mute:#9fb4ff;--accent:#3fd6b4;--accent2:#7d95ff;--on:#0b1030;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/star-sweeper/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/star-sweeper/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "block-bop": {
+  "style": "--bg:#3b2a5c;--bg2:#6a4c9c;--surface:#4b3873;--ink:#ffffff;--mute:#e3d4ff;--accent:#ff5d8a;--accent2:#a77bff;--on:#2a1433;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/block-bop/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/block-bop/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "bird-crash": {
+  "style": "--bg:#d9effc;--bg2:#fff1d6;--surface:#fffdf4;--ink:#3a2a1a;--mute:#6b4a2c;--accent:#ff6a3d;--accent2:#2f8fd8;--on:#2b1a0e;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:light",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/bird-crash/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/bird-crash/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "beach-rally": {
+  "style": "--bg:#fff6e6;--bg2:#f8e6c0;--surface:#ffffff;--ink:#3d2c12;--mute:#75592a;--accent:#c8432f;--accent2:#14847e;--on:#ffffff;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:light",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/beach-rally/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/beach-rally/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "wiggle-worm": {
+  "style": "--bg:#16361f;--bg2:#2f6e30;--surface:#22482b;--ink:#ffffff;--mute:#c9f0a8;--accent:#c93f72;--accent2:#7cc957;--on:#ffffff;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/wiggle-worm/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/wiggle-worm/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "star-stacker": {
+  "style": "--bg:#0b0f2a;--bg2:#2a2f7a;--surface:#1c2160;--ink:#ffffff;--mute:#cdd3ff;--accent:#f5b841;--accent2:#ff7aa6;--on:#1a1440;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/star-stacker/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/star-stacker/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "coin-pusher": {
+  "style": "--bg:#3a0710;--bg2:#7a0d1e;--surface:#2c0f22;--ink:#ffffff;--mute:#f1dbe6;--accent:#ffcc33;--accent2:#ff4d6d;--on:#2a0a10;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/coin-pusher/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/coin-pusher/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "word-finder": {
+  "style": "--bg:#13294b;--bg2:#2a5aa0;--surface:#1f3f6e;--ink:#ffffff;--mute:#c9d6ee;--accent:#3ee0b4;--accent2:#ffc93c;--on:#13294b;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/word-finder/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/word-finder/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "sweet-cascade": {
+  "style": "--bg:#2a1240;--bg2:#4b1b5e;--surface:#3a1752;--ink:#fff7fb;--mute:#d9c3e6;--accent:#d42f68;--accent2:#3ee0b4;--on:#ffffff;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/sweet-cascade/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/sweet-cascade/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "breaker-40-cb": {
+  "style": "--bg:#17110c;--bg2:#2a2019;--surface:#22242a;--ink:#f4f5f7;--mute:#a9adb3;--accent:#b8291a;--accent2:#ffb347;--on:#ffffff;--font:\"Segoe UI\", Roboto, Arial, system-ui, sans-serif;--r:10px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/breaker-40-cb/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "stillward": {
+  "style": "--bg:#0e141b;--bg2:#0a1016;--surface:#1a2530;--ink:#e6edf3;--mute:#8b9aab;--accent:#2dd4bf;--accent2:#60a5fa;--on:#06201e;--font:\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif;--r:8px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/stillward/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "frems": {
+  "style": "--bg:#0b1422;--bg2:#0d182b;--surface:#12203a;--ink:#e6edf7;--mute:#8ea2c0;--accent:#5eead4;--accent2:#f9b44e;--on:#062a26;--font:\"Segoe UI Variable\", \"Segoe UI\", system-ui, -apple-system, Roboto, Ubuntu, sans-serif;--r:12px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/frems/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "driveforge": {
+  "style": "--bg:#04111f;--bg2:#071a2c;--surface:#0a1c30;--ink:#d6e8f7;--mute:#7f9dbb;--accent:#38c8ff;--accent2:#1679c9;--on:#04111f;--font:\"Segoe UI Variable\", \"Segoe UI\", system-ui, -apple-system, Ubuntu, Cantarell, sans-serif;--r:6px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/driveforge/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "wherebox": {
+  "style": "--bg:#f6faf9;--bg2:#e3ebea;--surface:#e9f0ef;--ink:#191c1c;--mute:#3f4948;--accent:#0e6b68;--accent2:#c5651a;--on:#ffffff;--font:Roboto, system-ui, -apple-system, \"Segoe UI\", sans-serif;--r:12px;color-scheme:light",
+  "font": "",
+  "shot": "apps/wherebox/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "watchgrid": {
+  "style": "--bg:#0e1317;--bg2:#141a1f;--surface:#1f282e;--ink:#dee4e8;--mute:#aeb9c0;--accent:#5cc8ba;--accent2:#e8b86a;--on:#00201c;--font:\"Segoe UI Variable\", \"Segoe UI\", system-ui, -apple-system, Ubuntu, Roboto, sans-serif;--r:12px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/watchgrid/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "techsweep": {
+  "style": "--bg:#f3f5f8;--bg2:#e8eef6;--surface:#ffffff;--ink:#14202e;--mute:#5b6b7d;--accent:#1f6feb;--accent2:#0b1e33;--on:#ffffff;--font:system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif;--r:10px;color-scheme:light",
+  "font": "",
+  "shot": "apps/techsweep/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "comms": {
+  "style": "--bg:#0d1117;--bg2:#121821;--surface:#18202b;--ink:#e6edf3;--mute:#93a1b1;--accent:#1db99a;--accent2:#f0b44c;--on:#04140f;--font:\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, -apple-system, \"Noto Sans\", Ubuntu, sans-serif;--r:10px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/comms/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "shareyard": {
+  "style": "--bg:#f6f7f6;--bg2:#e3f2e9;--surface:#ffffff;--ink:#1d2420;--mute:#5f6b64;--accent:#256f46;--accent2:#2e8a57;--on:#ffffff;--font:\"Noto Sans\", Ubuntu, Cantarell, \"DejaVu Sans\", system-ui, sans-serif;--r:4px;color-scheme:light",
+  "font": "",
+  "shot": "apps/shareyard/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
+ },
+ "netorbit": {
+  "style": "--bg:#060a10;--bg2:#02060a;--surface:#0b121c;--ink:#cfe9f5;--mute:#6f93a9;--accent:#27e1ff;--accent2:#2bff88;--on:#060a10;--font:\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif;--r:2px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/netorbit/screenshot-11.jpg",
+  "landscape": false,
+  "demo": true
+ }
+}

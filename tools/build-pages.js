@@ -1,0 +1,73 @@
+// Makes each game's and app's own page (game/<id>/index.html, app/<id>/index.html) and site/cards.json
+// for the home page, from games.json, apps.json and site/data/<id>.json (theme + captioned screenshots).
+// Run after adding or changing a game or an app:  node tools/build-pages.js
+'use strict';
+const fs = require('fs'), path = require('path');
+const ROOT = path.join(__dirname, '..');
+const read = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/^﻿/, ''));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const SITE = 'https://devliquid.github.io/games/';
+
+// a page's colours when its data file is missing
+const FALLBACK = { mode: 'dark', bg: '#10141a', bg2: '#1b2230', surface: '#171c24', ink: '#eef2f7', mute: '#a3afbc', accent: '#4cc3a3', accent2: '#ffc93c', onAccent: '#08201a' };
+const dataOf = id => { try { return read(`site/data/${id}.json`); } catch { return { missing: true, theme: FALLBACK, shots: [] }; } };
+const cssFont = f => !f ? 'Fredoka,system-ui,sans-serif' : /[,"]/.test(f) ? f : `"${f}",Fredoka,system-ui,sans-serif`;
+function vars(t) {
+  t = { ...FALLBACK, ...t };
+  return `--bg:${t.bg};--bg2:${t.bg2};--surface:${t.surface};--ink:${t.ink};--mute:${t.mute};--accent:${t.accent};--accent2:${t.accent2};--on:${t.onAccent};--font:${cssFont(t.font)};--r:${t.radius ?? 18}px;color-scheme:${t.mode === 'light' ? 'light' : 'dark'}`;
+}
+const fontFace = t => t && t.fontFile && t.font && !/[,"]/.test(t.font)
+  ? `@font-face{font-family:"${t.font}";src:url("${t.fontFile}");font-display:swap}` : '';
+
+function page(kind, item, data) {
+  const t = { ...FALLBACK, ...data.theme };
+  const what = kind === 'game' ? 'Free game' : 'Free app';
+  const desc = kind === 'game' ? item.description : item.intro;
+  const img = kind === 'game' ? (data.shots[0] || {}).src || item.icon : item.banner || item.icon;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../../">
+<title>${esc(item.name)} · ${what}</title>
+<meta name="description" content="${esc(item.tagline)}. ${esc(desc)}">
+<meta name="theme-color" content="${esc(t.bg)}">
+<meta property="og:title" content="${esc(item.name)}">
+<meta property="og:description" content="${esc(item.tagline)}">
+<meta property="og:image" content="${SITE}${esc(img)}">
+<meta property="og:url" content="${SITE}${kind}/${item.id}/">
+<link rel="icon" href="${esc(item.icon)}">
+<link rel="stylesheet" href="site/site.css">
+<style>${fontFace(t)}:root{${vars(t)}}</style>
+</head>
+<body class="${kind}">
+<div id="root"></div>
+<noscript>Turn on JavaScript to play ${esc(item.name)} and see its pictures. <a href="index.html">All games and apps</a></noscript>
+<script>window.ITEM = { kind: "${kind}", id: "${item.id}" };</script>
+<script src="site/common.js"></script>
+<script src="site/item.js"></script>
+</body>
+</html>
+`;
+}
+
+const games = read('games.json'), apps = read('apps.json'), cards = {};
+let n = 0;
+for (const [kind, list] of [['game', games], ['app', apps]]) for (const item of list) {
+  const data = dataOf(item.id); data.shots = data.shots || [];
+  const dir = path.join(ROOT, kind, item.id);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), page(kind, item, data));
+  const t = { ...FALLBACK, ...data.theme };
+  cards[item.id] = { style: vars(t), font: fontFace(t), shot: ((kind === 'game' ? data.shots[Math.min(2, data.shots.length - 1)] : data.shots.find(s => !s.device || s.device === 'phone')) || data.shots[0] || {}).src || '', landscape: !!data.landscape, demo: data.shots.length > 0 };
+  if (data.missing) console.warn(`  ${item.id}: no site/data/${item.id}.json yet, using plain colours`);
+  n++;
+}
+// pages of games or apps that are no longer listed
+for (const [kind, list] of [['game', games], ['app', apps]]) {
+  const dir = path.join(ROOT, kind); if (!fs.existsSync(dir)) continue;
+  for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d)) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
+}
+fs.writeFileSync(path.join(ROOT, 'site', 'cards.json'), JSON.stringify(cards, null, 1) + '\n');
+console.log(`Made ${n} pages and site/cards.json`);

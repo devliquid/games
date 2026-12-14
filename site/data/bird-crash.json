@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "light",
+    "bg": "#d9effc",
+    "bg2": "#fff1d6",
+    "surface": "#fffdf4",
+    "ink": "#3a2a1a",
+    "mute": "#6b4a2c",
+    "accent": "#ff6a3d",
+    "accent2": "#2f8fd8",
+    "onAccent": "#2b1a0e",
+    "font": "Fredoka",
+    "fontFile": "play/bird-crash/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/bird-crash/1.jpg",
+      "title": "Pick your bird",
+      "text": "The start menu. Choose Easy, Normal or Hard and pick one of four bird colours."
+    },
+    {
+      "src": "site/shots/bird-crash/2.jpg",
+      "title": "Tap to flap",
+      "text": "Tap anywhere and the bird hops up a little. Let go and it falls."
+    },
+    {
+      "src": "site/shots/bird-crash/3.jpg",
+      "title": "Through the gaps",
+      "text": "Fly between the wooden posts in the Meadow. Every gap you get through is one point."
+    },
+    {
+      "src": "site/shots/bird-crash/4.jpg",
+      "title": "Off to the Desert",
+      "text": "Every 10 points the scenery changes. Next come cactus gaps in the Desert."
+    },
+    {
+      "src": "site/shots/bird-crash/5.jpg",
+      "title": "Sunset Town",
+      "text": "Make it past 20 points and you fly between copper pipes at sunset."
+    },
+    {
+      "src": "site/shots/bird-crash/6.jpg",
+      "title": "Crash!",
+      "text": "Touch anything and the flight is over. See your score, then fly again to beat your best."
+    }
+  ]
+}

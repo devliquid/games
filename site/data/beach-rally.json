@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "light",
+    "bg": "#fff6e6",
+    "bg2": "#f8e6c0",
+    "surface": "#ffffff",
+    "ink": "#3d2c12",
+    "mute": "#75592a",
+    "accent": "#c8432f",
+    "accent2": "#14847e",
+    "onAccent": "#ffffff",
+    "font": "Fredoka",
+    "fontFile": "play/beach-rally/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/beach-rally/1.jpg",
+      "title": "Pick how to play",
+      "text": "Play the computer on Easy, Normal or Hard, a friend on the same phone, or a solo rally. Choose how many points win the match."
+    },
+    {
+      "src": "site/shots/beach-rally/2.jpg",
+      "title": "Easy to learn",
+      "text": "Slide your finger to move your surfboard. Where the ball hits your board decides where it goes next."
+    },
+    {
+      "src": "site/shots/beach-rally/3.jpg",
+      "title": "Beach toys",
+      "text": "Toys float in the middle of the sand. Hit one to win it, like this sand castle wall that stops one miss."
+    },
+    {
+      "src": "site/shots/beach-rally/4.jpg",
+      "title": "Two balls at once",
+      "text": "Grab the x2 toy and a second beach ball joins the rally. Keep an eye on both!"
+    },
+    {
+      "src": "site/shots/beach-rally/5.jpg",
+      "title": "Solo rally",
+      "text": "Just you and the sea wall. See how many hits in a row you can keep going."
+    },
+    {
+      "src": "site/shots/beach-rally/6.jpg",
+      "title": "You win!",
+      "text": "First to the target score wins the match, with confetti and your longest rally."
+    }
+  ]
+}

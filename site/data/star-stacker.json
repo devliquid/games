@@ -1,0 +1,49 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "dark",
+    "bg": "#0b0f2a",
+    "bg2": "#2a2f7a",
+    "surface": "#1c2160",
+    "ink": "#ffffff",
+    "mute": "#cdd3ff",
+    "accent": "#f5b841",
+    "accent2": "#ff7aa6",
+    "onAccent": "#1a1440",
+    "font": "Fredoka",
+    "fontFile": "play/star-stacker/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    {
+      "src": "site/shots/star-stacker/1.jpg",
+      "title": "Start stacking",
+      "text": "Press Play, or start at a higher level if you want a faster game."
+    },
+    {
+      "src": "site/shots/star-stacker/2.jpg",
+      "title": "How to play",
+      "text": "Turn and slide the falling gem shapes to fill rows. Play with the buttons, swipes or a keyboard."
+    },
+    {
+      "src": "site/shots/star-stacker/3.jpg",
+      "title": "Falling gems",
+      "text": "The faint outline shows where your shape will land. Hold and Next help you plan ahead."
+    },
+    {
+      "src": "site/shots/star-stacker/4.jpg",
+      "title": "Line it up",
+      "text": "A tall stack with one empty column, and the long gem coming down right into it."
+    },
+    {
+      "src": "site/shots/star-stacker/5.jpg",
+      "title": "Star Burst!",
+      "text": "Clear four rows at once for a Star Burst, the biggest score in the game."
+    },
+    {
+      "src": "site/shots/star-stacker/6.jpg",
+      "title": "Game over",
+      "text": "When the stack reaches the top it's game over. Beat your best and try again!"
+    }
+  ]
+}
