@@ -979,6 +979,7 @@
         "wideShots": true,
         "manual": "https://github.com/devliquid/netorbit-releases/releases/latest/download/NetOrbit-Guide.pdf",
         "screenshots": [
+            "apps/netorbit/screenshot-11.jpg",
             "apps/netorbit/screenshot-1.jpg",
             "apps/netorbit/screenshot-2.jpg",
             "apps/netorbit/screenshot-3.jpg",
@@ -988,19 +989,21 @@
             "apps/netorbit/screenshot-7.jpg",
             "apps/netorbit/screenshot-8.jpg",
             "apps/netorbit/screenshot-9.jpg",
-            "apps/netorbit/screenshot-10.jpg"
+            "apps/netorbit/screenshot-10.jpg",
+            "apps/netorbit/screenshot-12.jpg",
+            "apps/netorbit/screenshot-13.jpg"
         ],
         "downloads": [
             {
                 "platform": "Windows",
                 "repo": "devliquid/netorbit-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.2.0",
+                "fallbackVersion": "0.3.0",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^NetOrbit-setup-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.2.0/NetOrbit-setup-x64.exe",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.3.0/NetOrbit-setup-x64.exe",
                         "note": "run it and follow the steps; for live traffic also install the free Npcap from npcap.com"
                     }
                 ]
@@ -1009,18 +1012,18 @@
                 "platform": "Linux",
                 "repo": "devliquid/netorbit-releases",
                 "needs": "64-bit Linux",
-                "fallbackVersion": "0.2.0",
+                "fallbackVersion": "0.3.0",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^NetOrbit-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.2.0/NetOrbit-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.3.0/NetOrbit-x86_64.AppImage",
                         "note": "AppImage for any distro"
                     },
                     {
                         "label": ".deb for Ubuntu, Mint, Debian",
                         "asset": "^netorbit_[0-9.]+_amd64\\.deb$",
-                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.2.0/netorbit_0.2.0_amd64.deb"
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.3.0/netorbit_0.3.0_amd64.deb"
                     }
                 ]
             }
@@ -1045,6 +1048,17 @@
                     "Data use per day and per device, with a monthly cap that warns you at 80% and 100%",
                     "Alerts by email with a weekly summary, and a password-protected phone view on your home Wi-Fi",
                     "Mesh points on the map with their devices around them; napping phones and plugs don't count as outages"
+                ]
+            },
+            {
+                "title": "Smart home and router guard",
+                "items": [
+                    "Cloud cut test: take one gadget off the internet while your home network stays on, and see if it still works in an outage",
+                    "A morning list of devices that were busy while everyone slept, and a pink flash when a camera or speaker starts streaming",
+                    "Who's home: see whose phone is home and since when",
+                    "Two gauges on the router tell Wi-Fi trouble from internet-provider trouble, plus a Wi-Fi channel meter",
+                    "Close UPnP holes in one click, and get told when your router's DNS or open ports change",
+                    "Data limits per device, automations to Discord, Telegram, Slack, Home Assistant or a script, and pan/tilt for cameras"
                 ]
             },
             {
