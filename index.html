@@ -92,7 +92,7 @@ Promise.all([getJSON('games.json'), getJSON('apps.json'), getJSON('site/cards.js
   const words = x => (x.name + ' ' + x.tagline + ' ' + (x.description || x.intro || '')).toLowerCase();
   $('gameCards').innerHTML = games.map(g => { const c = cards[g.id] || {}; return `
     <a class="card game" href="${pageOf('game', g.id)}"${style(g.id)} data-w="${esc(words(g))}">
-      <div class="txt"><img class="ic" src="${esc(g.icon)}" alt=""><h3>${esc(g.name)}</h3><p class="tl">${esc(g.tagline)}</p><span class="go">▶ Play now</span></div>
+      <div class="txt"><img class="ic" src="${esc(g.icon)}" alt=""><h3>${esc(g.name)}</h3><p class="tl">${esc(g.tagline)}</p><span class="go">${g.play ? '▶ Play now' : '⬇ Get it free'}</span></div>
       ${c.shot ? `<div class="pv${c.landscape ? ' land' : ''}"><img src="${esc(c.shot)}" alt="" loading="lazy"></div>` : ''}
     </a>`; }).join('');
   $('appCards').innerHTML = apps.map(a => `

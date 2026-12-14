@@ -166,5 +166,31 @@
         "icon":  "icons/sweet-cascade.svg",
         "qr":  "qr/sweet-cascade.svg",
         "added":  "2026-12-06"
+    },
+    {
+        "id":  "god-the-beginning",
+        "name":  "God, the Beginning",
+        "tagline":  "Shape a living world and lead your people",
+        "description":  "A god game on a little planet you can spin and zoom from space down to the trees. Your villagers chop wood, build huts and have children by themselves; you raise land, grow forests, lead your Herald and crash stars down. Three rival tribes and their gods want the world too. For Windows; no ads, no purchases.",
+        "version":  "1.0.0",
+        "icon":  "icons/god-the-beginning.svg",
+        "added":  "2026-12-14",
+        "scores":  false,
+        "downloads":  [
+                          {
+                              "platform":  "Windows",
+                              "repo":  "devliquid/god-the-beginning-releases",
+                              "needs":  "Windows 10 or 11, 64-bit",
+                              "fallbackVersion":  "1.0.0",
+                              "files":  [
+                                            {
+                                                "label":  "Download for Windows",
+                                                "asset":  "^GodTheBeginning-[0-9.]+-win-x64\\.zip$",
+                                                "fallback":  "https://github.com/devliquid/god-the-beginning-releases/releases/download/v1.0.0/GodTheBeginning-1.0.0-win-x64.zip",
+                                                "note":  "unzip it and run GodTheBeginning.exe"
+                                            }
+                                        ]
+                          }
+                      ]
     }
 ]

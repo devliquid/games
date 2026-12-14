@@ -26,6 +26,8 @@ const others = (list, kind, id) => `<div class="others">${list.filter(x => x.id 
 
 // ===================================================================== games
 function gamePage(g, data, games) {
+  // A computer game (downloads instead of an APK and a phone to play in), maybe without a scoreboard.
+  const scores = g.scores !== false, pc = !g.apk && (g.downloads || []).length > 0, big = (data.shots[1] || data.shots[0] || {}).src;
   return `<main class="wrap">
   <div class="hero${data.landscape ? ' app' : ''}">
     <div>
@@ -33,14 +35,17 @@ function gamePage(g, data, games) {
       <p class="lead">${esc(g.description)}</p>
       <div class="actions">
         ${g.apk ? `<a class="btn" href="${esc(g.apk)}">⬇ Download for Android</a>` : ''}
+        ${pc ? `<a class="btn" href="javascript:void 0" data-go="get">⬇ Get it for ${esc(g.downloads.map(d => d.platform).join(' and '))}</a>` : ''}
         ${g.play ? `<a class="btn ghost" href="${esc(g.play)}">Play full screen</a>` : ''}
-        <a class="btn ghost" href="javascript:void 0" data-go="scores">🏆 Scoreboard</a>
+        ${pc && data.shots.length ? '<a class="btn ghost" href="javascript:void 0" data-go="shots">See it in action</a>' : ''}
+        ${scores ? '<a class="btn ghost" href="javascript:void 0" data-go="scores">🏆 Scoreboard</a>' : ''}
       </div>
-      <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''} · Free, no ads</div>
+      <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}${pc ? ' · ' + esc(g.downloads[0].needs) : ''} · Free, no ads</div>
       ${g.qr && g.apk ? `<div class="qr"><img src="${esc(g.qr)}" alt="QR code to download ${esc(g.name)} for Android">
         <p><b>On a computer?</b><br>Scan this with your Android phone’s camera to put the game straight on the phone.</p></div>` : ''}
-      <div class="chips"><span>No ads</span><span>No purchases</span><span>Online scoreboard</span><span>Works offline</span><span>Updates itself</span></div>
+      <div class="chips">${pc ? g.downloads.map(d => `<span>${esc(d.platform)}</span>`).join('') : ''}<span>No ads</span><span>No purchases</span>${scores ? '<span>Online scoreboard</span>' : ''}<span>Works offline</span><span>Updates itself</span></div>
     </div>
+    ${!g.play && big ? `<div class="stage"><button class="shotbig" data-shot="${Math.max(0, data.shots.findIndex(s => s.src === big))}" aria-label="Bigger picture" style="padding:0;border:0;background:none;cursor:zoom-in;width:100%"><img src="${esc(big)}" alt="${esc(g.name)}" style="display:block;width:100%;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);box-shadow:0 20px 50px #0006"></button></div>` : ''}
     ${g.play ? `<div class="stage" id="stage">
       <div class="phone-box" id="phoneBox"></div>
       <div class="ph-ctrl">
@@ -52,11 +57,15 @@ function gamePage(g, data, games) {
     </div>` : ''}
   </div>
 
-  ${data.shots.length ? `<section class="block"><h2>See it in action</h2><p class="sub">What every part of ${esc(g.name)} does. Tap a picture to see it bigger.</p>${gallery(data, data.landscape)}</section>` : ''}
+  ${data.shots.length ? `<section class="block" id="shots"><h2>See it in action</h2><p class="sub">What every part of ${esc(g.name)} does. Tap a picture to see it bigger.</p>${gallery(data, data.landscape)}</section>` : ''}
 
-  <section class="block" id="scores"><h2>🏆 Scoreboard</h2>
+  ${pc ? `<section class="block" id="get"><h2>Get ${esc(g.name)}</h2><p class="sub">Free, with no ads and nothing to buy. It keeps itself up to date.</p>
+    <div class="dl">${g.downloads.map((d, di) => dlCard(g, d, di)).join('')}</div>
+    ${helpBoxes(g)}</section>` : ''}
+
+  ${scores ? `<section class="block" id="scores"><h2>🏆 Scoreboard</h2>
     <p class="sub">The first time you play, the game asks for a nickname and a 4-digit PIN. Use the same name and PIN in every game to keep your scores together.</p>
-    <div id="board"></div></section>
+    <div id="board"></div></section>` : ''}
 
   ${g.apk ? `<section class="block"><h2>Installing on Android</h2>
     <ol>
@@ -72,8 +81,9 @@ function gamePage(g, data, games) {
 }
 
 function wireGame(g, data) {
-  scoreboard($('board'), g.id);
-  document.querySelector('[data-go="scores"]').addEventListener('click', () => $('scores').scrollIntoView());
+  if (g.scores !== false) scoreboard($('board'), g.id);
+  for (const b of document.querySelectorAll('[data-go]')) b.addEventListener('click', () => $(b.dataset.go).scrollIntoView());
+  if (g.downloads) wireDownloads(g);
   if (!g.play) return;
   const box = $('phoneBox');
   let land = !!data.landscape, frame = null;
@@ -129,7 +139,7 @@ const HELP = [
   { plat: 'Windows', title: 'Help installing on Windows', html: `<ol>
     <li>Click <b>Download for Windows</b> and open the file when it has downloaded. If it’s a <b>.zip</b>, open it, click <b>Extract all</b>, then open the app inside.</li>
     <li>If Windows says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Windows says this about apps from small makers that haven’t bought a code-signing certificate.</li>
-    <li>Follow the installer. The app keeps itself up to date after that.</li></ol>` },
+    <li>Follow the installer, or for a .zip, run the program inside the folder you extracted. It keeps itself up to date after that.</li></ol>` },
   { plat: 'Linux', title: 'Help installing on Linux', linux: true },
   { plat: 'Android', title: 'Help installing on Android', html: `<ol>
     <li>Tap the Android download button on your phone or tablet.</li>

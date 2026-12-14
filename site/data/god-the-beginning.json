@@ -1,0 +1,64 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#070a18",
+    "bg2": "#15204a",
+    "surface": "#0f1530",
+    "ink": "#f4ebd9",
+    "mute": "#b9b2a4",
+    "accent": "#ffc857",
+    "accent2": "#5fc4e0",
+    "onAccent": "#2b3550",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "site/shots/god-the-beginning/1.jpg",
+      "title": "Your own little world",
+      "text": "The title menu over a slowly turning globe. Carry on with your saved world or make a brand-new one."
+    },
+    {
+      "src": "site/shots/god-the-beginning/2.jpg",
+      "title": "A whole planet",
+      "text": "Seas, beaches, forests and snowy peaks, with day and night and drifting clouds. Turn it any way and zoom from space down to the trees."
+    },
+    {
+      "src": "site/shots/god-the-beginning/3.jpg",
+      "title": "Villages that live on their own",
+      "text": "Villagers chop wood, carry it home, build huts, sleep in them at night, have children and send settlers off to start new villages."
+    },
+    {
+      "src": "site/shots/god-the-beginning/4.jpg",
+      "title": "Your Herald",
+      "text": "Your leader on the ground. Call your people to follow and they gather round to pray, which gives you faith faster."
+    },
+    {
+      "src": "site/shots/god-the-beginning/5.jpg",
+      "title": "Starfall",
+      "text": "Eight powers paid for in faith. Raise and lower land, grow forests, bless your people, or crash a star into a rival village."
+    },
+    {
+      "src": "site/shots/god-the-beginning/6.jpg",
+      "title": "Into battle",
+      "text": "Lead your followers into a rival village. They fight its people and tear down and burn its huts."
+    },
+    {
+      "src": "site/shots/god-the-beginning/7.jpg",
+      "title": "A war party at night",
+      "text": "Ten warriors gather around the Herald. The tribes panel keeps count of everyone on the globe."
+    },
+    {
+      "src": "site/shots/god-the-beginning/8.jpg",
+      "title": "Pick your rivals",
+      "text": "Every new world is a different planet. Choose Gentle, Fair or Fierce rival gods."
+    },
+    {
+      "src": "site/shots/god-the-beginning/9.jpg",
+      "title": "The world is yours",
+      "text": "Win when every rival tribe has fallen. Lose if yours does."
+    }
+  ]
+}
