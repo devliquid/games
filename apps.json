@@ -985,19 +985,22 @@
             "apps/netorbit/screenshot-4.jpg",
             "apps/netorbit/screenshot-5.jpg",
             "apps/netorbit/screenshot-6.jpg",
-            "apps/netorbit/screenshot-7.jpg"
+            "apps/netorbit/screenshot-7.jpg",
+            "apps/netorbit/screenshot-8.jpg",
+            "apps/netorbit/screenshot-9.jpg",
+            "apps/netorbit/screenshot-10.jpg"
         ],
         "downloads": [
             {
                 "platform": "Windows",
                 "repo": "devliquid/netorbit-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.2.0",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^NetOrbit-setup-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.1.0/NetOrbit-setup-x64.exe",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.2.0/NetOrbit-setup-x64.exe",
                         "note": "run it and follow the steps; for live traffic also install the free Npcap from npcap.com"
                     }
                 ]
@@ -1006,18 +1009,18 @@
                 "platform": "Linux",
                 "repo": "devliquid/netorbit-releases",
                 "needs": "64-bit Linux",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.2.0",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^NetOrbit-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.1.0/NetOrbit-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.2.0/NetOrbit-x86_64.AppImage",
                         "note": "AppImage for any distro"
                     },
                     {
                         "label": ".deb for Ubuntu, Mint, Debian",
                         "asset": "^netorbit_[0-9.]+_amd64\\.deb$",
-                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.1.0/netorbit_0.1.0_amd64.deb"
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.2.0/netorbit_0.2.0_amd64.deb"
                     }
                 ]
             }
@@ -1032,6 +1035,16 @@
                     "Rename, pick an icon, add tags like Kids or IoT, and filter the map by tag",
                     "A pop-up when a new device joins, or when a starred one goes offline",
                     "Unknown guests' phones tidy themselves into an Inactive drawer after a week"
+                ]
+            },
+            {
+                "title": "Cameras and family",
+                "items": [
+                    "Watch your cameras' live video right in NetOrbit, with a big view; cameras recorded by WatchGrid open there in one click",
+                    "Bedtimes: pause a device's internet at set times every week, like school nights for a tablet",
+                    "Data use per day and per device, with a monthly cap that warns you at 80% and 100%",
+                    "Alerts by email with a weekly summary, and a password-protected phone view on your home Wi-Fi",
+                    "Mesh points on the map with their devices around them; napping phones and plugs don't count as outages"
                 ]
             },
             {
@@ -1050,12 +1063,13 @@
                     "Checks certificates, looks up known bugs for a model (NVD and CISA), and tests your router's factory password",
                     "Copycat Wi-Fi detector for networks pretending to be yours",
                     "Pause one device's internet for 5 minutes, an hour or until tonight",
-                    "Ping, traceroute, Wake-on-LAN, SSH, Remote Desktop and the web admin page one click away"
+                    "Ping, traceroute, Wake-on-LAN, SSH, Remote Desktop and the web admin page one click away",
+                    "A weekly check of your router and mesh points for newly known security problems, and app fingerprints (JA3 / JA4) per device"
                 ]
             }
         ],
         "footer": [
-            "No account, no ads, no tracking. NetOrbit updates itself, and every update is checked before it is installed.",
+            "No account, no ads, no tracking. In 20 languages. NetOrbit updates itself, and every update is checked before it is installed.",
             "Live traffic for every device on Windows needs the free Npcap driver from npcap.com, which NetOrbit links to; everything else works without it. Use NetOrbit only on networks you own or look after."
         ],
         "more": {
