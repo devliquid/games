@@ -969,5 +969,98 @@
             "label": "All downloads",
             "url": "https://github.com/devliquid/shareyard-releases/releases/latest"
         }
+    },
+    {
+        "id": "netorbit",
+        "name": "NetOrbit",
+        "tagline": "See every device on your home network, live",
+        "icon": "apps/netorbit/icon.png",
+        "banner": "apps/netorbit/banner.jpg",
+        "wideShots": true,
+        "manual": "https://github.com/devliquid/netorbit-releases/releases/latest/download/NetOrbit-Guide.pdf",
+        "screenshots": [
+            "apps/netorbit/screenshot-1.jpg",
+            "apps/netorbit/screenshot-2.jpg",
+            "apps/netorbit/screenshot-3.jpg",
+            "apps/netorbit/screenshot-4.jpg",
+            "apps/netorbit/screenshot-5.jpg",
+            "apps/netorbit/screenshot-6.jpg",
+            "apps/netorbit/screenshot-7.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/netorbit-releases",
+                "needs": "Windows 10 or 11, 64-bit",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^NetOrbit-setup-x64\\.exe$",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.1.0/NetOrbit-setup-x64.exe",
+                        "note": "run it and follow the steps; for live traffic also install the free Npcap from npcap.com"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/netorbit-releases",
+                "needs": "64-bit Linux",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^NetOrbit-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.1.0/NetOrbit-x86_64.AppImage",
+                        "note": "AppImage for any distro"
+                    },
+                    {
+                        "label": ".deb for Ubuntu, Mint, Debian",
+                        "asset": "^netorbit_[0-9.]+_amd64\\.deb$",
+                        "fallback": "https://github.com/devliquid/netorbit-releases/releases/download/v0.1.0/netorbit_0.1.0_amd64.deb"
+                    }
+                ]
+            }
+        ],
+        "intro": "NetOrbit draws your home network as a map: your router in the middle and every phone, TV, camera and gadget as a bubble around it. Bubbles grow when a device is busy, moving dots show uploads and downloads, and a ring around the router shows how healthy your internet is right now.",
+        "sections": [
+            {
+                "title": "Know what's on your network",
+                "items": [
+                    "Finds every device and names it from its maker, its own announcements and how it asks for an address",
+                    "Phones with private (random) addresses get their own label, and you can link them to the phone you already named",
+                    "Rename, pick an icon, add tags like Kids or IoT, and filter the map by tag",
+                    "A pop-up when a new device joins, or when a starred one goes offline",
+                    "Unknown guests' phones tidy themselves into an Inactive drawer after a week"
+                ]
+            },
+            {
+                "title": "Traffic and internet health",
+                "items": [
+                    "Live speed per device, what kind of traffic it is, and which countries and companies it talks to",
+                    "DNS log with ads and trackers marked, and a warning for devices that phone home too often",
+                    "Speed test with a bufferbloat grade: how much lag appears when the line is busy",
+                    "Uptime history and a time-machine slider to see the map at any moment"
+                ]
+            },
+            {
+                "title": "Security check",
+                "items": [
+                    "Finds open doors like Telnet, unencrypted logins and open camera streams, with a plain fix for each",
+                    "Checks certificates, looks up known bugs for a model (NVD and CISA), and tests your router's factory password",
+                    "Copycat Wi-Fi detector for networks pretending to be yours",
+                    "Pause one device's internet for 5 minutes, an hour or until tonight",
+                    "Ping, traceroute, Wake-on-LAN, SSH, Remote Desktop and the web admin page one click away"
+                ]
+            }
+        ],
+        "footer": [
+            "No account, no ads, no tracking. NetOrbit updates itself, and every update is checked before it is installed.",
+            "Live traffic for every device on Windows needs the free Npcap driver from npcap.com, which NetOrbit links to; everything else works without it. Use NetOrbit only on networks you own or look after."
+        ],
+        "more": {
+            "label": "All downloads",
+            "url": "https://github.com/devliquid/netorbit-releases/releases/latest"
+        }
     }
 ]
