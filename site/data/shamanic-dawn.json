@@ -1,0 +1,69 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#070a18",
+    "bg2": "#15204a",
+    "surface": "#0f1530",
+    "ink": "#f4ebd9",
+    "mute": "#b9b2a4",
+    "accent": "#ffc857",
+    "accent2": "#5fc4e0",
+    "onAccent": "#2b3550",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "site/shots/shamanic-dawn/1.jpg",
+      "title": "A new dawn",
+      "text": "The title menu over a slowly turning globe. Carry on with your saved world or make a brand-new one."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/2.jpg",
+      "title": "A whole planet",
+      "text": "Seas, beaches, forests and snowy peaks, with day and night and drifting clouds. Turn it any way you like and zoom from space down to the trees."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/3.jpg",
+      "title": "Your Herald casts",
+      "text": "Pick a power and click. Your Herald holds up the staff and throws it there, and the crystal takes the colour of the power."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/4.jpg",
+      "title": "Villages that live on their own",
+      "text": "People chop wood, build huts, have children and send settlers off. Here a priest has just brought three rival villagers home."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/5.jpg",
+      "title": "Building a hut",
+      "text": "Huts go up in stages, with a hammer and the logs people carried home."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/6.jpg",
+      "title": "Wolves",
+      "text": "Wild wolves hunt your people until a warrior tames one with meat. The best guards become alphas that fight beside a warrior."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/7.jpg",
+      "title": "Milking time",
+      "text": "Every village keeps a few cows. A drink of milk heals people and makes them quicker for a while."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/8.jpg",
+      "title": "The training ground",
+      "text": "Grown villages train villagers into warriors, who guard the huts and march with the Herald."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/9.jpg",
+      "title": "Night by the fire",
+      "text": "Windows light up, people head home and the campfires burn."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/10.jpg",
+      "title": "Starfall",
+      "text": "Faith buys eight powers. This one crashes a star into a rival village."
+    }
+  ]
+}

@@ -83,10 +83,10 @@
   "landscape": false,
   "demo": true
  },
- "god-the-beginning": {
+ "shamanic-dawn": {
   "style": "--bg:#070a18;--bg2:#15204a;--surface:#0f1530;--ink:#f4ebd9;--mute:#b9b2a4;--accent:#ffc857;--accent2:#5fc4e0;--on:#2b3550;--font:\"Segoe UI\", system-ui, sans-serif;--r:12px;color-scheme:dark",
   "font": "",
-  "shot": "site/shots/god-the-beginning/3.jpg",
+  "shot": "site/shots/shamanic-dawn/3.jpg",
   "landscape": true,
   "demo": true
  },

@@ -61,13 +61,29 @@ for (const [kind, list] of [['game', games], ['app', apps]]) for (const item of 
   fs.writeFileSync(path.join(dir, 'index.html'), page(kind, item, data));
   const t = { ...FALLBACK, ...data.theme };
   cards[item.id] = { style: vars(t), font: fontFace(t), shot: ((kind === 'game' ? data.shots[Math.min(2, data.shots.length - 1)] : data.shots.find(s => !s.device || s.device === 'phone')) || data.shots[0] || {}).src || '', landscape: !!data.landscape, demo: data.shots.length > 0 };
+  // an item that was renamed: its old address ("was" in games.json or apps.json) leads to the new page
+  for (const old of item.was || []) {
+    const od = path.join(ROOT, kind, old);
+    fs.mkdirSync(od, { recursive: true });
+    fs.writeFileSync(path.join(od, 'index.html'), `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>${esc(item.name)}</title>
+<meta http-equiv="refresh" content="0; url=../${item.id}/">
+<link rel="canonical" href="${SITE}${kind}/${item.id}/">
+</head>
+<body><a href="../${item.id}/">This is now called ${esc(item.name)}</a></body>
+</html>
+`);
+  }
   if (data.missing) console.warn(`  ${item.id}: no site/data/${item.id}.json yet, using plain colours`);
   n++;
 }
 // pages of games or apps that are no longer listed
 for (const [kind, list] of [['game', games], ['app', apps]]) {
   const dir = path.join(ROOT, kind); if (!fs.existsSync(dir)) continue;
-  for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d)) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
+  for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d || (x.was || []).includes(d))) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
 }
 fs.writeFileSync(path.join(ROOT, 'site', 'cards.json'), JSON.stringify(cards, null, 1) + '\n');
 console.log(`Made ${n} pages and site/cards.json`);
