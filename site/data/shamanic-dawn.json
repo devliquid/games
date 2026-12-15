@@ -23,7 +23,7 @@
     {
       "src": "site/shots/shamanic-dawn/2.jpg",
       "title": "A whole planet",
-      "text": "Seas, beaches, forests and snowy peaks, with day and night and drifting clouds. Turn it any way you like and zoom from space down to the trees."
+      "text": "Seas, beaches, open plains, forests and a few ranges of mountains, with day and night and drifting clouds. Turn it any way you like and zoom from space down to the trees."
     },
     {
       "src": "site/shots/shamanic-dawn/3.jpg",
@@ -33,7 +33,7 @@
     {
       "src": "site/shots/shamanic-dawn/4.jpg",
       "title": "Villages that live on their own",
-      "text": "People chop wood, build huts, have children and send settlers off. Here a priest has just brought three rival villagers home."
+      "text": "People chop wood, build huts, have children and send settlers off. You can order a watchtower, a boatyard and more."
     },
     {
       "src": "site/shots/shamanic-dawn/5.jpg",
@@ -52,8 +52,8 @@
     },
     {
       "src": "site/shots/shamanic-dawn/8.jpg",
-      "title": "The training ground",
-      "text": "Grown villages train villagers into warriors, who guard the huts and march with the Herald."
+      "title": "A trade for everyone",
+      "text": "Train warriors, fire slingers, priests and spies, or send people to pray at an ancient landmark. Balloons and boats carry them over the sea."
     },
     {
       "src": "site/shots/shamanic-dawn/9.jpg",
@@ -62,8 +62,18 @@
     },
     {
       "src": "site/shots/shamanic-dawn/10.jpg",
-      "title": "Starfall",
-      "text": "Faith buys eight powers. This one crashes a star into a rival village."
+      "title": "Fire Mountain",
+      "text": "One of four great spells. A mountain rises out of the plain and throws fire around it."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/11.jpg",
+      "title": "Lightning",
+      "text": "Your Herald has eleven spells. This one strikes a band of raiders."
+    },
+    {
+      "src": "site/shots/shamanic-dawn/12.jpg",
+      "title": "Wanderers",
+      "text": "Wild people camp between the tribes. Cast Awaken near them and they join you."
     }
   ]
 }

@@ -172,8 +172,8 @@
         "was":  ["god-the-beginning"],
         "name":  "Shamanic Dawn",
         "tagline":  "Shape a living world and lead your people",
-        "description": "A god game on a little planet you can turn any way and zoom from space down to the trees. Your villagers chop wood, build huts and raise cows by themselves; warriors tame wolves and priests win rival people over. You shape the land and your Herald throws your powers from a crystal staff. Three rival tribes and their gods want the world too. For Windows and Linux; no ads, no purchases. It used to be called God, the Beginning.",
-        "version":  "1.1.0",
+        "description": "A god game on a little planet you can turn any way and zoom from space down to the trees. Your villagers chop wood, build huts and raise cows by themselves. You shape the land, and your Herald casts spells from a crystal staff, from Healing Light to Fire Mountain. Train warriors, priests and spies, win over Wanderers, sail or fly across the sea, and pray at ancient landmarks. Three rival tribes and their gods want the world too. For Windows and Linux; no ads, no purchases. It used to be called God, the Beginning.",
+        "version":  "1.2.0",
         "icon":  "icons/shamanic-dawn.svg",
         "added":  "2026-12-14",
         "scores":  false,
@@ -182,18 +182,18 @@
                               "platform":  "Windows",
                               "repo":  "devliquid/shamanic-dawn-releases",
                               "needs":  "Windows 10 or 11, 64-bit",
-                              "fallbackVersion":  "1.1.0",
+                              "fallbackVersion":  "1.2.0",
                               "files":  [
                                             {
                                                 "label":  "Download for Windows",
                                                 "asset":  "^ShamanicDawn-Setup-[0-9.]+\\.exe$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.1.0/ShamanicDawn-Setup-1.1.0.exe",
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.2.0/ShamanicDawn-Setup-1.2.0.exe",
                                                 "note":  "installer: run it and follow the steps, no administrator needed"
                                             },
                                             {
                                                 "label":  ".zip to unzip and play without installing",
                                                 "asset":  "^ShamanicDawn-[0-9.]+-win-x64\\.zip$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.1.0/ShamanicDawn-1.1.0-win-x64.zip"
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.2.0/ShamanicDawn-1.2.0-win-x64.zip"
                                             }
                                         ]
                           },
@@ -201,12 +201,12 @@
                               "platform":  "Linux",
                               "repo":  "devliquid/shamanic-dawn-releases",
                               "needs":  "64-bit Linux with OpenGL 4.5 or Vulkan",
-                              "fallbackVersion":  "1.1.0",
+                              "fallbackVersion":  "1.2.0",
                               "files":  [
                                             {
                                                 "label":  "Download for Linux",
                                                 "asset":  "^ShamanicDawn-[0-9.]+-x86_64\\.AppImage$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.1.0/ShamanicDawn-1.1.0-x86_64.AppImage",
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.2.0/ShamanicDawn-1.2.0-x86_64.AppImage",
                                                 "note":  "AppImage for any distro: make it runnable, then double-click it"
                                             }
                                         ]
