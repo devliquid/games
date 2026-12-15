@@ -40,7 +40,7 @@ function gamePage(g, data, games) {
         ${pc && data.shots.length ? '<a class="btn ghost" href="javascript:void 0" data-go="shots">See it in action</a>' : ''}
         ${scores ? '<a class="btn ghost" href="javascript:void 0" data-go="scores">🏆 Scoreboard</a>' : ''}
       </div>
-      <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}${pc ? ' · ' + esc(g.downloads[0].needs) : ''} · Free, no ads</div>
+      <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}${pc ? ' · ' + esc(g.downloads.length > 1 ? 'for ' + g.downloads.map(d => d.platform).join(' and ') : g.downloads[0].needs) : ''} · Free, no ads</div>
       ${g.qr && g.apk ? `<div class="qr"><img src="${esc(g.qr)}" alt="QR code to download ${esc(g.name)} for Android">
         <p><b>On a computer?</b><br>Scan this with your Android phone’s camera to put the game straight on the phone.</p></div>` : ''}
       <div class="chips">${pc ? g.downloads.map(d => `<span>${esc(d.platform)}</span>`).join('') : ''}<span>No ads</span><span>No purchases</span>${scores ? '<span>Online scoreboard</span>' : ''}<span>Works offline</span><span>Updates itself</span></div>
