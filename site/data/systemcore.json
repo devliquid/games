@@ -1,0 +1,809 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#060a10",
+    "bg2": "#02060a",
+    "surface": "#0b121c",
+    "ink": "#cfe9f5",
+    "mute": "#6f93a9",
+    "accent": "#27e1ff",
+    "accent2": "#2bff88",
+    "onAccent": "#060a10",
+    "font": "\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/systemcore/screenshot-1.jpg",
+      "title": "Your whole computer on one page",
+      "text": "Every part with how it's doing, and what needs a look at the top. Click anything to see more.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-2.jpg",
+      "title": "Live readings",
+      "text": "Temperature, load, speed and power as they happen, with the lowest and highest of every sensor below.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-3.jpg",
+      "title": "The advisor",
+      "text": "What holds this computer back and how to fix it, plus the upgrades that would fit its open slots.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-4.jpg",
+      "title": "Heat test",
+      "text": "One minute at full power. Here the processor gets too hot and slows itself down by 13%.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-5.jpg",
+      "title": "Drive health",
+      "text": "How much life each drive has left, how long it has run, and a warning when one starts to fail.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-6.jpg",
+      "title": "Memory",
+      "text": "Each stick with its part number. This kit is made for 6000 but runs at 4800, and System Core says how to fix that.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-7.jpg",
+      "title": "Graphics",
+      "text": "The card, its driver and temperature, and the monitor, which turns out to be stuck at 60 Hz.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-8.jpg",
+      "title": "Drivers and BIOS",
+      "text": "What you have next to the newest one, with a button to the maker's own page.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-9.jpg",
+      "title": "In your game and by the clock",
+      "text": "Pick the numbers to show on top of your game, where they sit, and which ones go next to the clock.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 71.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Reports and sharing"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/screenshot-10.jpg",
+      "title": "Share or save a report",
+      "text": "Send a link to whoever helps you, or save a PDF. Names and serial numbers stay out.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 7.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 11.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 14.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 65.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Heat test"
+        },
+        {
+          "x": 0.6,
+          "y": 36.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 27,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 5,
+          "label": "Memory"
+        },
+        {
+          "x": 0.6,
+          "y": 33.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 6,
+          "label": "Graphics"
+        },
+        {
+          "x": 0.6,
+          "y": 52.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Drivers and BIOS"
+        },
+        {
+          "x": 0.6,
+          "y": 74.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 8,
+          "label": "Overlay and tray"
+        }
+      ]
+    }
+  ]
+}
