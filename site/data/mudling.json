@@ -125,7 +125,7 @@
     {
       "src": "apps/mudling/screenshot-6.jpg",
       "title": "Split by color",
-      "text": "Split cuts the model into its colors, each a solid piece of its own. Pull them apart to look, then export them all in one go.",
+      "text": "Split takes a color off the model: its pieces glide down and line up beside it on the plate. Do one color at a time or all of them, then export everything in one go.",
       "hotspots": []
     }
   ]
