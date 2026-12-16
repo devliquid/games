@@ -1118,7 +1118,7 @@
                 ]
             }
         ],
-        "intro": "Mudling is a ball of clay on your screen. Push, pull, pinch and smooth it into creatures, faces, figures or anything else, then save it for a 3D printer or a game. There is nothing to install: it opens in your browser and is ready to sculpt.",
+        "intro": "Mudling is digital clay on your screen. Push, pull, pinch and smooth it into creatures, faces, figures or anything else, then save it for a 3D printer or a game. There is nothing to install: it opens in your browser with a painted wolf to play with, or you can start fresh from a ball of clay.",
         "sections": [
             {
                 "title": "Sculpt like clay",
@@ -1155,7 +1155,7 @@
                 {
                     "brand": "1. Open it",
                     "works": "Click Open Mudling",
-                    "how": "It opens in a new tab with clay ready to go. No account and nothing to install."
+                    "how": "It opens in a new tab with a wolf ready to sculpt on. For fresh clay, choose File, New sphere. No account and nothing to install."
                 },
                 {
                     "brand": "2. Sculpt",
