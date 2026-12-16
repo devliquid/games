@@ -128,5 +128,47 @@
       "text": "Split takes a color off the model: its pieces glide down and line up beside it on the plate. Do one color at a time or all of them, then export everything in one go.",
       "hotspots": []
     }
+  ],
+  "models": [
+    {
+      "src": "apps/mudling/model-1.jpg",
+      "title": "Alpha Wolf",
+      "text": "War paint, feathers and a harness of bones and teeth. He's waiting for you when you open Mudling."
+    },
+    {
+      "src": "apps/mudling/model-2.jpg",
+      "title": "Shaman",
+      "text": "A horned mask, a fur collar and layers of painted cloth."
+    },
+    {
+      "src": "apps/mudling/model-3.jpg",
+      "title": "Ritual circle",
+      "text": "Stone pillars, red banners and a glowing circle in the middle."
+    },
+    {
+      "src": "apps/mudling/model-4.jpg",
+      "title": "Root hut",
+      "text": "A stone hut with a grass roof and trees growing out of the top."
+    },
+    {
+      "src": "apps/mudling/model-5.jpg",
+      "title": "Great drum",
+      "text": "A big drum roped between two painted posts."
+    },
+    {
+      "src": "apps/mudling/model-6.jpg",
+      "title": "Carved mug",
+      "text": "Carved wood with a rope-tied branch for a handle."
+    },
+    {
+      "src": "apps/mudling/model-7.jpg",
+      "title": "Tribal axe",
+      "text": "A painted stone blade, a skull and a leather-wrapped handle."
+    },
+    {
+      "src": "apps/mudling/model-8.jpg",
+      "title": "Autumn tree",
+      "text": "Leaves in red, orange and gold."
+    }
   ]
 }

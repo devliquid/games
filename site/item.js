@@ -21,6 +21,27 @@
 const gallery = (data, land) => data.shots.length ? `<div class="gallery${land ? ' land' : ''}">${data.shots.map((s, i) => `<figure>
   <button data-shot="${i}" aria-label="Bigger picture: ${esc(s.title)}"><img src="${esc(s.src)}" alt="${esc(s.title)}" loading="lazy"></button>
   <figcaption><b>${esc(s.title)}</b><span>${esc(s.text)}</span></figcaption></figure>`).join('')}</div>` : '';
+// "models" in site/data/<id>.json: a row of big pictures to swipe or step through
+const modelRow = list => `<section class="block" id="models"><div class="sechead"><div><h2>Models</h2><p>Swipe or use the arrows to look through them. Tap one to see it bigger.</p></div>
+    <div class="rownav"><span class="step" id="modelStep">1 of ${list.length}</span><button class="btn ghost" id="modelPrev" aria-label="Previous model">‹</button><button class="btn ghost" id="modelNext" aria-label="Next model">›</button></div></div>
+  <div class="modelrow" id="modelRow" tabindex="0" role="group" aria-label="Models">${list.map((s, i) => `<figure>
+  <button data-model="${i}" aria-label="Bigger picture: ${esc(s.title)}"><img src="${esc(s.src)}" alt="${esc(s.title)}"${i > 1 ? ' loading="lazy"' : ''}></button>
+  <figcaption><b>${esc(s.title)}</b><span>${esc(s.text)}</span></figcaption></figure>`).join('')}</div></section>`;
+function wireModels(list) {
+  const row = $('modelRow'), figs = [...row.children];
+  const left = f => Math.min(f.offsetLeft - figs[0].offsetLeft, row.scrollWidth - row.clientWidth);
+  let at = 0;
+  const show = () => { $('modelStep').textContent = `${at + 1} of ${list.length}`; $('modelPrev').disabled = at === 0; $('modelNext').disabled = at === list.length - 1; };
+  const go = n => { at = Math.max(0, Math.min(list.length - 1, n)); row.scrollTo({ left: left(figs[at]), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); show(); };
+  // which one is in front after a swipe
+  let t; row.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(() => {
+    if (Math.abs(left(figs[at]) - row.scrollLeft) < 4) return;
+    at = figs.reduce((b, f, i) => Math.abs(left(f) - row.scrollLeft) < Math.abs(left(figs[b]) - row.scrollLeft) ? i : b, 0); show(); }, 120); });
+  $('modelPrev').addEventListener('click', () => go(at - 1)); $('modelNext').addEventListener('click', () => go(at + 1));
+  row.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); go(at + d); } });
+  for (const b of row.querySelectorAll('[data-model]')) b.addEventListener('click', () => zoomOpen(list, +b.dataset.model));
+  show();
+}
 const others = (list, kind, id) => `<div class="others">${list.filter(x => x.id !== id).map(x =>
   `<a href="${pageOf(kind, x.id)}" title="${esc(x.tagline)}"><img src="${esc(x.icon)}" alt="" loading="lazy">${esc(x.name)}</a>`).join('')}</div>`;
 
@@ -182,6 +203,8 @@ function appPage(a, data, apps) {
     </div>
   </div>
 
+  ${(data.models || []).length ? modelRow(data.models) : ''}
+
   ${shots.length ? `<section class="block" id="demo"><div class="sechead"><div><h2>Try the demo</h2>
     <p>Click around ${esc(a.name)} right here. The glowing spots work like the real buttons; Next and Back walk you through everything.</p></div></div>
     <div class="demo" id="demoBox"></div><div class="thumbs" id="thumbs"></div></section>` : ''}
@@ -212,6 +235,7 @@ function wireApp(a, data) {
     list = list.filter(v => v.date); if (!list.length) return;
     $('changes').innerHTML = changesHtml(list); $('changes').hidden = false;
   }).catch(() => {});
+  if ((data.models || []).length) wireModels(data.models);
   if (data.shots.length) demo(a, data);
 }
 
