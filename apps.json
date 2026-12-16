@@ -1204,12 +1204,12 @@
                 "platform": "Windows",
                 "repo": "devliquid/systemcore-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.1.1",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^SystemCore-setup-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.0/SystemCore-setup-x64.exe",
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.1/SystemCore-setup-x64.exe",
                         "note": "run it and follow the steps; for processor temperature and fans also install the free PawnIO driver from pawnio.eu"
                     }
                 ]
@@ -1218,18 +1218,18 @@
                 "platform": "Linux",
                 "repo": "devliquid/systemcore-releases",
                 "needs": "64-bit Linux",
-                "fallbackVersion": "0.1.0",
+                "fallbackVersion": "0.1.1",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^SystemCore-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.0/SystemCore-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.1/SystemCore-x86_64.AppImage",
                         "note": "AppImage for any distro, updates itself"
                     },
                     {
                         "label": ".deb for Ubuntu, Mint, Debian",
                         "asset": "^SystemCore-amd64\\.deb$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.0/SystemCore-amd64.deb"
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.1/SystemCore-amd64.deb"
                     }
                 ]
             }
