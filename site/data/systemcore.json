@@ -22,107 +22,123 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -133,107 +149,123 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -244,218 +276,250 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
     {
       "src": "apps/systemcore/slow.jpg",
       "title": "Why is it slow?",
-      "text": "One click names what holds the computer up right now. Here Windows Update keeps the drive busy.",
+      "text": "One click names what holds the computer up right now, and checks the internet connection too. Here Windows Update keeps the drive busy.",
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -466,218 +530,425 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 22.9,
+          "y": 6.2,
+          "w": 8.7,
+          "h": 3.7,
+          "to": 5,
+          "label": "Monthly summary"
         }
       ]
     },
     {
-      "src": "apps/systemcore/diary.jpg",
-      "title": "The change diary",
-      "text": "New parts, drivers, updates and programs by date, next to the crashes, so you can see what came first.",
+      "src": "apps/systemcore/month.jpg",
+      "title": "The monthly summary",
+      "text": "What got worse, what went well and what changed, on one page that you can save as a PDF.",
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 7.2,
+          "h": 3.7,
+          "to": 4,
+          "label": "Health history"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/battery.jpg",
+      "title": "Battery history",
+      "text": "How much a laptop's battery still holds, and about when a new one is due.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
           "h": 3.2,
           "to": 9,
-          "label": "Heat test"
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 44.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 13,
+          "label": "Processor and memory"
+        },
+        {
+          "x": 0.6,
+          "y": 50.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 10,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 7.2,
+          "h": 3.7,
+          "to": 4,
+          "label": "Health history"
+        },
+        {
+          "x": 22.9,
+          "y": 6.2,
+          "w": 8.7,
+          "h": 3.7,
+          "to": 5,
+          "label": "Monthly summary"
         }
       ]
     },
@@ -688,218 +959,973 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
+          "y": 34.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 7,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 20.7,
+          "y": 6.2,
+          "w": 6.9,
+          "h": 3.7,
           "to": 8,
-          "label": "Speed test"
+          "label": "Change diary"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/diary.jpg",
+      "title": "The change diary",
+      "text": "New parts, drivers, updates and programs by date, next to the crashes, so you can see what came first.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
           "h": 3.2,
           "to": 9,
-          "label": "Heat test"
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 44.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 13,
+          "label": "Processor and memory"
+        },
+        {
+          "x": 0.6,
+          "y": 50.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 10,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 5,
+          "h": 3.7,
+          "to": 7,
+          "label": "Crashes"
         }
       ]
     },
     {
       "src": "apps/systemcore/games.jpg",
       "title": "A report after every game",
-      "text": "Speed, heat, and what held the game back, written when you quit.",
+      "text": "Speed, heat, and what held the game back. Put two side by side: here a new graphics driver made it 17% faster.",
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
+          "to": 7,
+          "label": "Changes and crashes"
         },
         {
           "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 11,
-          "label": "Memory"
-        },
-        {
-          "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/drives.jpg",
+      "title": "Drive health",
+      "text": "How much life each drive has left, how long it has run, and a warning when one starts to fail.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
           "h": 3.2,
           "to": 9,
-          "label": "Heat test"
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 44.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 13,
+          "label": "Processor and memory"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 22.2,
+          "y": 6.2,
+          "w": 7.7,
+          "h": 3.7,
+          "to": 11,
+          "label": "What fills them"
+        },
+        {
+          "x": 30.2,
+          "y": 6.2,
+          "w": 5.1,
+          "h": 3.7,
+          "to": 12,
+          "label": "Backups"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/space.jpg",
+      "title": "What fills a drive",
+      "text": "The biggest folders and files, and what grew since last time. It never deletes anything.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 44.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 13,
+          "label": "Processor and memory"
+        },
+        {
+          "x": 0.6,
+          "y": 50.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 10,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 6.5,
+          "h": 3.7,
+          "to": 10,
+          "label": "Drive health"
+        },
+        {
+          "x": 30.2,
+          "y": 6.2,
+          "w": 5.1,
+          "h": 3.7,
+          "to": 12,
+          "label": "Backups"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/backup.jpg",
+      "title": "Are my files backed up?",
+      "text": "Which drives a backup program covers. Here a drive with first faults has none, so that comes first.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 44.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 13,
+          "label": "Processor and memory"
+        },
+        {
+          "x": 0.6,
+          "y": 50.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 10,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 6.5,
+          "h": 3.7,
+          "to": 10,
+          "label": "Drive health"
+        },
+        {
+          "x": 22.2,
+          "y": 6.2,
+          "w": 7.7,
+          "h": 3.7,
+          "to": 11,
+          "label": "What fills them"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/memory.jpg",
+      "title": "Memory",
+      "text": "Each stick with its part number. This kit is made for 6000 but runs at 4800, and System Core says how to fix that.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 50.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 10,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -910,106 +1936,130 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 21.6,
+          "y": 6.2,
+          "w": 5.3,
+          "h": 3.7,
           "to": 15,
-          "label": "Drivers and BIOS"
-        },
-        {
-          "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
-        },
-        {
-          "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 9,
           "label": "Heat test"
         }
       ]
@@ -1021,329 +2071,139 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 5.9,
+          "h": 3.7,
+          "to": 14,
           "label": "Speed test"
-        }
-      ]
-    },
-    {
-      "src": "apps/systemcore/drives.jpg",
-      "title": "Drive health",
-      "text": "How much life each drive has left, how long it has run, and a warning when one starts to fail.",
-      "hotspots": [
-        {
-          "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 0,
-          "label": "Summary"
-        },
-        {
-          "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 1,
-          "label": "Live readings"
-        },
-        {
-          "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 2,
-          "label": "Advisor"
-        },
-        {
-          "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 3,
-          "label": "Why is it slow?"
-        },
-        {
-          "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 4,
-          "label": "Health history"
-        },
-        {
-          "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 7,
-          "label": "Game reports"
-        },
-        {
-          "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 11,
-          "label": "Memory"
-        },
-        {
-          "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
-        },
-        {
-          "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
-        },
-        {
-          "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
-        },
-        {
-          "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
-        }
-      ]
-    },
-    {
-      "src": "apps/systemcore/memory.jpg",
-      "title": "Memory",
-      "text": "Each stick with its part number. This kit is made for 6000 but runs at 4800, and System Core says how to fix that.",
-      "hotspots": [
-        {
-          "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 0,
-          "label": "Summary"
-        },
-        {
-          "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 1,
-          "label": "Live readings"
-        },
-        {
-          "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 2,
-          "label": "Advisor"
-        },
-        {
-          "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 3,
-          "label": "Why is it slow?"
-        },
-        {
-          "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 4,
-          "label": "Health history"
-        },
-        {
-          "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 7,
-          "label": "Game reports"
-        },
-        {
-          "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 10,
-          "label": "Drives"
-        },
-        {
-          "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
-        },
-        {
-          "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
-        },
-        {
-          "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
-        },
-        {
-          "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
         }
       ]
     },
@@ -1354,107 +2214,123 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 71.7,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -1465,202 +2341,250 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.7,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 10.9,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 17.1,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 20.3,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 23.6,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 26.8,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 39.4,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 49.1,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 65,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 71.4,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 80.9,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 84.1,
-          "w": 12.7,
+          "y": 76.1,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
     {
       "src": "apps/systemcore/family.jpg",
       "title": "Family computers",
-      "text": "The health of the family's computers in one place. Each person joins on their own computer.",
+      "text": "The health of the family's computers in one place, and on your phone, with a message when one has a new serious problem.",
       "hotspots": [
         {
           "x": 0.6,
-          "y": 10.7,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 13.9,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 17.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 20.3,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 33,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 42.7,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 58.6,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 65,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 74.4,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 77.7,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
-        },
-        {
-          "x": 0.6,
-          "y": 90.3,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 13,
+          "to": 17,
           "label": "Will this part fit?"
         },
         {
           "x": 0.6,
-          "y": 93.6,
-          "w": 12.7,
+          "y": 76.1,
+          "w": 13.3,
           "h": 3.2,
-          "to": 17,
+          "to": 22,
           "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -1671,107 +2595,258 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.9,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
           "h": 3.2,
           "to": 0,
           "label": "Summary"
         },
         {
           "x": 0.6,
-          "y": 11.1,
-          "w": 12.7,
+          "y": 15.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 1,
           "label": "Live readings"
         },
         {
           "x": 0.6,
-          "y": 14.3,
-          "w": 12.7,
+          "y": 19,
+          "w": 13.3,
           "h": 3.2,
           "to": 2,
           "label": "Advisor"
         },
         {
           "x": 0.6,
-          "y": 17.6,
-          "w": 12.7,
+          "y": 22.2,
+          "w": 13.3,
           "h": 3.2,
           "to": 3,
           "label": "Why is it slow?"
         },
         {
           "x": 0.6,
-          "y": 23.8,
-          "w": 12.7,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 27,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 30.2,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 33.4,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 46.1,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 55.8,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 78.1,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 87.6,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 90.8,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
+        }
+      ]
+    },
+    {
+      "src": "apps/systemcore/settings.jpg",
+      "title": "Starting and closing",
+      "text": "It can start when you sign in, or keep recording temperatures as a Windows service. Both are off until you switch them on.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 4,
+          "label": "Health"
+        },
+        {
+          "x": 0.6,
+          "y": 31.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
           "h": 3.2,
           "to": 9,
-          "label": "Heat test"
+          "label": "Game reports"
+        },
+        {
+          "x": 0.6,
+          "y": 44.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 13,
+          "label": "Processor and memory"
+        },
+        {
+          "x": 0.6,
+          "y": 50.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 10,
+          "label": "Drives"
+        },
+        {
+          "x": 0.6,
+          "y": 60.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 19,
+          "label": "Drivers and updates"
+        },
+        {
+          "x": 0.6,
+          "y": 63.4,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 16,
+          "label": "Programs"
+        },
+        {
+          "x": 0.6,
+          "y": 69.7,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 14,
+          "label": "Tests"
+        },
+        {
+          "x": 0.6,
+          "y": 72.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 17,
+          "label": "Will this part fit?"
+        },
+        {
+          "x": 0.6,
+          "y": 76.1,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 22,
+          "label": "Reports and sharing"
+        },
+        {
+          "x": 0.6,
+          "y": 79.3,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 18,
+          "label": "Family computers"
+        },
+        {
+          "x": 20.7,
+          "y": 6.2,
+          "w": 8.2,
+          "h": 3.7,
+          "to": 21,
+          "label": "Overlay and tray"
         }
       ]
     },
@@ -1782,107 +2857,131 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 7.4,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 10.7,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 13.9,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 17.1,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 29.8,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 39.4,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 55.3,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 61.8,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 71.2,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 74.4,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
-        },
-        {
-          "x": 0.6,
-          "y": 87.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 13,
+          "to": 17,
           "label": "Will this part fit?"
         },
         {
           "x": 0.6,
-          "y": 90.3,
-          "w": 12.7,
+          "y": 76.1,
+          "w": 13.3,
           "h": 3.2,
-          "to": 17,
+          "to": 22,
           "label": "Reports and sharing"
         },
         {
           "x": 0.6,
-          "y": 93.6,
-          "w": 12.7,
+          "y": 79.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 14,
+          "to": 18,
           "label": "Family computers"
+        },
+        {
+          "x": 15.4,
+          "y": 6.2,
+          "w": 5,
+          "h": 3.7,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     },
@@ -1893,99 +2992,123 @@
       "hotspots": [
         {
           "x": 0.6,
-          "y": 10.7,
-          "w": 12.7,
+          "y": 12.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 0,
+          "label": "Summary"
+        },
+        {
+          "x": 0.6,
+          "y": 15.8,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 1,
+          "label": "Live readings"
+        },
+        {
+          "x": 0.6,
+          "y": 19,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 2,
+          "label": "Advisor"
+        },
+        {
+          "x": 0.6,
+          "y": 22.2,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 3,
+          "label": "Why is it slow?"
+        },
+        {
+          "x": 0.6,
+          "y": 28.4,
+          "w": 13.3,
           "h": 3.2,
           "to": 4,
-          "label": "Health history"
+          "label": "Health"
         },
         {
           "x": 0.6,
-          "y": 13.9,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 5,
-          "label": "Change diary"
-        },
-        {
-          "x": 0.6,
-          "y": 17.1,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 6,
-          "label": "Crashes"
-        },
-        {
-          "x": 0.6,
-          "y": 20.3,
-          "w": 12.7,
+          "y": 31.7,
+          "w": 13.3,
           "h": 3.2,
           "to": 7,
+          "label": "Changes and crashes"
+        },
+        {
+          "x": 0.6,
+          "y": 34.9,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 9,
           "label": "Game reports"
         },
         {
           "x": 0.6,
-          "y": 33,
-          "w": 12.7,
+          "y": 44.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 11,
-          "label": "Memory"
+          "to": 13,
+          "label": "Processor and memory"
         },
         {
           "x": 0.6,
-          "y": 42.7,
-          "w": 12.7,
+          "y": 50.8,
+          "w": 13.3,
           "h": 3.2,
           "to": 10,
           "label": "Drives"
         },
         {
           "x": 0.6,
-          "y": 58.6,
-          "w": 12.7,
+          "y": 60.2,
+          "w": 13.3,
           "h": 3.2,
-          "to": 15,
-          "label": "Drivers and BIOS"
+          "to": 19,
+          "label": "Drivers and updates"
         },
         {
           "x": 0.6,
-          "y": 65,
-          "w": 12.7,
+          "y": 63.4,
+          "w": 13.3,
           "h": 3.2,
-          "to": 12,
-          "label": "Start-up"
+          "to": 16,
+          "label": "Programs"
         },
         {
           "x": 0.6,
-          "y": 74.4,
-          "w": 12.7,
+          "y": 69.7,
+          "w": 13.3,
           "h": 3.2,
-          "to": 8,
-          "label": "Speed test"
+          "to": 14,
+          "label": "Tests"
         },
         {
           "x": 0.6,
-          "y": 77.7,
-          "w": 12.7,
+          "y": 72.9,
+          "w": 13.3,
           "h": 3.2,
-          "to": 9,
-          "label": "Heat test"
-        },
-        {
-          "x": 0.6,
-          "y": 90.3,
-          "w": 12.7,
-          "h": 3.2,
-          "to": 13,
+          "to": 17,
           "label": "Will this part fit?"
         },
         {
           "x": 0.6,
-          "y": 96.8,
-          "w": 12.7,
+          "y": 79.3,
+          "w": 13.3,
           "h": 3.2,
-          "to": 14,
+          "to": 18,
           "label": "Family computers"
+        },
+        {
+          "x": 0.6,
+          "y": 82.6,
+          "w": 13.3,
+          "h": 3.2,
+          "to": 20,
+          "label": "Settings"
         }
       ]
     }
