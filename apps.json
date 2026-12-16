@@ -1188,28 +1188,36 @@
         "banner": "apps/systemcore/banner.jpg",
         "wideShots": true,
         "screenshots": [
-            "apps/systemcore/screenshot-1.jpg",
-            "apps/systemcore/screenshot-2.jpg",
-            "apps/systemcore/screenshot-3.jpg",
-            "apps/systemcore/screenshot-4.jpg",
-            "apps/systemcore/screenshot-5.jpg",
-            "apps/systemcore/screenshot-6.jpg",
-            "apps/systemcore/screenshot-7.jpg",
-            "apps/systemcore/screenshot-8.jpg",
-            "apps/systemcore/screenshot-9.jpg",
-            "apps/systemcore/screenshot-10.jpg"
+            "apps/systemcore/summary.jpg",
+            "apps/systemcore/live.jpg",
+            "apps/systemcore/advisor.jpg",
+            "apps/systemcore/slow.jpg",
+            "apps/systemcore/history.jpg",
+            "apps/systemcore/diary.jpg",
+            "apps/systemcore/crashes.jpg",
+            "apps/systemcore/games.jpg",
+            "apps/systemcore/speed.jpg",
+            "apps/systemcore/heat.jpg",
+            "apps/systemcore/drives.jpg",
+            "apps/systemcore/memory.jpg",
+            "apps/systemcore/startup.jpg",
+            "apps/systemcore/fit.jpg",
+            "apps/systemcore/family.jpg",
+            "apps/systemcore/drivers.jpg",
+            "apps/systemcore/overlay.jpg",
+            "apps/systemcore/reports.jpg"
         ],
         "downloads": [
             {
                 "platform": "Windows",
                 "repo": "devliquid/systemcore-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.1.1",
+                "fallbackVersion": "0.2.0",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^SystemCore-setup-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.1/SystemCore-setup-x64.exe",
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.2.0/SystemCore-setup-x64.exe",
                         "note": "run it and follow the steps; for processor temperature and fans also install the free PawnIO driver from pawnio.eu"
                     }
                 ]
@@ -1218,18 +1226,18 @@
                 "platform": "Linux",
                 "repo": "devliquid/systemcore-releases",
                 "needs": "64-bit Linux",
-                "fallbackVersion": "0.1.1",
+                "fallbackVersion": "0.2.0",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^SystemCore-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.1/SystemCore-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.2.0/SystemCore-x86_64.AppImage",
                         "note": "AppImage for any distro, updates itself"
                     },
                     {
                         "label": ".deb for Ubuntu, Mint, Debian",
                         "asset": "^SystemCore-amd64\\.deb$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.1.1/SystemCore-amd64.deb"
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.2.0/SystemCore-amd64.deb"
                     }
                 ]
             }
@@ -1256,6 +1264,25 @@
                 ]
             },
             {
+                "title": "See what changes over time",
+                "items": [
+                    "Health history: temperatures, drive wear and free space for every day, and a note when something gets worse",
+                    "A change diary of new parts, drivers, BIOS versions, programs and updates",
+                    "Crashes and blue screens explained in plain words, with what changed in the week before",
+                    "A report after each game: speed, heat, and what held it back (frames per second on Windows only)"
+                ]
+            },
+            {
+                "title": "Test it yourself",
+                "items": [
+                    "\"Why is it slow?\" names what holds the computer up right now",
+                    "A one-minute speed test to compare before and after a change",
+                    "Memory and drive tests that find mistakes and files that can't be read",
+                    "Start-up programs with a switch for each",
+                    "\"Will this part fit?\" checks a graphics card or processor before you buy it"
+                ]
+            },
+            {
                 "title": "Advice in plain words",
                 "items": [
                     "Finds memory running below its speed, a graphics card on a slow link, Resizable BAR that's off and a monitor stuck at 60 Hz, with how to fix each",
@@ -1264,11 +1291,12 @@
                 ]
             },
             {
-                "title": "Get help from a friend",
+                "title": "Look after each other",
                 "items": [
                     "Make a link to a web page with your computer's parts and health; it stops working after 1, 7 or 30 days, or when you delete it",
                     "Names, serial numbers and network addresses are left out, and the page is locked with a key that is only in the link",
-                    "Or save it as PDF, text or XML, or as a snapshot to compare with later"
+                    "Or save it as PDF, text or XML, or as a snapshot to compare with later",
+                    "Family computers: see the health of the family's computers in one place. Each person joins on their own computer and can leave at any time, and only your computer can open what they send"
                 ]
             }
         ],
