@@ -159,5 +159,12 @@
   "shot": "apps/netorbit/screenshot-11.jpg",
   "landscape": false,
   "demo": true
+ },
+ "mudling": {
+  "style": "--bg:#1d222c;--bg2:#2f3848;--surface:#252c39;--ink:#f1f3f7;--mute:#a9b4c4;--accent:#e07b4a;--accent2:#ffb084;--on:#1b1410;--font:\"Segoe UI\", system-ui, sans-serif;--r:14px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/mudling/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

@@ -1090,5 +1090,93 @@
             "label": "All downloads",
             "url": "https://github.com/devliquid/netorbit-releases/releases/latest"
         }
+    },
+    {
+        "id": "mudling",
+        "name": "Mudling",
+        "tagline": "Digital clay you sculpt right in your browser",
+        "icon": "apps/mudling/icon.png",
+        "banner": "apps/mudling/banner.jpg",
+        "wideShots": true,
+        "web": "https://mudling.games-scores.workers.dev/",
+        "screenshots": [
+            "apps/mudling/screenshot-1.jpg",
+            "apps/mudling/screenshot-2.jpg",
+            "apps/mudling/screenshot-3.jpg",
+            "apps/mudling/screenshot-4.jpg",
+            "apps/mudling/screenshot-5.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "In your browser",
+                "needs": "A computer with a mouse or pen, and an up-to-date Chrome or Edge",
+                "files": [
+                    {
+                        "label": "Open Mudling",
+                        "url": "https://mudling.games-scores.workers.dev/"
+                    }
+                ]
+            }
+        ],
+        "intro": "Mudling is a ball of clay on your screen. Push, pull, pinch and smooth it into creatures, faces, figures or anything else, then save it for a 3D printer or a game. There is nothing to install: it opens in your browser and is ready to sculpt.",
+        "sections": [
+            {
+                "title": "Sculpt like clay",
+                "items": [
+                    "Brushes to build up, carve, smooth, pinch, flatten and grab",
+                    "Symmetry does both sides at once, so faces come out even",
+                    "It adds fine detail just where you are working",
+                    "Start from a ball, box, ring and other shapes, or open a model you already have",
+                    "Undo and redo, and your last sculpt is remembered in your browser"
+                ]
+            },
+            {
+                "title": "Color and share",
+                "items": [
+                    "Paint your model with a color brush",
+                    "Save STL or OBJ for any 3D printer, or 3MF with the colors for multi-color printing",
+                    "Save FBX or GLB for Unity, Unreal, Godot and Blender, with colors and a simple skeleton",
+                    "Real sizes in millimeters"
+                ]
+            },
+            {
+                "title": "Works with Layerling",
+                "items": [
+                    "Layerling is free 3D design for exact parts: boxes, holes, text and stands",
+                    "Click Layerling at the top of Mudling to open it; if you have installed it, it can open in its own window",
+                    "Don't have it? Mudling shows you how to install it on your computer, also for free",
+                    "Send your sculpt across as a file and build a stand or a base for it"
+                ]
+            }
+        ],
+        "compat": {
+            "title": "How it works",
+            "rows": [
+                {
+                    "brand": "1. Open it",
+                    "works": "Click Open Mudling",
+                    "how": "It opens in a new tab with clay ready to go. No account and nothing to install."
+                },
+                {
+                    "brand": "2. Sculpt",
+                    "works": "Drag on the clay",
+                    "how": "Hold Shift to smooth and Ctrl to push in. Pick another brush on the left, and set its size and strength on the right."
+                },
+                {
+                    "brand": "3. Look around",
+                    "works": "Drag the empty background",
+                    "how": "That turns the model. Use the mouse wheel to zoom, and the middle button to slide it."
+                },
+                {
+                    "brand": "4. Save it",
+                    "works": "File, Save project",
+                    "how": "That keeps it on your computer to carry on later. Use the Export choices in the same menu for a printer or a game."
+                }
+            ]
+        },
+        "footer": [
+            "Your browser remembers only your last sculpt, and forgets it if you clear its data. Use File, Save project for anything you want to keep.",
+            "Layerling is a separate free project at layerling.com, not made by us."
+        ]
     }
 ]

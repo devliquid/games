@@ -1,0 +1,126 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#1d222c",
+    "bg2": "#2f3848",
+    "surface": "#252c39",
+    "ink": "#f1f3f7",
+    "mute": "#a9b4c4",
+    "accent": "#e07b4a",
+    "accent2": "#ffb084",
+    "onAccent": "#1b1410",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 14
+  },
+  "shots": [
+    {
+      "src": "apps/mudling/screenshot-1.jpg",
+      "title": "Your clay",
+      "text": "Brushes on the left, their size and strength on the right, and your model in the middle. Drag on it to sculpt.",
+      "hotspots": [
+        {
+          "x": 22.6,
+          "y": 0.9,
+          "w": 2.2,
+          "h": 3.3,
+          "to": 2,
+          "label": "File menu"
+        },
+        {
+          "x": 16.5,
+          "y": 1.1,
+          "w": 4.4,
+          "h": 2.9,
+          "to": 3,
+          "label": "Layerling"
+        },
+        {
+          "x": 29.3,
+          "y": 0.9,
+          "w": 3.6,
+          "h": 3.3,
+          "to": 4,
+          "label": "Claude"
+        }
+      ]
+    },
+    {
+      "src": "apps/mudling/screenshot-2.jpg",
+      "title": "See the detail",
+      "text": "Press W to see the net of tiny triangles under the clay. Mudling adds more of them just where you sculpt.",
+      "hotspots": [
+        {
+          "x": 22.6,
+          "y": 0.9,
+          "w": 2.2,
+          "h": 3.3,
+          "to": 2,
+          "label": "File menu"
+        },
+        {
+          "x": 16.5,
+          "y": 1.1,
+          "w": 4.4,
+          "h": 2.9,
+          "to": 3,
+          "label": "Layerling"
+        },
+        {
+          "x": 29.3,
+          "y": 0.9,
+          "w": 3.6,
+          "h": 3.3,
+          "to": 4,
+          "label": "Claude"
+        }
+      ]
+    },
+    {
+      "src": "apps/mudling/screenshot-3.jpg",
+      "title": "Save and export",
+      "text": "Save your project to carry on later, or export it for a 3D printer or a game.",
+      "hotspots": [
+        {
+          "x": 22.5,
+          "y": 44.4,
+          "w": 17.0,
+          "h": 3.3,
+          "to": 3,
+          "label": "Switch to Layerling"
+        }
+      ]
+    },
+    {
+      "src": "apps/mudling/screenshot-4.jpg",
+      "title": "Open Layerling",
+      "text": "One click opens Layerling, for exact parts like stands and bases. If you don't have it yet, this note says how to install it.",
+      "hotspots": [
+        {
+          "x": 63.1,
+          "y": 64.0,
+          "w": 3.5,
+          "h": 3.6,
+          "to": 0,
+          "label": "Got it"
+        }
+      ]
+    },
+    {
+      "src": "apps/mudling/screenshot-5.jpg",
+      "title": "Sculpt with Claude",
+      "text": "If you use Claude, you can connect your own account and ask it to sculpt on this page with you. It's optional.",
+      "hotspots": [
+        {
+          "x": 63.1,
+          "y": 61.0,
+          "w": 3.5,
+          "h": 3.6,
+          "to": 0,
+          "label": "Done"
+        }
+      ]
+    }
+  ]
+}

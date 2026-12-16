@@ -178,7 +178,7 @@ function appPage(a, data, apps) {
       <div class="idrow"><img src="${esc(a.icon)}" alt=""><div><h1>${esc(a.name)}${verOf(a) ? `<span class="ver" data-ver="${esc(a.id)}">v${esc(verOf(a))}</span>` : ''}</h1><p class="tag">${esc(a.tagline)}</p>
         <div class="chips">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}<span>No ads</span><span>No account</span></div></div></div>
       <p class="lead">${esc(a.intro)}</p>
-      <div class="actions">${shots.length ? '<a class="btn" href="javascript:void 0" data-go="demo">▶ Try the demo</a>' : ''}<a class="btn ghost" href="javascript:void 0" data-go="get">⬇ Get it free</a></div>
+      <div class="actions">${a.web ? `<a class="btn" href="${esc(a.web)}" target="_blank" rel="noopener">▶ Open ${esc(a.name)}</a>` : ''}${shots.length ? `<a class="btn${a.web ? ' ghost' : ''}" href="javascript:void 0" data-go="demo">${a.web ? 'Look around first' : '▶ Try the demo'}</a>` : ''}${a.web ? '' : '<a class="btn ghost" href="javascript:void 0" data-go="get">⬇ Get it free</a>'}</div>
     </div>
   </div>
 
@@ -193,7 +193,7 @@ function appPage(a, data, apps) {
 
   ${shots.length ? `<section class="block"><h2>Pictures</h2><p class="sub">Every screen, with what it’s for. Tap one to see it bigger.</p>${gallery(data, data.device === 'desktop')}</section>` : ''}
 
-  <section class="block" id="get"><h2>Get ${esc(a.name)}</h2><p class="sub">Free, with no ads and no account. It keeps itself up to date.</p>
+  <section class="block" id="get"><h2>${a.web ? 'Open' : 'Get'} ${esc(a.name)}</h2><p class="sub">${a.web ? 'Free, with no ads and no account. Nothing to install: it runs in your browser.' : 'Free, with no ads and no account. It keeps itself up to date.'}</p>
     <div class="dl">${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}</div>
     ${helpBoxes(a)}
     ${a.changes ? '<details class="fold" id="changes" hidden></details>' : ''}
