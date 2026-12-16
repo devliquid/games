@@ -1104,7 +1104,8 @@
             "apps/mudling/screenshot-2.jpg",
             "apps/mudling/screenshot-3.jpg",
             "apps/mudling/screenshot-4.jpg",
-            "apps/mudling/screenshot-5.jpg"
+            "apps/mudling/screenshot-5.jpg",
+            "apps/mudling/screenshot-6.jpg"
         ],
         "downloads": [
             {
@@ -1135,6 +1136,7 @@
                 "items": [
                     "Paint your model with a color brush",
                     "Save STL or OBJ for any 3D printer, or 3MF with the colors for multi-color printing",
+                    "Split a model by color: every color becomes its own solid piece, to print separately and put together",
                     "Save FBX or GLB for Unity, Unreal, Godot and Blender, with colors and a simple skeleton",
                     "Real sizes in millimeters"
                 ]
