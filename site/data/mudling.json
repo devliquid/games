@@ -35,14 +35,6 @@
           "h": 2.9,
           "to": 3,
           "label": "Layerling"
-        },
-        {
-          "x": 29.3,
-          "y": 0.9,
-          "w": 3.6,
-          "h": 3.3,
-          "to": 4,
-          "label": "Claude"
         }
       ]
     },
@@ -66,14 +58,6 @@
           "h": 2.9,
           "to": 3,
           "label": "Layerling"
-        },
-        {
-          "x": 29.3,
-          "y": 0.9,
-          "w": 3.6,
-          "h": 3.3,
-          "to": 4,
-          "label": "Claude"
         }
       ]
     },
@@ -104,21 +88,6 @@
           "h": 3.6,
           "to": 0,
           "label": "Got it"
-        }
-      ]
-    },
-    {
-      "src": "apps/mudling/screenshot-5.jpg",
-      "title": "Sculpt with Claude",
-      "text": "If you use Claude, you can connect your own account and ask it to sculpt on this page with you. It's optional.",
-      "hotspots": [
-        {
-          "x": 63.1,
-          "y": 61.0,
-          "w": 3.5,
-          "h": 3.6,
-          "to": 0,
-          "label": "Done"
         }
       ]
     },
