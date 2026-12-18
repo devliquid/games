@@ -9,7 +9,7 @@ const pageOf = (kind, id) => `${kind}/${encodeURIComponent(id)}/`;
 
 // ---------- top bar ----------
 function topbar(current) {
-  const links = [['Games', 'index.html#games', 'games'], ['Apps', 'index.html#apps', 'apps'], ['Requests', 'index.html#requests', 'requests']];
+  const links = [['Games', 'index.html#games', 'games'], ['Apps', 'index.html#apps', 'apps'], ['Requests', 'index.html#requests', 'requests'], ['Support', 'support.html', 'support']];
   return `<header class="topbar"><div class="wrap">
     <a class="home" href="index.html"><span class="logo" aria-hidden="true">★</span><span>Free Games &amp; Apps</span></a>
     <nav aria-label="Sections">${links.map(([t, h, k]) => `<a href="${h}"${k === current ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>

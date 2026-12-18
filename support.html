@@ -49,7 +49,7 @@
 const TIPS = [
   { name: 'Ko-fi', label: '☕ Tip on Ko-fi', url: 'https://ko-fi.com/devliquid' },
 ];
-$('top').outerHTML = topbar('');
+$('top').outerHTML = topbar('support');
 document.body.insertAdjacentHTML('beforeend', footer());
 const local = ['localhost', '127.0.0.1'].includes(location.hostname);   // the preview also shows buttons with no address yet
 const tips = TIPS.filter(t => t.url || local);

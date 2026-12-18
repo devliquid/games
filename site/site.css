@@ -27,6 +27,7 @@ noscript{display:block;text-align:center;padding:40px;color:var(--accent2)}
 .topbar nav a{color:var(--mute);text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;white-space:nowrap}
 .topbar nav a:hover,.topbar nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 @media (max-width:560px){.topbar .home span{display:none}.topbar nav a{padding:8px 10px;font-size:14px}}
+@media (max-width:389px){.topbar .wrap{padding:0 14px;gap:8px}.topbar nav{gap:0}.topbar nav a{padding:8px 6px}}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;border:0;cursor:pointer;
