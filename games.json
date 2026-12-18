@@ -173,7 +173,7 @@
         "name":  "Shamanic Dawn",
         "tagline":  "Shape a living world and lead your people",
         "description": "A god game on a little planet you can turn any way and zoom from space down to the trees. Your villagers chop wood, mine stone, build huts and raise cows by themselves, and put a wall with gates around their village. You shape the land, and your Herald casts spells from a crystal staff, from Healing Light to Fire Mountain. Click a village's totem pole to train its warriors, priests and spies, win over Wanderers, sail, swim or fly from island to island past the sharks, learn your spells from ancient stones, and steal a rival's boat or balloon. Your people fish with rods and spears, and honey waits in the beehives. Rain puts out fires, storms make your Lightning stronger, and some mornings are foggy. Fill the food baskets before winter, explore caves and ruins, and raise heroes. Fight the three rival tribes or win them over as friends, or play the six story chapters. Play together too: up to 16 people share one world on a server you can run yourself, each with a tribe and an island of their own. A Trainer with sixteen short videos, read aloud, shows you how everything is done. For Windows and Linux; no ads, no purchases. It used to be called God, the Beginning.",
-        "version":  "1.12.0",
+        "version":  "1.12.1",
         "icon":  "icons/shamanic-dawn.svg",
         "added":  "2026-12-14",
         "scores":  false,
@@ -183,23 +183,23 @@
                               "repo":  "devliquid/shamanic-dawn-releases",
                               "needs":  "Windows 10 or 11, 64-bit",
                               "guide": { "label": "How to set up a server", "url": "game/shamanic-dawn/server/" },
-                              "fallbackVersion":  "1.12.0",
+                              "fallbackVersion":  "1.12.1",
                               "files":  [
                                             {
                                                 "label":  "Download for Windows",
                                                 "asset":  "^ShamanicDawn-Setup-[0-9.]+\\.exe$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.0/ShamanicDawn-Setup-1.12.0.exe",
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.1/ShamanicDawn-Setup-1.12.1.exe",
                                                 "note":  "installer: run it and follow the steps, no administrator needed"
                                             },
                                             {
                                                 "label":  ".zip to unzip and play without installing",
                                                 "asset":  "^ShamanicDawn-[0-9.]+-win-x64\\.zip$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.0/ShamanicDawn-1.12.0-win-x64.zip"
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.1/ShamanicDawn-1.12.1-win-x64.zip"
                                             },
                                             {
                                                 "label":  "Server for Windows, to play together (.zip)",
                                                 "asset":  "^ShamanicDawnServer-[0-9.]+-Windows\\.zip$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.0/ShamanicDawnServer-1.12.0-Windows.zip"
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.1/ShamanicDawnServer-1.12.1-Windows.zip"
                                             }
                                         ]
                           },
@@ -208,18 +208,18 @@
                               "repo":  "devliquid/shamanic-dawn-releases",
                               "needs":  "64-bit Linux with OpenGL 4.5 or Vulkan",
                               "guide": { "label": "How to set up a server", "url": "game/shamanic-dawn/server/" },
-                              "fallbackVersion":  "1.12.0",
+                              "fallbackVersion":  "1.12.1",
                               "files":  [
                                             {
                                                 "label":  "Download for Linux",
                                                 "asset":  "^ShamanicDawn-[0-9.]+-x86_64\\.AppImage$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.0/ShamanicDawn-1.12.0-x86_64.AppImage",
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.1/ShamanicDawn-1.12.1-x86_64.AppImage",
                                                 "note":  "AppImage for any distro: make it runnable, then double-click it"
                                             },
                                             {
                                                 "label":  "Server for Linux, to play together (.zip)",
                                                 "asset":  "^ShamanicDawnServer-[0-9.]+-Linux\\.zip$",
-                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.0/ShamanicDawnServer-1.12.0-Linux.zip"
+                                                "fallback":  "https://github.com/devliquid/shamanic-dawn-releases/releases/download/v1.12.1/ShamanicDawnServer-1.12.1-Linux.zip"
                                             }
                                         ]
                           }
