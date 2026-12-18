@@ -6,7 +6,7 @@ on the page, with captioned screenshots and its scoreboard; an app's page (`app/
 click-through demo of its real screens, its downloads and install help. Requests are at `#requests`.
 No ads, no purchases, no sign-up. Each game has online scoreboards.
 
-**Page:** https://devliquid.github.io/games/
+**Page:** https://games.kb3dprints.com/ (also https://devliquid.github.io/games/, which must keep working: the installed games get their updates there)
 
 ## Adding a game or a new version
 

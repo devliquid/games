@@ -109,4 +109,4 @@ git -C $site commit -q -m "$($entry.name) $(if ($Apk) { $Version } else { 'game 
 if ($LASTEXITCODE) { throw "git commit failed" }
 git -C $site push -q
 if ($LASTEXITCODE) { throw "git push failed" }
-Write-Host "Done. The page updates in a minute or two: https://devliquid.github.io/games/"
+Write-Host "Done. The page updates in a minute or two: https://games.kb3dprints.com/"

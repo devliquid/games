@@ -6,7 +6,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 const read = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/^﻿/, ''));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const SITE = 'https://devliquid.github.io/games/';
+const SITE = 'https://games.kb3dprints.com/';
 
 // a page's colours when its data file is missing
 const FALLBACK = { mode: 'dark', bg: '#10141a', bg2: '#1b2230', surface: '#171c24', ink: '#eef2f7', mute: '#a3afbc', accent: '#4cc3a3', accent2: '#ffc93c', onAccent: '#08201a' };

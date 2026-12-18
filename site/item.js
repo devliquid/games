@@ -114,7 +114,7 @@ function wireGame(g, data) {
     box.innerHTML = `<div class="phone${land ? ' land' : ''}" id="phone"><div class="ph-screen" style="width:${W}px;height:${H}px">
       ${land ? '<span class="ph-cam"></span>' : `<div class="ph-status"><span class="ph-time"></span><span class="ph-cam"></span><span>${ICONS}</span></div>`}
       <div class="ph-view" id="phView">
-        <button class="ph-start" id="phStart" style="--shot:${first ? `url('${esc(first)}')` : 'none'}">
+        <button class="ph-start" id="phStart" style="--shot:${first ? `url('${esc(new URL(first, ROOT).href)}')` : 'none'}">
           <img src="${esc(g.icon)}" alt=""><b>${esc(g.name)}</b><span class="play">▶ Tap to play</span><small>Mouse, touch and keyboard all work</small></button>
       </div>
       ${land ? '' : '<div class="ph-nav"><span></span></div>'}</div></div>`;
