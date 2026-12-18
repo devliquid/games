@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Free Games &amp; Apps</title>
+<meta name="description" content="The games and apps are free. If you'd like to say thanks, you can leave a tip or suggest what to make next.">
+<meta name="theme-color" content="#0f1220">
+<meta property="og:title" content="Support · Free Games &amp; Apps">
+<meta property="og:description" content="Everything here is free. Leave a tip if you feel like it, or suggest what to make next.">
+<link rel="icon" href="icons/sweet-cascade.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<div id="top"></div>
+<main class="wrap support">
+  <section class="home-hero">
+    <h1><span>Enjoying the games?</span></h1>
+    <p>Everything here is free, and you never have to pay for any of it. If something made you smile and you’d like to say thanks, here are two ways to do it.</p>
+  </section>
+  <noscript>Turn on JavaScript to see the tip buttons.</noscript>
+  <div class="ways">
+    <section class="block" id="tips" hidden>
+      <h2>☕ Leave a tip</h2>
+      <p class="sub">Any amount is appreciated. Tips are a thank-you for the time that goes into making these.</p>
+      <div class="tipbtns" id="tipbtns"></div>
+      <p class="fine">Payment happens on Ko-fi’s own website. A tip is a personal thank-you, not a charity donation, and it doesn’t unlock anything. If you’re under 18, please ask a parent first.</p>
+    </section>
+    <section class="block">
+      <h2>💡 Suggest what’s next</h2>
+      <p class="sub">Have an idea for a new game or app, or something to add to one you already play? Ideas are open to everyone, whether or not you tip.</p>
+      <a class="btn" href="index.html#requests">Share an idea</a>
+      <p class="fine">Your idea is sent privately. No account or email needed.</p>
+    </section>
+  </div>
+  <section class="block about" id="about">
+    <h2>👋 About me</h2>
+    <p>Hi, I’m DevLiquid! I love making things.</p>
+    <p>Some days that’s a game, like a puzzle to play over coffee, an arcade game for chasing high scores, or a whole little world to look after. Other days it’s a handy app, because something on my computer or phone could work better and I’d rather build the fix than keep grumbling about it.</p>
+    <p>When I’m not doing that, I’m usually designing something in 3D and sending it to the printer. There’s nothing quite like having an idea in the morning and holding it in your hand later on.</p>
+    <p>It all started as things for friends and family, and I still make everything with them in mind. That’s why it’s free, with no ads and nothing to buy. I do this because I enjoy it, and it makes me happy when somebody else does too.</p>
+    <p>If you’d like to say thanks, you can leave a tip, but you never have to. I’d love to hear your ideas as well. Some of the best things to make start with somebody saying, “You know what would be cool?”</p>
+  </section>
+</main>
+<script src="site/common.js"></script>
+<script>
+'use strict';
+// Paste the full https:// address of each tip page here. An empty one is left off the published page.
+const TIPS = [
+  { name: 'Ko-fi', label: '☕ Tip on Ko-fi', url: 'https://ko-fi.com/devliquid' },
+];
+$('top').outerHTML = topbar('');
+document.body.insertAdjacentHTML('beforeend', footer());
+const local = ['localhost', '127.0.0.1'].includes(location.hostname);   // the preview also shows buttons with no address yet
+const tips = TIPS.filter(t => t.url || local);
+$('tips').hidden = !tips.length;
+$('tipbtns').innerHTML = tips.map((t, i) => t.url
+  ? `<a class="btn${i ? ' ghost' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.label)}</a>`
+  : `<button class="btn${i ? ' ghost' : ''}" disabled>${esc(t.label)}</button><small>Preview: ${esc(t.name)} link not added yet</small>`).join('');
+</script>
+</body>
+</html>

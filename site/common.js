@@ -15,7 +15,7 @@ function topbar(current) {
     <nav aria-label="Sections">${links.map(([t, h, k]) => `<a href="${h}"${k === current ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
   </div></header>`;
 }
-const footer = () => `<footer class="foot">Made with care for friends and family. No ads, no purchases, no tracking. Fonts: Fredoka, SIL Open Font License.
+const footer = () => `<footer class="foot">Made with care for friends and family. No ads, no purchases, no tracking. Fonts: Fredoka, SIL Open Font License. <a class="tip" href="support.html">Support us</a>
   <a class="lock" href="https://private-area.games-scores.workers.dev" title="Sign in" aria-label="Sign in" rel="nofollow">🔒</a></footer>`;
 
 // ---------- downloads (apps): the buttons find the newest files on the app's GitHub Releases ----------

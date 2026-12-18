@@ -282,3 +282,13 @@ footer.foot a.lock:hover{opacity:.9;filter:none}
 .dev.bare{width:min(380px,86vw)}
 .dev.bare .shot{border-radius:var(--r);overflow:hidden;box-shadow:0 30px 70px #0009}
 section.block,#games,#apps{scroll-margin-top:76px}
+
+/* support page */
+.support .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin:10px 0 34px}
+.support .ways .block{margin:0}
+.tipbtns{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.tipbtns .btn{min-width:210px}
+.tipbtns small{color:var(--mute);margin-bottom:6px}
+footer.foot a.tip{white-space:nowrap}
+.support .about p{max-width:760px;margin:0 0 14px;color:color-mix(in srgb,var(--ink) 86%,var(--mute))}
+.support .about p:last-child{margin-bottom:0}
