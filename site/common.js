@@ -95,3 +95,31 @@ function scoreboard(box, gameId) {
       : `<div class="empty">No scores yet${span === 'week' ? ' this week' : ''}. Be the first!</div>`;
   }
 }
+
+// ---------- visitor count: each browser counts once a day per page. Only totals are kept, never who. ----------
+// The owner opens the site with ?count=off (or ?count=on) to leave a device out (or put it back).
+(function countVisit() {
+  try {
+    const want = new URLSearchParams(location.search).get('count');
+    if (want === 'off' || want === 'on') {
+      if (want === 'off') localStorage.setItem('nocount', '1'); else localStorage.removeItem('nocount');
+      history.replaceState(null, '', location.pathname + location.hash);
+      const note = document.createElement('div');
+      note.setAttribute('role', 'status'); note.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99;width:max-content;max-width:90vw;padding:14px 20px;border-radius:14px;background:#111827;color:#fff;box-shadow:0 10px 30px #0008;text-align:center';
+      note.textContent = want === 'off' ? 'Visits from this browser are no longer counted.' : 'Visits from this browser are counted again.';
+      document.body.append(note); setTimeout(() => note.remove(), 8000);
+    }
+    if (localStorage.getItem('nocount') || navigator.webdriver || !['games.kb3dprints.com', 'devliquid.github.io'].includes(location.hostname)) return;
+    const send = () => {
+      const page = window.ITEM ? `${window.ITEM.kind}/${window.ITEM.id}` : /support\.html$/.test(location.pathname) ? 'support' : 'home';
+      const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+      let seen = {}; try { seen = JSON.parse(localStorage.getItem('visits')) || {}; } catch (e) {}
+      const first = seen.day !== day, pages = first ? [] : seen.pages || [];
+      if (pages.includes(page)) return;
+      localStorage.setItem('visits', JSON.stringify({ day, pages: [...pages, page] }));
+      fetch(API + '/v1/visit', { method: 'POST', body: JSON.stringify({ page, first }), keepalive: true }).catch(() => {});
+    };
+    if (document.visibilityState === 'visible') send();   // not for pages a browser loads ahead of time
+    else document.addEventListener('visibilitychange', send, { once: true });
+  } catch (e) {}   // storage turned off: not counted
+})();
