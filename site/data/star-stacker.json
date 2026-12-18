@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/star-stacker/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/star-stacker.mp4", "poster": "site/video/star-stacker.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/star-stacker/1.jpg",

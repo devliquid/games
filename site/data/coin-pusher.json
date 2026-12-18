@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/coin-pusher/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/coin-pusher.mp4", "poster": "site/video/coin-pusher.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/coin-pusher/1.jpg",

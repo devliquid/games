@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/bird-crash/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/bird-crash.mp4", "poster": "site/video/bird-crash.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/bird-crash/1.jpg",

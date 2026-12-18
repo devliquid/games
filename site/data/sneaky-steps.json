@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/sneaky-steps/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/sneaky-steps.mp4", "poster": "site/video/sneaky-steps.jpg", "w": 1266, "h": 600 },
   "shots": [
     {
       "src": "site/shots/sneaky-steps/1.jpg",

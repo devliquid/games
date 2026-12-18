@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/just-a-button/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/just-a-button.mp4", "poster": "site/video/just-a-button.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/just-a-button/1.jpg",

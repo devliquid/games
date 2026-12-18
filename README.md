@@ -60,6 +60,8 @@ https://play.google.com/store/apps/details?id=com.breaker40.cb and drop the note
 - `site/data/<id>.json` — the page's colours (`theme`), its captioned pictures (`shots`), and for apps
   the demo: `device` (`phone`, `desktop`, or `bare` for pictures that already show a phone) and
   `hotspots` on each picture (x/y/w/h in % of the picture, `to` = the picture they lead to).
+  Games can have a `video` (`src`, `poster`, `w`, `h`; files in `site/video/`): a silent gameplay film that
+  plays by itself while it is on screen.
   Games set `landscape: true` when they play sideways. Game pictures live in `site/shots/<id>/`.
 - `node tools/build-pages.js` — writes `game/<id>/index.html`, `app/<id>/index.html` and
   `site/cards.json` (the home page's cards). `add-game.ps1` runs it; run it by hand after changing

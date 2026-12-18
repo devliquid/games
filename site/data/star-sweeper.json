@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/star-sweeper/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/star-sweeper.mp4", "poster": "site/video/star-sweeper.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/star-sweeper/1.jpg",

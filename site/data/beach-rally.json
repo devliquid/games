@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/beach-rally/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/beach-rally.mp4", "poster": "site/video/beach-rally.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/beach-rally/1.jpg",

@@ -14,6 +14,7 @@
     "font": "Fredoka",
     "fontFile": "play/word-finder/fonts/Fredoka.ttf"
   },
+  "video": { "src": "site/video/word-finder.mp4", "poster": "site/video/word-finder.jpg", "w": 540, "h": 1080 },
   "shots": [
     {
       "src": "site/shots/word-finder/1.jpg",

@@ -14,6 +14,7 @@
     "font": "\"Segoe UI\", system-ui, sans-serif",
     "radius": 12
   },
+  "video": { "src": "site/video/shamanic-dawn.mp4", "poster": "site/video/shamanic-dawn.jpg", "w": 1280, "h": 720 },
   "shots": [
     {
       "src": "site/shots/shamanic-dawn/1.jpg",

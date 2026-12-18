@@ -45,6 +45,22 @@ function wireModels(list) {
 const others = (list, kind, id) => `<div class="others">${list.filter(x => x.id !== id).map(x =>
   `<a href="${pageOf(kind, x.id)}" title="${esc(x.tagline)}"><img src="${esc(x.icon)}" alt="" loading="lazy">${esc(x.name)}</a>`).join('')}</div>`;
 
+// "video" in site/data/<id>.json: a silent gameplay film that plays while it is on screen
+const clip = (g, data) => `<video class="clip${data.landscape ? ' land' : ''}" id="clip" src="${esc(data.video.src)}" poster="${esc(data.video.poster)}" width="${data.video.w}" height="${data.video.h}" controls muted loop playsinline preload="none" aria-label="Gameplay video of ${esc(g.name)}"></video>`;
+function wireClip() {
+  const v = $('clip');
+  if (!v || !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection || {}).saveData) return;   // these press play themselves
+  let seen = false, byUs = false, stopped = false;
+  v.muted = true;
+  v.addEventListener('pause', () => { if (!byUs && seen) stopped = true; byUs = false; });   // the visitor paused it: leave it paused
+  v.addEventListener('play', () => { stopped = false; });
+  new IntersectionObserver(es => {
+    seen = es[es.length - 1].intersectionRatio >= .5;
+    if (seen) { if (!stopped && v.paused) v.play().catch(() => {}); }
+    else if (!v.paused && document.fullscreenElement !== v) { byUs = true; v.pause(); }
+  }, { threshold: [0, .5] }).observe(v);
+}
+
 // ===================================================================== games
 function gamePage(g, data, games) {
   // A computer game (downloads instead of an APK and a phone to play in), maybe without a scoreboard.
@@ -66,7 +82,7 @@ function gamePage(g, data, games) {
         <p><b>On a computer?</b><br>Scan this with your Android phone’s camera to put the game straight on the phone.</p></div>` : ''}
       <div class="chips">${pc ? g.downloads.map(d => `<span>${esc(d.platform)}</span>`).join('') : ''}<span>No ads</span><span>No purchases</span>${scores ? '<span>Online scoreboard</span>' : ''}<span>Works offline</span><span>Updates itself</span></div>
     </div>
-    ${!g.play && big ? `<div class="stage"><button class="shotbig" data-shot="${Math.max(0, data.shots.findIndex(s => s.src === big))}" aria-label="Bigger picture" style="padding:0;border:0;background:none;cursor:zoom-in;width:100%"><img src="${esc(big)}" alt="${esc(g.name)}" style="display:block;width:100%;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);box-shadow:0 20px 50px #0006"></button></div>` : ''}
+    ${!g.play && data.video ? `<div class="stage">${clip(g, data)}</div>` : !g.play && big ? `<div class="stage"><button class="shotbig" data-shot="${Math.max(0, data.shots.findIndex(s => s.src === big))}" aria-label="Bigger picture" style="padding:0;border:0;background:none;cursor:zoom-in;width:100%"><img src="${esc(big)}" alt="${esc(g.name)}" style="display:block;width:100%;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);box-shadow:0 20px 50px #0006"></button></div>` : ''}
     ${g.play ? `<div class="stage" id="stage">
       <div class="phone-box" id="phoneBox"></div>
       <div class="ph-ctrl">
@@ -77,6 +93,8 @@ function gamePage(g, data, games) {
       <p class="meta" style="margin:0;text-align:center">${data.landscape ? 'This one plays sideways. ' : ''}Plays right here, just like on a phone.</p>
     </div>` : ''}
   </div>
+
+  ${g.play && data.video ? `<section class="block watch${data.landscape ? ' land' : ''}" id="video"><div><h2>Watch it played</h2><p class="sub">Real gameplay, recorded straight from the game.</p></div>${clip(g, data)}</section>` : ''}
 
   ${data.shots.length ? `<section class="block" id="shots"><h2>See it in action</h2><p class="sub">What every part of ${esc(g.name)} does. Tap a picture to see it bigger.</p>${gallery(data, data.landscape)}</section>` : ''}
 
@@ -102,6 +120,7 @@ function gamePage(g, data, games) {
 }
 
 function wireGame(g, data) {
+  wireClip();
   if (g.scores !== false) scoreboard($('board'), g.id);
   for (const b of document.querySelectorAll('[data-go]')) b.addEventListener('click', () => $(b.dataset.go).scrollIntoView());
   if (g.downloads) wireDownloads(g);
