@@ -29,7 +29,7 @@ function dlCard(a, d, di) {
   return `<div><h3>${esc(d.platform)}</h3>
     <a class="btn${d.platform === 'Android' ? '' : ''}" data-dl="${id(0)}" href="${href(main)}">${esc(main.label)}</a>
     <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
-    ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}</div>`;
+    ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}${d.guide ? `<p class="more"><a href="${esc(d.guide.url)}">${esc(d.guide.label)}</a></p>` : ''}</div>`;
 }
 function wireDownloads(a) {
   for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {

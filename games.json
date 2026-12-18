@@ -182,6 +182,7 @@
                               "platform":  "Windows",
                               "repo":  "devliquid/shamanic-dawn-releases",
                               "needs":  "Windows 10 or 11, 64-bit",
+                              "guide": { "label": "How to set up a server", "url": "game/shamanic-dawn/server/" },
                               "fallbackVersion":  "1.12.0",
                               "files":  [
                                             {
@@ -206,6 +207,7 @@
                               "platform":  "Linux",
                               "repo":  "devliquid/shamanic-dawn-releases",
                               "needs":  "64-bit Linux with OpenGL 4.5 or Vulkan",
+                              "guide": { "label": "How to set up a server", "url": "game/shamanic-dawn/server/" },
                               "fallbackVersion":  "1.12.0",
                               "files":  [
                                             {

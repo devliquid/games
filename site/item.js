@@ -171,6 +171,8 @@ const HELP = [
     <li><b>Linux:</b> run <code>chmod +x Breaker40-BaseStation-linux-*</code>, then start it with <code>./Breaker40-BaseStation-linux-x64</code> (or the arm64 one on a Raspberry Pi).</li>
     <li>On each radio, open <b>SETUP</b>, type the base station computer’s address (such as <code>192.168.1.20</code>) under <b>Base station address</b> and click <b>Connect</b>.</li>
     <li>To reach it from outside your home, forward TCP port <b>7140</b> on your router to that computer.</li></ol>` },
+  { app: 'shamanic-dawn', title: 'Setting up your own server', html: `<p>A server lets up to 16 people share one world. Download the <b>Server</b> for your system above, unzip it, open it and press <b>START</b>. The guide shows every step with pictures, and how to let friends join from outside your home.</p>
+    <p><a class="btn small" href="game/shamanic-dawn/server/">Open the server guide</a></p>` },
 ];
 function helpBoxes(a) {
   const plats = (a.downloads || []).map(d => d.platform), files = (a.downloads || []).flatMap(d => d.files || []);
