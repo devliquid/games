@@ -27,7 +27,7 @@
     {
       "src": "apps/techsweep/screenshot-5.jpg",
       "title": "One ticket",
-      "text": "The customer, the problem, the status, parts and labour, and before and after photos, all on one page. Print a QR label or a receipt.",
+      "text": "The customer, the problem, the status, parts and labor, and before and after photos, all on one page. Print a QR label or a receipt.",
       "hotspots": [
         { "x": 64, "y": 1, "w": 5.6, "h": 6.5, "to": 0, "label": "Tickets" },
         { "x": 75.5, "y": 1, "w": 5, "h": 6.5, "to": 2, "label": "Quote" }
@@ -52,6 +52,16 @@
       "title": "Crash analyzer",
       "text": "Feed it crash dumps and logs and it explains in plain English what most likely makes the PC crash.",
       "hotspots": []
+    },
+    {
+      "src": "apps/techsweep/screenshot-6.jpg",
+      "title": "Linux launcher",
+      "text": "On Linux it is one AppImage with nothing to install. This window opens every tool, and Run makes the intake report.",
+      "hotspots": [
+        { "x": 84.6, "y": 38, "w": 7.5, "h": 6.8, "to": 3, "label": "Open Tune-Up" },
+        { "x": 84.6, "y": 49, "w": 7.5, "h": 6.8, "to": 4, "label": "Open the Crash & Log Analyzer" },
+        { "x": 80.5, "y": 59.9, "w": 11.6, "h": 6.8, "to": 0, "label": "Start the bench server" }
+      ]
     }
   ]
 }
