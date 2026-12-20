@@ -17,12 +17,12 @@
         "platform": "Windows",
         "repo": "devliquid/cb-radio",
         "needs": "Windows 10 or 11",
-        "fallbackVersion": "1.2.4",
+        "fallbackVersion": "1.2.5",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Breaker40-CB-Setup-[0-9.]+\\.exe$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/Breaker40-CB-Setup-1.2.4.exe"
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/Breaker40-CB-Setup-1.2.5.exe"
           }
         ]
       },
@@ -30,28 +30,28 @@
         "platform": "Linux",
         "repo": "devliquid/cb-radio",
         "needs": "64-bit Linux",
-        "fallbackVersion": "1.2.4",
+        "fallbackVersion": "1.2.5",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Breaker40-CB-[0-9.]+-linux-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/Breaker40-CB-1.2.4-linux-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/Breaker40-CB-1.2.5-linux-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": ".deb for Ubuntu, Mint, Debian",
             "asset": "^breaker40-cb_[0-9.]+_amd64\\.deb$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/breaker40-cb_1.2.4_amd64.deb"
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/breaker40-cb_1.2.5_amd64.deb"
           },
           {
             "label": "AppImage for ARM (Raspberry Pi)",
             "asset": "^Breaker40-CB-[0-9.]+-linux-arm64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/Breaker40-CB-1.2.4-linux-arm64.AppImage"
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/Breaker40-CB-1.2.5-linux-arm64.AppImage"
           },
           {
             "label": ".deb for ARM",
             "asset": "^breaker40-cb_[0-9.]+_arm64\\.deb$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/breaker40-cb_1.2.4_arm64.deb"
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/breaker40-cb_1.2.5_arm64.deb"
           }
         ]
       },
@@ -59,23 +59,23 @@
         "platform": "Base station",
         "repo": "devliquid/cb-radio",
         "needs": "Windows 10 or 11, or a Windows server",
-        "fallbackVersion": "1.2.4",
+        "fallbackVersion": "1.2.5",
         "files": [
           {
             "label": "Download base station for Windows",
             "asset": "^Breaker40-BaseStation\\.exe$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/Breaker40-BaseStation.exe",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/Breaker40-BaseStation.exe",
             "note": "host your own radio channels"
           },
           {
             "label": "Base station for Linux",
             "asset": "^Breaker40-BaseStation-linux-x64$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/Breaker40-BaseStation-linux-x64"
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/Breaker40-BaseStation-linux-x64"
           },
           {
             "label": "Base station for Linux ARM (Raspberry Pi)",
             "asset": "^Breaker40-BaseStation-linux-arm64$",
-            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.4/Breaker40-BaseStation-linux-arm64"
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.2.5/Breaker40-BaseStation-linux-arm64"
           }
         ]
       },
