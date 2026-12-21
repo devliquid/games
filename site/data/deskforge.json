@@ -214,6 +214,16 @@
       "src": "apps/deskforge/screenshot-12.jpg",
       "title": "Light or dark",
       "text": "Choose your own colors, large buttons or classic menus."
+    },
+    {
+      "src": "apps/deskforge/screenshot-13.jpg",
+      "title": "Six screens on a cube",
+      "text": "Your screen steps back and becomes a cube. Turn it with the mouse and click a side to go there."
+    },
+    {
+      "src": "apps/deskforge/screenshot-14.jpg",
+      "title": "A side of its own",
+      "text": "Every side has its own windows and shortcuts. The small map shows what is where."
     }
   ]
 }
