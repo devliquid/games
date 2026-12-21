@@ -210,6 +210,64 @@
           "label": "Saturn"
         }
       ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-6.jpg",
+      "title": "Where are they today?",
+      "text": "The planets in their real places, seen from above, for any date you pick.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-7.jpg",
+      "title": "Turn Voyager 1 in your hands",
+      "text": "Find the Golden Record on its side, with greetings in 55 languages.",
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 0,
+          "label": "Sun"
+        },
+        {
+          "x": 31.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 1,
+          "label": "Earth"
+        }
+      ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-8.jpg",
+      "title": "Halley’s Comet, awake",
+      "text": "Near the Sun it grows a blue tail and a dusty one.",
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 0,
+          "label": "Sun"
+        },
+        {
+          "x": 31.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 1,
+          "label": "Earth"
+        }
+      ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-9.jpg",
+      "title": "Take the tour",
+      "text": "Sixteen stops from the Sun to Voyager 1. Press Read aloud to have it spoken.",
+      "hotspots": []
     }
   ]
 }

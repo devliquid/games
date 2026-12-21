@@ -5,14 +5,14 @@
 <meta name="description" content="Travel from the Sun to Pluto at true scale, where the Moon is one pixel wide.">
 <meta name="theme-color" content="#060608">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css?v=c419e77e"></head>
 <body>
 <canvas id="space" tabindex="0" aria-label="The solar system. Drag sideways to travel, use the wheel to zoom."></canvas>
 <div id="world" aria-hidden="false">
   <section id="title"><h1>The Long Way to&nbsp;Pluto</h1>
     <p>The solar system at its true size and true distances. The Moon is one pixel wide, and everything else follows from that.</p>
     <p class="how"><b>Drag sideways</b> to travel. <b>Mouse wheel</b> to zoom in and out. <b>Drag a planet</b> to turn it, <b>click it</b> to stop or start its spin.</p>
-    <button id="go" class="solid">Go to Mercury</button></section>
+    <button id="tourstart" class="solid">Take the tour</button> <button id="go" class="line">Go to Mercury</button></section>
 </div>
 <div id="marks"></div>
 <div id="tip" role="tooltip" hidden></div>
@@ -26,11 +26,22 @@
   <p class="hint"></p>
 </aside>
 
+<section id="motion" hidden><h3>Motion</h3>
+  <button id="spinall">Stop all spins</button><button id="real">True spin speeds</button>
+  <label>Moons travel <select id="moonspeed"><option value="0">not at all</option><option value="1">1 hour a second</option><option value="3" selected>3 hours a second</option><option value="12">12 hours a second</option><option value="24">1 day a second</option></select></label></section>
+
+<section id="hunt" hidden><button id="huntclose" class="x" aria-label="Close the hunt">×</button><h3>Scavenger hunt</h3><p id="huntcount"></p><ol id="huntlist"></ol><button id="huntreset" class="plain">Start over</button></section>
+<div id="toast" role="status" hidden></div>
+
+<section id="tour" hidden aria-live="polite"><p id="tourtext"></p>
+  <div><span id="tourstep"></span><button id="tourback">Back</button><button id="tourpause">Pause</button><button id="tournext">Next</button><button id="tourvoice" aria-pressed="false">Read aloud</button><button id="tourend">End the tour</button></div></section>
+
 <footer>
   <div class="tools">
     <div class="ride"><button id="ride" title="Travel at the speed of light">Ride at light speed</button><select id="speed" aria-label="How fast to ride">
-      <option value="1">1×</option><option value="10">10×</option><option value="100">100×</option><option value="500">500×</option></select></div>
-    <div class="right"><button id="spinall">Stop all spins</button><button id="real">True spin speeds</button>
+      <option value="1">1×</option><option value="10">10×</option><option value="100">100×</option><option value="500">500×</option></select>
+      <button id="touropen">Take the tour</button><button id="skyopen">Planets today</button><button id="huntopen">Hunt</button></div>
+    <div class="right"><button id="sound" aria-pressed="false">Sound off</button><button id="motionopen">Motion</button>
       <button id="one" title="Back to true size: the Moon is one pixel">True size</button>
       <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="about">About</button></div>
   </div>
@@ -38,14 +49,22 @@
   <nav id="nav"></nav>
 </footer>
 
+<section id="sky" hidden><canvas id="skymap" aria-label="The solar system from above"></canvas>
+  <div class="skytop"><h2 id="skywhen"></h2><p>Where the planets really are, seen from above. Drag to move, wheel to zoom, click a planet.</p></div>
+  <button id="skyclose" class="solid">Back to the journey</button>
+  <div class="skyinfo"><h3 id="skyname"></h3><p id="skytext"></p><button id="skynear">Jump to its closest day</button><button id="skygo"></button></div>
+  <div class="skybar"><div><button data-play="-365">Back 1 year a second</button><button data-play="-20">Back 20 days a second</button><button id="skytoday">Today</button><button data-play="20">20 days a second</button><button data-play="365">1 year a second</button>
+    <label>Date <input id="skydate" type="date"></label><button id="skyspread">True distances</button></div><input id="skyslide" type="range" min="0" step="1" aria-label="Date"></div></section>
+
 <dialog id="info"><h2>About</h2>
-  <p>Sizes and distances share one scale: 3,474.8 km to a pixel, the width of the Moon. Zooming changes both together. Distances are averages, and the planets are lined up in a row, which never really happens.</p>
-  <p>To keep things findable, a world smaller than a pixel is still drawn as a faint dot. Slow turners are sped up so you can see them move; “True spin speeds” puts them all on one clock, an hour every second. Sunlight is swung a little toward you so the planets aren’t half in the dark.</p>
+  <p>Sizes and distances share one scale: 3,474.8 km to a pixel, the width of the Moon. Zooming changes both together. Distances are averages, and the planets are lined up in a row, which never really happens. “Planets today” shows where they really are.</p>
+  <p>To keep things findable, a world smaller than a pixel is still drawn as a faint dot. Slow turners are sped up so you can see them move; “True spin speeds” puts them all on one clock, an hour every second. Sunlight is swung a little toward you so the planets aren’t half in the dark. Moons circle at their true distances, all on one clock.</p>
+  <p>Spacecraft and Halley’s Comet are drawn hugely larger than life, and simplified. Spacecraft positions are estimates for today. The hum is made up: space is silent. The tour is read by a computer voice, Kokoro (Apache licence).</p>
   <p>Parts of Pluto, Charon, Triton, Titan and Jupiter’s moons were never photographed up close. Those areas are filled in to match. The Sun’s surface is simulated.</p>
   <p>Inspired by Josh Worth’s <a href="https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html" target="_blank" rel="noopener">If the Moon Were Only 1 Pixel</a>, which had the idea first. All words and pictures here are separate from it.</p>
-  <p>Planet maps: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, colours adjusted). Moons: NASA and USGS Astrogeology. Pluto: NASA, JHUAPL, SwRI. Drawn with three.js. Typeface: Jost.</p>
+  <p>Planet maps: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, colours adjusted). Moons, Ceres and Vesta: NASA, DLR and USGS Astrogeology. Planet positions: JPL’s approximate elements. Pluto: NASA, JHUAPL, SwRI. Drawn with three.js. Typeface: Jost.</p>
   <p>Keys: arrows travel, + and − zoom, 0 to 9 jump to a world, space stops the spinning.</p>
   <p><a href="https://games.kb3dprints.com/#apps" target="_blank" rel="noopener">link</a> · More free apps, get them from our website</p>
   <form method="dialog"><button class="solid">Close</button></form></dialog>
-<!--DATA--><script src="app.js"></script>
+<!--DATA--><script src="app.js?v=c419e77e"></script>
 </body></html>

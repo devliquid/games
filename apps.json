@@ -1339,7 +1339,11 @@
             "apps/long-way-to-pluto/screenshot-2.jpg",
             "apps/long-way-to-pluto/screenshot-3.jpg",
             "apps/long-way-to-pluto/screenshot-4.jpg",
-            "apps/long-way-to-pluto/screenshot-5.jpg"
+            "apps/long-way-to-pluto/screenshot-5.jpg",
+            "apps/long-way-to-pluto/screenshot-6.jpg",
+            "apps/long-way-to-pluto/screenshot-7.jpg",
+            "apps/long-way-to-pluto/screenshot-8.jpg",
+            "apps/long-way-to-pluto/screenshot-9.jpg"
         ],
         "downloads": [
             {
@@ -1353,12 +1357,12 @@
                 ]
             }
         ],
-        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Every world is turning, and you can spin it, stop it and read about the places on it.",
+        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Every world is turning, and you can spin it, stop it and read about the places on it. New here? Take the spoken tour.",
         "sections": [
             {
                 "title": "Worlds up close",
                 "items": [
-                    "The Sun, all eight planets, Pluto and eight moons, drawn from real maps",
+                    "The Sun, all eight planets, Pluto and eight orbiting moons, drawn from real maps",
                     "A churning Sun with sunspots and flares; Earth with drifting clouds, city lights and auroras",
                     "Drag a world to turn it, or click it to stop or start its spin",
                     "Look under the clouds of Venus and through the haze of Titan",
@@ -1371,6 +1375,17 @@
                     "Named places turn with the ground: point at one to read about it",
                     "From Olympus Mons and the Great Red Spot to the first footprints on the Moon",
                     "How hot, how big, how long a day is, and what you would weigh"
+                ]
+            },
+            {
+                "title": "Things to do",
+                "items": [
+                    "Take a guided tour with 16 stops, read aloud if you like",
+                    "See where the planets really are today, or on any date you pick",
+                    "Hunt for 20 hidden places from their clues",
+                    "Turn spacecraft in your hands: Webb, Parker, New Horizons and both Voyagers",
+                    "Visit Halley’s Comet with its tails glowing, and the asteroids Ceres and Vesta",
+                    "Switch on a quiet space hum that changes from world to world"
                 ]
             },
             {
@@ -1409,7 +1424,7 @@
         },
         "footer": [
             "Inspired by Josh Worth’s “If the Moon Were Only 1 Pixel”. Planet maps by Solar System Scope (CC BY 4.0, colors adjusted); moons and Pluto from NASA and USGS.",
-            "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match."
+            "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match. Spacecraft and the comet are drawn hugely larger than life. The tour is read by a computer voice, Kokoro (Apache licence)."
         ]
     }
 ]
