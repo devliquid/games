@@ -264,6 +264,26 @@
       "src": "apps/deskforge/screenshot-22.jpg",
       "title": "Ready to send?",
       "text": "See what goes along unseen, such as names and comments, and save a clean copy."
+    },
+    {
+      "src": "apps/deskforge/screenshot-23.jpg",
+      "title": "PDF pages",
+      "text": "Drag pages into another order, turn them, remove them, or join files and photos."
+    },
+    {
+      "src": "apps/deskforge/screenshot-24.jpg",
+      "title": "Change a printed line",
+      "text": "A wrong date or price in a PDF? Click the line and type. Pictures can be moved or swapped too."
+    },
+    {
+      "src": "apps/deskforge/screenshot-25.jpg",
+      "title": "Really blacked out",
+      "text": "Private words are gone from the copy you send, not just covered."
+    },
+    {
+      "src": "apps/deskforge/screenshot-26.jpg",
+      "title": "A PDF becomes a document",
+      "text": "Text, headings, lists, tables and pictures open as a document you can change."
     }
   ]
 }

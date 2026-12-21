@@ -1101,7 +1101,7 @@
   {
     "id": "deskforge",
     "name": "DeskForge",
-    "tagline": "Documents, spreadsheets, presentations and PDF forms",
+    "tagline": "Documents, spreadsheets, presentations and PDF files",
     "icon": "apps/deskforge/icon.png",
     "banner": "apps/deskforge/banner.jpg",
     "wideShots": true,
@@ -1128,25 +1128,29 @@
       "apps/deskforge/screenshot-19.jpg",
       "apps/deskforge/screenshot-20.jpg",
       "apps/deskforge/screenshot-21.jpg",
-      "apps/deskforge/screenshot-22.jpg"
+      "apps/deskforge/screenshot-22.jpg",
+      "apps/deskforge/screenshot-23.jpg",
+      "apps/deskforge/screenshot-24.jpg",
+      "apps/deskforge/screenshot-25.jpg",
+      "apps/deskforge/screenshot-26.jpg"
     ],
     "downloads": [
       {
         "platform": "Windows",
         "repo": "devliquid/deskforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.8.0",
+        "fallbackVersion": "0.9.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^DeskForge-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-Setup-x64.exe",
             "note": "run it and follow the steps"
           },
           {
             "label": "Only the sides, for Windows",
             "asset": "^DeskForge-Sides-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-Sides-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-Sides-Setup-x64.exe",
             "note": "five more screens around yours, without the office programs; DeskForge already has them"
           }
         ]
@@ -1155,24 +1159,24 @@
         "platform": "Linux",
         "repo": "devliquid/deskforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.8.0",
+        "fallbackVersion": "0.9.0",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DeskForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-x86_64.AppImage",
             "note": "AppImage for any distro: allow it to run, then double-click"
           },
           {
             "label": "Only the sides, for Linux",
             "asset": "^DeskForge-Sides-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-Sides-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-Sides-x86_64.AppImage",
             "note": "needs an X11 session"
           }
         ]
       }
     ],
-    "intro": "DeskForge is a free office suite: a word processor, a spreadsheet and a presentation program in one window with tabs. It opens Word, Excel and PowerPoint files, also the old ones, without converting them first.",
+    "intro": "DeskForge is a free office suite: a word processor, a spreadsheet, a presentation program and a PDF editor in one window with tabs. It opens Word, Excel and PowerPoint files, also the old ones, without converting them first.",
     "sections": [
       {
         "title": "Your files stay yours",
@@ -1194,14 +1198,14 @@
         ]
       },
       {
-        "title": "New in 0.8",
+        "title": "PDF files, new in 0.9",
         "items": [
-          "Fill in PDF forms, type on the page and sign",
-          "Photos of receipts become rows in a spreadsheet",
-          "Projects: everything you had open for one job, back with one click",
-          "Time travel: go back to an earlier version of any file",
-          "What if? Sliders for the numbers in a sheet",
-          "Ready to send? Finds names, comments and hidden things before a file goes out"
+          "Move, turn, remove and join pages, or take some out as a new PDF",
+          "Change a printed line, or move and swap a picture",
+          "Black out private words so that they are really gone from the copy you send",
+          "Read a scan, so that you can find and copy its words",
+          "Make a document of a PDF or a scan, with its headings, lists, tables and pictures",
+          "Fill in forms, type on the page and sign"
         ]
       },
       {
@@ -1210,6 +1214,11 @@
           "Tables in a letter or on a slide that follow a spreadsheet",
           "One letter, many names: a finished letter or PDF for every row of a list",
           "Compare two versions, and trace where a formula gets its answer",
+          "Photos of receipts become rows in a spreadsheet",
+          "Projects: everything you had open for one job, back with one click",
+          "Time travel: go back to an earlier version of any file",
+          "What if? Sliders for the numbers in a sheet",
+          "Ready to send? Finds names, comments and hidden things before a file goes out",
           "Type what you want to do, and it finds the button"
         ]
       },
