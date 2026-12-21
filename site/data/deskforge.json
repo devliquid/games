@@ -224,6 +224,11 @@
       "src": "apps/deskforge/screenshot-14.jpg",
       "title": "A side of its own",
       "text": "Every side has its own windows and shortcuts. The small map shows what is where."
+    },
+    {
+      "src": "apps/deskforge/screenshot-15.jpg",
+      "title": "Tabs you can pull out",
+      "text": "Drag a tab away and it gets its own window. Drag it back onto the tabs and it is a tab again."
     }
   ]
 }
