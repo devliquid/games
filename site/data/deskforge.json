@@ -232,8 +232,8 @@
     },
     {
       "src": "apps/deskforge/screenshot-16.jpg",
-      "title": "Folders as tabs",
-      "text": "Drop a folder window on the tabs, and it sits next to your documents. Pull it out and it is a window again. Windows only."
+      "title": "Other windows as tabs",
+      "text": "Drop a folder, Notepad++ or browser window on the tabs, and it sits next to your documents. Pull it out and it is a window again. Windows only."
     }
   ]
 }
