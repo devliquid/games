@@ -229,6 +229,11 @@
       "src": "apps/deskforge/screenshot-15.jpg",
       "title": "Tabs you can pull out",
       "text": "Drag a tab away and it gets its own window. Drag it back onto the tabs and it is a tab again."
+    },
+    {
+      "src": "apps/deskforge/screenshot-16.jpg",
+      "title": "Folders as tabs",
+      "text": "Drop a folder window on the tabs, and it sits next to your documents. Pull it out and it is a window again. Windows only."
     }
   ]
 }
