@@ -1658,7 +1658,7 @@
                 ]
             }
         ],
-        "intro": "CoolerFace shows temperatures and more on the round screen of a Jungle Leopard CPU cooler. It takes the place of the program that came with the cooler, which used over 500 MB of memory on the computer it was made on. CoolerFace uses about 10 to 15 MB there.",
+        "intro": "The program that came with my Jungle Leopard CPU cooler kept growing until it used more than 1.5 GB of memory, just to show a few temperatures. It drove me nuts. CoolerFace does the same job in about 11 MB, less than 1% of that.",
         "sections": [
             {
                 "title": "On the cooler",
@@ -1696,6 +1696,22 @@
                 ]
             }
         ],
+        "compat": {
+            "title": "Why I made it: the memory",
+            "intro": "Both on my own computer, driving the same cooler screen. Yours may differ.",
+            "rows": [
+                {
+                    "brand": "The cooler's own program",
+                    "works": "Over 1.5 GB",
+                    "how": "It was at 569 MB when I measured it, and it had grown past 1.5 GB before."
+                },
+                {
+                    "brand": "CoolerFace",
+                    "works": "About 11 MB",
+                    "how": "With the moving Orbit face on. A picture or an animated GIF behind it adds a few MB."
+                }
+            ]
+        },
         "footer": [
             "No account, no ads, no tracking. CoolerFace looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
             "It runs with administrator rights, because Windows only lets administrators read the processor temperature. CoolerFace is not made or endorsed by Jungle Leopard."
