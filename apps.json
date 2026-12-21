@@ -1139,18 +1139,18 @@
         "platform": "Windows",
         "repo": "devliquid/deskforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.9.1",
+        "fallbackVersion": "0.9.2",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^DeskForge-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.2/DeskForge-Setup-x64.exe",
             "note": "run it and follow the steps"
           },
           {
             "label": "Only the sides, for Windows",
             "asset": "^DeskForge-Sides-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-Sides-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.2/DeskForge-Sides-Setup-x64.exe",
             "note": "five more screens around yours, without the office programs; DeskForge already has them"
           }
         ]
@@ -1159,18 +1159,18 @@
         "platform": "Linux",
         "repo": "devliquid/deskforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.9.1",
+        "fallbackVersion": "0.9.2",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DeskForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.2/DeskForge-x86_64.AppImage",
             "note": "AppImage for any distro: allow it to run, then double-click"
           },
           {
             "label": "Only the sides, for Linux",
             "asset": "^DeskForge-Sides-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-Sides-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.2/DeskForge-Sides-x86_64.AppImage",
             "note": "needs an X11 session"
           }
         ]
@@ -1203,7 +1203,8 @@
           "Move, turn, remove and join pages, or take some out as a new PDF",
           "Change a printed line, or move and swap a picture",
           "Black out private words so that they are really gone from the copy you send",
-          "Read a scan, so that you can find and copy its words",
+          "Read the words in scans, photos and pictures, so that you can find and copy them",
+          "Open pictures as a PDF: JPEG, PNG, TIFF and more, several pages together",
           "Make a document of a PDF or a scan, with its headings, lists, tables and pictures",
           "Fill in forms, type on the page and sign"
         ]
@@ -1214,7 +1215,7 @@
           "Tables in a letter or on a slide that follow a spreadsheet",
           "One letter, many names: a finished letter or PDF for every row of a list",
           "Compare two versions, and trace where a formula gets its answer",
-          "Photos of receipts become rows in a spreadsheet",
+          "Photos of receipts become rows in a spreadsheet: just keep dropping them in",
           "Projects: everything you had open for one job, back with one click",
           "Time travel: go back to an earlier version of any file",
           "What if? Sliders for the numbers in a sheet",
