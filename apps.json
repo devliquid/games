@@ -1139,18 +1139,18 @@
         "platform": "Windows",
         "repo": "devliquid/deskforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.9.0",
+        "fallbackVersion": "0.9.1",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^DeskForge-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-Setup-x64.exe",
             "note": "run it and follow the steps"
           },
           {
             "label": "Only the sides, for Windows",
             "asset": "^DeskForge-Sides-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-Sides-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-Sides-Setup-x64.exe",
             "note": "five more screens around yours, without the office programs; DeskForge already has them"
           }
         ]
@@ -1159,18 +1159,18 @@
         "platform": "Linux",
         "repo": "devliquid/deskforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.9.0",
+        "fallbackVersion": "0.9.1",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DeskForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-x86_64.AppImage",
             "note": "AppImage for any distro: allow it to run, then double-click"
           },
           {
             "label": "Only the sides, for Linux",
             "asset": "^DeskForge-Sides-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.0/DeskForge-Sides-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.9.1/DeskForge-Sides-x86_64.AppImage",
             "note": "needs an X11 session"
           }
         ]
