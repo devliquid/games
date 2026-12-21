@@ -5,7 +5,7 @@
 <meta name="description" content="Travel from the Sun to Pluto at true scale, where the Moon is one pixel wide.">
 <meta name="theme-color" content="#060608">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=c419e77e"></head>
+<link rel="stylesheet" href="style.css?v=544c845f"></head>
 <body>
 <canvas id="space" tabindex="0" aria-label="The solar system. Drag sideways to travel, use the wheel to zoom."></canvas>
 <div id="world" aria-hidden="false">
@@ -34,14 +34,14 @@
 <div id="toast" role="status" hidden></div>
 
 <section id="tour" hidden aria-live="polite"><p id="tourtext"></p>
-  <div><span id="tourstep"></span><button id="tourback">Back</button><button id="tourpause">Pause</button><button id="tournext">Next</button><button id="tourvoice" aria-pressed="false">Read aloud</button><button id="tourend">End the tour</button></div></section>
+  <div><span id="tourstep"></span><button id="tourback">Back</button><button id="tourpause">Pause</button><button id="tournext">Next</button><button id="tourvoice" class="on" aria-pressed="true">Voice on</button><button id="tourend">End the tour</button></div></section>
 
 <footer>
   <div class="tools">
     <div class="ride"><button id="ride" title="Travel at the speed of light">Ride at light speed</button><select id="speed" aria-label="How fast to ride">
       <option value="1">1×</option><option value="10">10×</option><option value="100">100×</option><option value="500">500×</option></select>
       <button id="touropen">Take the tour</button><button id="skyopen">Planets today</button><button id="huntopen">Hunt</button></div>
-    <div class="right"><button id="sound" aria-pressed="false">Sound off</button><button id="motionopen">Motion</button>
+    <div class="right"><button id="sound" aria-pressed="false" title="A quiet space hum">Sound off</button><button id="motionopen">Motion</button>
       <button id="one" title="Back to true size: the Moon is one pixel">True size</button>
       <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="about">About</button></div>
   </div>
@@ -66,5 +66,5 @@
   <p>Keys: arrows travel, + and − zoom, 0 to 9 jump to a world, space stops the spinning.</p>
   <p><a href="https://games.kb3dprints.com/#apps" target="_blank" rel="noopener">link</a> · More free apps, get them from our website</p>
   <form method="dialog"><button class="solid">Close</button></form></dialog>
-<!--DATA--><script src="app.js?v=c419e77e"></script>
+<!--DATA--><script src="app.js?v=544c845f"></script>
 </body></html>
