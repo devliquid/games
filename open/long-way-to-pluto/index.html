@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Long Way to Pluto</title>
+<meta name="description" content="Travel from the Sun to Pluto at true scale, where the Moon is one pixel wide.">
+<meta name="theme-color" content="#060608">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="space" tabindex="0" aria-label="The solar system. Drag sideways to travel, use the wheel to zoom."></canvas>
+<div id="world" aria-hidden="false">
+  <section id="title"><h1>The Long Way to&nbsp;Pluto</h1>
+    <p>The solar system at its true size and true distances. The Moon is one pixel wide, and everything else follows from that.</p>
+    <p class="how"><b>Drag sideways</b> to travel. <b>Mouse wheel</b> to zoom in and out. <b>Drag a planet</b> to turn it, <b>click it</b> to stop or start its spin.</p>
+    <button id="go" class="solid">Go to Mercury</button></section>
+</div>
+<div id="marks"></div>
+<div id="tip" role="tooltip" hidden></div>
+
+<header id="where"><button id="unit" title="Change the unit"><span id="dist">0</span> <span id="unitname">km</span></button>
+  <div id="scale"></div></header>
+
+<aside id="card" hidden>
+  <h2></h2><p class="line"></p><dl></dl>
+  <div class="acts"><button id="spin"></button><button id="under"></button><button id="cmp">Put Earth beside it</button><button id="up">Straighten</button></div>
+  <p class="hint"></p>
+</aside>
+
+<footer>
+  <div class="tools">
+    <div class="ride"><button id="ride" title="Travel at the speed of light">Ride at light speed</button><select id="speed" aria-label="How fast to ride">
+      <option value="1">1×</option><option value="10">10×</option><option value="100">100×</option><option value="500">500×</option></select></div>
+    <div class="right"><button id="spinall">Stop all spins</button><button id="real">True spin speeds</button>
+      <button id="one" title="Back to true size: the Moon is one pixel">True size</button>
+      <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="about">About</button></div>
+  </div>
+  <div id="track" title="Click to travel there"><div id="here"></div></div>
+  <nav id="nav"></nav>
+</footer>
+
+<dialog id="info"><h2>About</h2>
+  <p>Sizes and distances share one scale: 3,474.8 km to a pixel, the width of the Moon. Zooming changes both together. Distances are averages, and the planets are lined up in a row, which never really happens.</p>
+  <p>To keep things findable, a world smaller than a pixel is still drawn as a faint dot. Slow turners are sped up so you can see them move; “True spin speeds” puts them all on one clock, an hour every second. Sunlight is swung a little toward you so the planets aren’t half in the dark.</p>
+  <p>Parts of Pluto, Charon, Triton, Titan and Jupiter’s moons were never photographed up close. Those areas are filled in to match. The Sun’s surface is simulated.</p>
+  <p>Inspired by Josh Worth’s <a href="https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html" target="_blank" rel="noopener">If the Moon Were Only 1 Pixel</a>, which had the idea first. All words and pictures here are separate from it.</p>
+  <p>Planet maps: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, colours adjusted). Moons: NASA and USGS Astrogeology. Pluto: NASA, JHUAPL, SwRI. Drawn with three.js. Typeface: Jost.</p>
+  <p>Keys: arrows travel, + and − zoom, 0 to 9 jump to a world, space stops the spinning.</p>
+  <p><a href="https://games.kb3dprints.com/#apps" target="_blank" rel="noopener">link</a> · More free apps, get them from our website</p>
+  <form method="dialog"><button class="solid">Close</button></form></dialog>
+<!--DATA--><script src="app.js"></script>
+</body></html>

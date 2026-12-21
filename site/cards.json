@@ -173,5 +173,12 @@
   "shot": "apps/systemcore/summary.jpg",
   "landscape": false,
   "demo": true
+ },
+ "long-way-to-pluto": {
+  "style": "--bg:#08080b;--bg2:#191510;--surface:#141319;--ink:#efe9dd;--mute:#b0a99d;--accent:#ffb545;--accent2:#ffd694;--on:#1b1206;--font:\"Jost\",Fredoka,system-ui,sans-serif;--r:8px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Jost\";src:url(\"open/long-way-to-pluto/fonts/jost.woff2\");font-display:swap}",
+  "shot": "apps/long-way-to-pluto/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

@@ -1325,5 +1325,91 @@
             "label": "All downloads",
             "url": "https://github.com/devliquid/systemcore-releases/releases/latest"
         }
+    },
+    {
+        "id": "long-way-to-pluto",
+        "name": "The Long Way to Pluto",
+        "tagline": "Fly from the Sun to Pluto at true scale",
+        "icon": "apps/long-way-to-pluto/icon.png",
+        "banner": "apps/long-way-to-pluto/banner.jpg",
+        "wideShots": true,
+        "web": "open/long-way-to-pluto/",
+        "screenshots": [
+            "apps/long-way-to-pluto/screenshot-1.jpg",
+            "apps/long-way-to-pluto/screenshot-2.jpg",
+            "apps/long-way-to-pluto/screenshot-3.jpg",
+            "apps/long-way-to-pluto/screenshot-4.jpg",
+            "apps/long-way-to-pluto/screenshot-5.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "In your browser",
+                "needs": "An up-to-date browser. Best on a computer with a mouse; it also works on phones",
+                "files": [
+                    {
+                        "label": "Open The Long Way to Pluto",
+                        "url": "open/long-way-to-pluto/"
+                    }
+                ]
+            }
+        ],
+        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Every world is turning, and you can spin it, stop it and read about the places on it.",
+        "sections": [
+            {
+                "title": "Worlds up close",
+                "items": [
+                    "The Sun, all eight planets, Pluto and eight moons, drawn from real maps",
+                    "A churning Sun with sunspots and flares; Earth with drifting clouds, city lights and auroras",
+                    "Drag a world to turn it, or click it to stop or start its spin",
+                    "Look under the clouds of Venus and through the haze of Titan",
+                    "Put Earth beside any other world to compare them"
+                ]
+            },
+            {
+                "title": "Places and facts",
+                "items": [
+                    "Named places turn with the ground: point at one to read about it",
+                    "From Olympus Mons and the Great Red Spot to the first footprints on the Moon",
+                    "How hot, how big, how long a day is, and what you would weigh"
+                ]
+            },
+            {
+                "title": "The long way",
+                "items": [
+                    "Sizes and distances share one scale, so you feel how empty space is",
+                    "Ride at the speed of light, or up to 500 times faster",
+                    "Come across the Webb telescope, Ceres, the Voyagers and more on the way"
+                ]
+            }
+        ],
+        "compat": {
+            "title": "How it works",
+            "rows": [
+                {
+                    "brand": "1. Travel",
+                    "works": "Drag empty space sideways",
+                    "how": "Or click a world’s name at the bottom to fly straight there."
+                },
+                {
+                    "brand": "2. Zoom",
+                    "works": "Roll the mouse wheel",
+                    "how": "Point near a planet and zoom in: it locks on, even when the planet is only a few pixels wide. On a phone, pinch."
+                },
+                {
+                    "brand": "3. Turn",
+                    "works": "Drag a planet",
+                    "how": "Click it to stop or start its spin."
+                },
+                {
+                    "brand": "4. Explore",
+                    "works": "Point at a marked place",
+                    "how": "The planet holds still while you read."
+                }
+            ]
+        },
+        "footer": [
+            "Inspired by Josh Worth’s “If the Moon Were Only 1 Pixel”. Planet maps by Solar System Scope (CC BY 4.0, colors adjusted); moons and Pluto from NASA and USGS.",
+            "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match."
+        ]
     }
 ]

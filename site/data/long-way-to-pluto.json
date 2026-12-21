@@ -1,0 +1,215 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#08080b",
+    "bg2": "#191510",
+    "surface": "#141319",
+    "ink": "#efe9dd",
+    "mute": "#b0a99d",
+    "accent": "#ffb545",
+    "accent2": "#ffd694",
+    "onAccent": "#1b1206",
+    "font": "Jost",
+    "fontFile": "open/long-way-to-pluto/fonts/jost.woff2",
+    "radius": 8
+  },
+  "shots": [
+    {
+      "src": "apps/long-way-to-pluto/screenshot-1.jpg",
+      "title": "Start at the Sun",
+      "text": "At true size the Sun is 400 pixels wide and the Moon is one. Drag sideways to set off.",
+      "hotspots": [
+        {
+          "x": 31.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 1,
+          "label": "Earth"
+        },
+        {
+          "x": 41,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 2,
+          "label": "Mars"
+        },
+        {
+          "x": 61,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 3,
+          "label": "Saturn"
+        },
+        {
+          "x": 51,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 4,
+          "label": "Jupiter"
+        }
+      ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-2.jpg",
+      "title": "Zoom in on Earth",
+      "text": "Clouds drift over the ground, and city lights come on across the night side.",
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 0,
+          "label": "Sun"
+        },
+        {
+          "x": 41,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 2,
+          "label": "Mars"
+        },
+        {
+          "x": 61,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 3,
+          "label": "Saturn"
+        },
+        {
+          "x": 51,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 4,
+          "label": "Jupiter"
+        }
+      ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-3.jpg",
+      "title": "Read about places",
+      "text": "Point at a marked place to find out what it is. This is the tallest volcano known.",
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 0,
+          "label": "Sun"
+        },
+        {
+          "x": 31.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 1,
+          "label": "Earth"
+        },
+        {
+          "x": 61,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 3,
+          "label": "Saturn"
+        },
+        {
+          "x": 51,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 4,
+          "label": "Jupiter"
+        }
+      ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-4.jpg",
+      "title": "Saturn and its rings",
+      "text": "Turn it any way you like. The rings throw their shadow on the planet, and the planet on the rings.",
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 0,
+          "label": "Sun"
+        },
+        {
+          "x": 31.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 1,
+          "label": "Earth"
+        },
+        {
+          "x": 41,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 2,
+          "label": "Mars"
+        },
+        {
+          "x": 51,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 4,
+          "label": "Jupiter"
+        }
+      ]
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-5.jpg",
+      "title": "Compare sizes",
+      "text": "One click puts Earth beside any other world, at the same scale.",
+      "hotspots": [
+        {
+          "x": 0.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 0,
+          "label": "Sun"
+        },
+        {
+          "x": 31.2,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 1,
+          "label": "Earth"
+        },
+        {
+          "x": 41,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 2,
+          "label": "Mars"
+        },
+        {
+          "x": 61,
+          "y": 93.8,
+          "w": 6,
+          "h": 5,
+          "to": 3,
+          "label": "Saturn"
+        }
+      ]
+    }
+  ]
+}
