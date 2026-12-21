@@ -1,0 +1,174 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#060a10",
+    "bg2": "#02060a",
+    "surface": "#0b121c",
+    "ink": "#cfe9f5",
+    "mute": "#6f93a9",
+    "accent": "#27e1ff",
+    "accent2": "#2bff88",
+    "onAccent": "#060a10",
+    "font": "\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/coolerface/face.jpg",
+      "title": "Orbit",
+      "text": "The CPU temperature sits in the middle and the other readings slowly circle it. The left side shows what the cooler shows. The readings in these pictures are made up.",
+      "hotspots": [
+        {
+          "x": 61.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 1,
+          "label": "Heat page"
+        },
+        {
+          "x": 70.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 3,
+          "label": "Colors page"
+        },
+        {
+          "x": 88.2,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 4,
+          "label": "Screen page"
+        },
+        {
+          "x": 51.9,
+          "y": 24.8,
+          "w": 21.6,
+          "h": 5.9,
+          "to": 2,
+          "label": "Change the style"
+        }
+      ]
+    },
+    {
+      "src": "apps/coolerface/heat.jpg",
+      "title": "Red when it gets hot",
+      "text": "You choose where the color starts to change and where it is fully hot. Drag the slider under the picture to try a temperature.",
+      "hotspots": [
+        {
+          "x": 51.9,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 0,
+          "label": "Face page"
+        },
+        {
+          "x": 70.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 3,
+          "label": "Colors page"
+        },
+        {
+          "x": 88.2,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 4,
+          "label": "Screen page"
+        }
+      ]
+    },
+    {
+      "src": "apps/coolerface/four-numbers.jpg",
+      "title": "Four numbers",
+      "text": "A calmer face: four big readings of your choice with a ring around them.",
+      "hotspots": [
+        {
+          "x": 61.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 1,
+          "label": "Heat page"
+        },
+        {
+          "x": 70.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 3,
+          "label": "Colors page"
+        },
+        {
+          "x": 88.2,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 4,
+          "label": "Screen page"
+        },
+        {
+          "x": 51.9,
+          "y": 24.8,
+          "w": 21.6,
+          "h": 5.9,
+          "to": 0,
+          "label": "Change the style"
+        }
+      ]
+    },
+    {
+      "src": "apps/coolerface/colors.jpg",
+      "title": "Any color you like",
+      "text": "Every part of the picture has its own color.",
+      "hotspots": [
+        {
+          "x": 83.3,
+          "y": 88.7,
+          "w": 13.4,
+          "h": 5.9,
+          "to": 0,
+          "label": "Done"
+        }
+      ]
+    },
+    {
+      "src": "apps/coolerface/screen.jpg",
+      "title": "The screen itself",
+      "text": "Brightness, which way up the picture is, Celsius or Fahrenheit, and starting with Windows.",
+      "hotspots": [
+        {
+          "x": 51.9,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 0,
+          "label": "Face page"
+        },
+        {
+          "x": 61.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 1,
+          "label": "Heat page"
+        },
+        {
+          "x": 70.0,
+          "y": 13.1,
+          "w": 8.4,
+          "h": 5.3,
+          "to": 3,
+          "label": "Colors page"
+        }
+      ]
+    }
+  ]
+}

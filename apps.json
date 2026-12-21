@@ -1627,5 +1627,82 @@
             "Inspired by Josh Worth’s “If the Moon Were Only 1 Pixel”. Planet maps by Solar System Scope (CC BY 4.0, colors adjusted); moons and Pluto from NASA and USGS. Mars wind recording: NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaéro.",
             "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match. Spacecraft and the comet are drawn hugely larger than life. The ground you stand on is made up, and so are most of the dots in the Milky Way. Everything read aloud is a computer voice, Kokoro (Apache licence)."
         ]
+    },
+    {
+        "id": "coolerface",
+        "name": "CoolerFace",
+        "tagline": "Your computer's temperatures on a Jungle Leopard cooler, in very little memory",
+        "icon": "apps/coolerface/icon.png",
+        "banner": "apps/coolerface/banner.jpg",
+        "wideShots": true,
+        "screenshots": [
+            "apps/coolerface/face.jpg",
+            "apps/coolerface/heat.jpg",
+            "apps/coolerface/four-numbers.jpg",
+            "apps/coolerface/colors.jpg",
+            "apps/coolerface/screen.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/coolerface-releases",
+                "needs": "Windows 10 or 11, 64-bit, and a Jungle Leopard CPU cooler with the round 480 x 480 USB screen",
+                "fallbackVersion": "0.3.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^CoolerFace-[0-9.]+-Setup\\.exe$",
+                        "fallback": "https://github.com/devliquid/coolerface-releases/releases/download/v0.3.0/CoolerFace-0.3.0-Setup.exe",
+                        "note": "run it and follow the steps; for the processor temperature also install the free PawnIO driver from pawnio.eu"
+                    }
+                ]
+            }
+        ],
+        "intro": "CoolerFace shows temperatures and more on the round screen of a Jungle Leopard CPU cooler. It takes the place of the program that came with the cooler, which used over 500 MB of memory on the computer it was made on. CoolerFace uses about 10 to 15 MB there.",
+        "sections": [
+            {
+                "title": "On the cooler",
+                "items": [
+                    "Orbit: the CPU temperature in the middle, with the other readings slowly circling it",
+                    "Four numbers: four big readings with a ring around them",
+                    "CPU and graphics card temperature and usage, graphics fan speed, memory in use and a clock",
+                    "Colors glide to warm and then red when things get hot",
+                    "Your own picture or animated GIF behind the readings"
+                ]
+            },
+            {
+                "title": "Easy to change",
+                "items": [
+                    "A settings window with a live picture of what the cooler shows",
+                    "Try any temperature to see how it will look",
+                    "Choose what goes where, and the color of every part",
+                    "Celsius or Fahrenheit, 12 or 24 hours, brightness, and which way up the picture is"
+                ]
+            },
+            {
+                "title": "Check before you install",
+                "items": [
+                    "Made for one screen: the round 4 inch, 480 x 480 one that Device Manager shows as USB\\VID_33C3&PID_7792. Other Jungle Leopard screens may not work",
+                    "Processor temperature: AMD Ryzen only for now, with the free PawnIO driver",
+                    "Graphics card readings: AMD cards only for now",
+                    "Processor usage, memory and the clock work with any brand"
+                ]
+            },
+            {
+                "title": "Easy to go back",
+                "items": [
+                    "The Jungle Leopard Display program is closed and no longer starts with Windows, but it stays installed",
+                    "Removing CoolerFace brings it back"
+                ]
+            }
+        ],
+        "footer": [
+            "No account, no ads, no tracking. CoolerFace looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
+            "It runs with administrator rights, because Windows only lets administrators read the processor temperature. CoolerFace is not made or endorsed by Jungle Leopard."
+        ],
+        "more": {
+            "label": "All downloads",
+            "url": "https://github.com/devliquid/coolerface-releases/releases"
+        }
     }
 ]
