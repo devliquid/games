@@ -266,7 +266,43 @@
     {
       "src": "apps/long-way-to-pluto/screenshot-9.jpg",
       "title": "Take the tour",
-      "text": "Sixteen stops from the Sun to Voyager 1. A voice reads each one to you.",
+      "text": "Sixteen stops from the Sun to Voyager 1, each one read to you.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-10.jpg",
+      "title": "Sunset on Mars",
+      "text": "It is blue. Land on any world, look around, drop a ball or jump.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-11.jpg",
+      "title": "Jupiter from Io",
+      "text": "Nearly forty times as wide as our Moon looks from home, with a volcano on the horizon.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-12.jpg",
+      "title": "Cut Earth open",
+      "text": "Crust, mantle, and the iron core in the middle. Every world opens up.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-13.jpg",
+      "title": "The next eclipses",
+      "text": "Real dates and real places. This is August 2, 2027, over North Africa.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-14.jpg",
+      "title": "Fly with Voyager 1",
+      "text": "Follow the real path from world to world while a voice tells the story.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-15.jpg",
+      "title": "The whole Milky Way",
+      "text": "Pull back past Pluto and keep going. Everything else on this page is inside one dot.",
       "hotspots": []
     }
   ]

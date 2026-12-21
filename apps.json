@@ -1343,7 +1343,13 @@
             "apps/long-way-to-pluto/screenshot-6.jpg",
             "apps/long-way-to-pluto/screenshot-7.jpg",
             "apps/long-way-to-pluto/screenshot-8.jpg",
-            "apps/long-way-to-pluto/screenshot-9.jpg"
+            "apps/long-way-to-pluto/screenshot-9.jpg",
+            "apps/long-way-to-pluto/screenshot-10.jpg",
+            "apps/long-way-to-pluto/screenshot-11.jpg",
+            "apps/long-way-to-pluto/screenshot-12.jpg",
+            "apps/long-way-to-pluto/screenshot-13.jpg",
+            "apps/long-way-to-pluto/screenshot-14.jpg",
+            "apps/long-way-to-pluto/screenshot-15.jpg"
         ],
         "downloads": [
             {
@@ -1357,7 +1363,7 @@
                 ]
             }
         ],
-        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Every world is turning, and you can spin it, stop it and read about the places on it. New here? Take the spoken tour.",
+        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Land on a world and look around, cut it open, fly along with Voyager, or keep pulling back until you see the whole Milky Way. Point at any place and a voice tells you about it. New here? Take the tour.",
         "sections": [
             {
                 "title": "Worlds up close",
@@ -1366,21 +1372,33 @@
                     "A churning Sun with sunspots and flares; Earth with drifting clouds, city lights and auroras",
                     "Drag a world to turn it, or click it to stop or start its spin",
                     "Look under the clouds of Venus and through the haze of Titan",
-                    "Put Earth beside any other world to compare them"
+                    "Put Earth beside any other world to compare them",
+                    "Cut a world open to see its layers, from Earth’s iron core to Europa’s hidden ocean"
+                ]
+            },
+            {
+                "title": "Stand on a world",
+                "items": [
+                    "Look around from the ground on 20 worlds, with the Sun and planets at their real size in the sky",
+                    "Watch the blue sunset on Mars, or Jupiter hanging over the volcanoes of Io",
+                    "Drop a ball or jump, and feel how strong the pull is",
+                    "The gas giants have no ground, so you stand on a deck above the clouds"
                 ]
             },
             {
                 "title": "Places and facts",
                 "items": [
-                    "Named places turn with the ground: point at one to read about it",
+                    "Named places turn with the ground: point at one and a voice reads you its story",
                     "From Olympus Mons and the Great Red Spot to the first footprints on the Moon",
-                    "How hot, how big, how long a day is, and what you would weigh"
+                    "Type your birthday and weight to see your age, next birthday and weight on every world"
                 ]
             },
             {
                 "title": "Things to do",
                 "items": [
                     "Take a guided tour with 16 stops, read aloud to you",
+                    "Fly along with Voyager 1, Voyager 2, New Horizons and Apollo 11",
+                    "Watch the next real eclipse cross the Earth, and see where the shadow falls",
                     "See where the planets really are today, or on any date you pick",
                     "Hunt for 20 hidden places from their clues",
                     "Turn spacecraft in your hands: Webb, Parker, New Horizons and both Voyagers",
@@ -1393,7 +1411,8 @@
                 "items": [
                     "Sizes and distances share one scale, so you feel how empty space is",
                     "Ride at the speed of light, or up to 500 times faster",
-                    "Come across the Webb telescope, Ceres, the Voyagers and more on the way"
+                    "Come across the Webb telescope, Ceres, the Voyagers and more on the way",
+                    "Pull back past Pluto to the nearest stars, and on to the whole Milky Way"
                 ]
             }
         ],
@@ -1424,7 +1443,7 @@
         },
         "footer": [
             "Inspired by Josh Worth’s “If the Moon Were Only 1 Pixel”. Planet maps by Solar System Scope (CC BY 4.0, colors adjusted); moons and Pluto from NASA and USGS.",
-            "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match. Spacecraft and the comet are drawn hugely larger than life. The tour is read by a computer voice, Kokoro (Apache licence)."
+            "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match. Spacecraft and the comet are drawn hugely larger than life. The ground you stand on is made up, and so are most of the dots in the Milky Way. Everything read aloud is a computer voice, Kokoro (Apache licence)."
         ]
     }
 ]
