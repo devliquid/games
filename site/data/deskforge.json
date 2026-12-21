@@ -292,6 +292,11 @@
       "src": "apps/deskforge/screenshot-26.jpg",
       "title": "A PDF becomes a document",
       "text": "Text, headings, lists, tables and pictures open as a document you can change."
+    },
+    {
+      "src": "apps/deskforge/screenshot-27.jpg",
+      "title": "Animations with a timeline",
+      "text": "Each bar is something that moves on the slide. Drag it to start later, or drag its end to make it slower."
     }
   ]
 }
