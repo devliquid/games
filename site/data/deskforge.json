@@ -1,0 +1,219 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "light",
+    "bg": "#eef2fb",
+    "bg2": "#dde6f9",
+    "surface": "#ffffff",
+    "ink": "#1d2430",
+    "mute": "#566276",
+    "accent": "#2f6fed",
+    "accent2": "#e8622c",
+    "onAccent": "#ffffff",
+    "font": "Carlito, Calibri, \"Segoe UI\", sans-serif",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "apps/deskforge/screenshot-1.jpg",
+      "title": "Everything starts here",
+      "text": "Start a document, spreadsheet or presentation, or go on with a file you had open. Click a file to open it.",
+      "hotspots": [
+        {
+          "x": 48.7,
+          "y": 19.8,
+          "w": 23.4,
+          "h": 16.9,
+          "to": 1,
+          "label": "Newsletter.docx"
+        },
+        {
+          "x": 73.2,
+          "y": 19.8,
+          "w": 23.4,
+          "h": 16.9,
+          "to": 2,
+          "label": "Plant sale.xlsx"
+        },
+        {
+          "x": 1.2,
+          "y": 50.5,
+          "w": 18.2,
+          "h": 5.5,
+          "to": 9,
+          "label": "Templates"
+        },
+        {
+          "x": 89.3,
+          "y": 0.6,
+          "w": 7.6,
+          "h": 5.9,
+          "to": 10,
+          "label": "Assistant"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-2.jpg",
+      "title": "Documents",
+      "text": "Write letters, reports and newsletters with pictures, tables and lists. Word files open as they are.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-3.jpg",
+      "title": "Spreadsheets",
+      "text": "Lists, budgets and sums, with more than 130 formulas. Excel files open as they are.",
+      "hotspots": [
+        {
+          "x": 0.6,
+          "y": 10.7,
+          "w": 4.5,
+          "h": 8.8,
+          "to": 3,
+          "label": "Columns"
+        },
+        {
+          "x": 60.5,
+          "y": 10.7,
+          "w": 3.3,
+          "h": 8.8,
+          "to": 6,
+          "label": "Trace"
+        },
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-4.jpg",
+      "title": "Charts",
+      "text": "Pick a table, click a kind and it is done. The chart follows the numbers.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-5.jpg",
+      "title": "A chart in your letter",
+      "text": "Copy a chart and paste it in a document or on a slide.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-6.jpg",
+      "title": "Presentations",
+      "text": "Slides with themes, shapes and pictures, shown on the whole screen.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-7.jpg",
+      "title": "Where does this number come from?",
+      "text": "Trace shows with arrows and step by step how a formula gets its answer.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-8.jpg",
+      "title": "What did somebody change?",
+      "text": "Compare two versions: red words are gone, green words are new.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-9.jpg",
+      "title": "X-ray",
+      "text": "See every space, gap and hidden mark that makes a page look odd.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-10.jpg",
+      "title": "Templates",
+      "text": "Ready-made letters, budgets, invoices and more. Change the words and you are done.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 43.0,
+          "w": 18.2,
+          "h": 5.5,
+          "to": 0,
+          "label": "Recent files"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-11.jpg",
+      "title": "AI on your own computer",
+      "text": "Summarize, correct or ask questions. It works without the internet, and nothing you write leaves your computer."
+    },
+    {
+      "src": "apps/deskforge/screenshot-12.jpg",
+      "title": "Light or dark",
+      "text": "Choose your own colors, large buttons or classic menus."
+    }
+  ]
+}

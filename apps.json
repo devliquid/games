@@ -1098,6 +1098,104 @@
             "url": "https://github.com/devliquid/netorbit-releases/releases/latest"
         }
     },
+  {
+    "id": "deskforge",
+    "name": "DeskForge",
+    "tagline": "Documents, spreadsheets and presentations",
+    "icon": "apps/deskforge/icon.png",
+    "banner": "apps/deskforge/banner.jpg",
+    "wideShots": true,
+    "manual": "https://github.com/devliquid/deskforge-releases/releases/latest/download/DeskForge-Guide.pdf",
+    "screenshots": [
+      "apps/deskforge/screenshot-1.jpg",
+      "apps/deskforge/screenshot-2.jpg",
+      "apps/deskforge/screenshot-3.jpg",
+      "apps/deskforge/screenshot-4.jpg",
+      "apps/deskforge/screenshot-5.jpg",
+      "apps/deskforge/screenshot-6.jpg",
+      "apps/deskforge/screenshot-7.jpg",
+      "apps/deskforge/screenshot-8.jpg",
+      "apps/deskforge/screenshot-9.jpg",
+      "apps/deskforge/screenshot-10.jpg",
+      "apps/deskforge/screenshot-11.jpg",
+      "apps/deskforge/screenshot-12.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/deskforge-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.3.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^DeskForge-Setup-x64\\.exe$",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.3.0/DeskForge-Setup-x64.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/deskforge-releases",
+        "needs": "64-bit Linux",
+        "fallbackVersion": "0.3.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^DeskForge-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.3.0/DeskForge-x86_64.AppImage",
+            "note": "AppImage for any distro: allow it to run, then double-click"
+          }
+        ]
+      }
+    ],
+    "intro": "DeskForge is a free office suite: a word processor, a spreadsheet and a presentation program in one window with tabs. It opens Word, Excel and PowerPoint files, also the old ones, without converting them first.",
+    "sections": [
+      {
+        "title": "Your files stay yours",
+        "items": [
+          "Opens and saves .docx, .xlsx and .pptx, and reads the old .doc, .xls and .ppt",
+          "Parts it can’t show yet stay in the file when you save",
+          "Makes PDF files, and keeps a copy of unsaved work in case the computer stops"
+        ]
+      },
+      {
+        "title": "Documents, sheets and slides",
+        "items": [
+          "Styles, lists, tables, pictures, headers and page numbers",
+          "More than 130 formulas, sorting, and twelve kinds of charts that follow your numbers",
+          "Themes, shapes, notes and a full-screen slideshow",
+          "Templates for letters, reports, budgets, invoices and lessons"
+        ]
+      },
+      {
+        "title": "Things that save time",
+        "items": [
+          "Tables in a letter or on a slide that follow a spreadsheet",
+          "One letter, many names: a finished letter or PDF for every row of a list",
+          "Compare two versions, and trace where a formula gets its answer",
+          "Type what you want to do, and it finds the button"
+        ]
+      },
+      {
+        "title": "AI that stays at home",
+        "items": [
+          "Summarize, rewrite, correct, make formulas, or ask about a whole folder",
+          "Runs on your own computer after one download, also without internet",
+          "Nothing you write is sent anywhere"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. DeskForge updates itself, and every update is checked before it is installed.",
+      "DeskForge is not made by or connected to Microsoft. Word, Excel and PowerPoint are its trademarks."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/deskforge-releases/releases/latest"
+    }
+  },
     {
         "id": "mudling",
         "name": "Mudling",
