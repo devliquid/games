@@ -1349,7 +1349,13 @@
             "apps/long-way-to-pluto/screenshot-12.jpg",
             "apps/long-way-to-pluto/screenshot-13.jpg",
             "apps/long-way-to-pluto/screenshot-14.jpg",
-            "apps/long-way-to-pluto/screenshot-15.jpg"
+            "apps/long-way-to-pluto/screenshot-15.jpg",
+            "apps/long-way-to-pluto/screenshot-16.jpg",
+            "apps/long-way-to-pluto/screenshot-17.jpg",
+            "apps/long-way-to-pluto/screenshot-18.jpg",
+            "apps/long-way-to-pluto/screenshot-19.jpg",
+            "apps/long-way-to-pluto/screenshot-20.jpg",
+            "apps/long-way-to-pluto/screenshot-21.jpg"
         ],
         "downloads": [
             {
@@ -1363,7 +1369,7 @@
                 ]
             }
         ],
-        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Land on a world and look around, cut it open, fly along with Voyager, or keep pulling back until you see the whole Milky Way. Point at any place and a voice tells you about it. New here? Take the tour.",
+        "intro": "The whole solar system at its true size and true distances, where the Moon is a single pixel wide. Drag sideways to cross space, or roll the mouse wheel to zoom from the entire system down to one crater. Land on a world and drive a rover, crash an asteroid, travel through time, build your own planet, or see what is up in your own sky tonight. Point at any place and a voice tells you about it. New here? Take the tour.",
         "sections": [
             {
                 "title": "Worlds up close",
@@ -1382,7 +1388,10 @@
                     "Look around from the ground on 20 worlds, with the Sun and planets at their real size in the sky",
                     "Watch the blue sunset on Mars, or Jupiter hanging over the volcanoes of Io",
                     "Drop a ball or jump, and feel how strong the pull is",
-                    "The gas giants have no ground, so you stand on a deck above the clouds"
+                    "The gas giants have no ground, so you stand on a deck above the clouds",
+                    "Drive a rover on Mars or a buggy on the Moon, with five things to find on each",
+                    "Weather: a dust devil on Mars, methane rain on Titan, lightning on Jupiter, northern lights on Earth",
+                    "Hear how a voice would sound in the air of other worlds, and NASA’s real recording of the wind on Mars"
                 ]
             },
             {
@@ -1394,11 +1403,22 @@
                 ]
             },
             {
+                "title": "Play with space",
+                "items": [
+                    "Crash an asteroid of any size into any world, or replay the one that ended the dinosaurs",
+                    "Time machine: 18 steps from the birth of the Sun to its last glow",
+                    "Build your own planet and find out whether it freezes, melts or could hold life, then stand on it",
+                    "See a black hole bend light, a spinning pulsar, and real planets of other suns",
+                    "A ten-question quiz you answer by flying to the right world, with an online scoreboard if you want it"
+                ]
+            },
+            {
                 "title": "Things to do",
                 "items": [
                     "Take a guided tour with 16 stops, read aloud to you",
                     "Fly along with Voyager 1, Voyager 2, New Horizons and Apollo 11",
                     "Watch the next real eclipse cross the Earth, and see where the shadow falls",
+                    "Your sky tonight: pick your town to see which planets are up, where to look, and your next eclipse and shooting stars. Your town stays on your device",
                     "See where the planets really are today, or on any date you pick",
                     "Hunt for 20 hidden places from their clues",
                     "Turn spacecraft in your hands: Webb, Parker, New Horizons and both Voyagers",
@@ -1442,7 +1462,7 @@
             ]
         },
         "footer": [
-            "Inspired by Josh Worth’s “If the Moon Were Only 1 Pixel”. Planet maps by Solar System Scope (CC BY 4.0, colors adjusted); moons and Pluto from NASA and USGS.",
+            "Inspired by Josh Worth’s “If the Moon Were Only 1 Pixel”. Planet maps by Solar System Scope (CC BY 4.0, colors adjusted); moons and Pluto from NASA and USGS. Mars wind recording: NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaéro.",
             "The Sun’s surface is simulated, and slow spinners are sped up so you can see them move. Areas no spacecraft has photographed up close are filled in to match. Spacecraft and the comet are drawn hugely larger than life. The ground you stand on is made up, and so are most of the dots in the Milky Way. Everything read aloud is a computer voice, Kokoro (Apache licence)."
         ]
     }

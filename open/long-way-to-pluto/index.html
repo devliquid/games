@@ -5,7 +5,7 @@
 <meta name="description" content="Travel from the Sun to Pluto at true scale, where the Moon is one pixel wide.">
 <meta name="theme-color" content="#060608">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=64be4931"></head>
+<link rel="stylesheet" href="style.css?v=0089b3f0"></head>
 <body>
 <canvas id="space" tabindex="0" aria-label="The solar system. Drag sideways to travel, use the wheel to zoom."></canvas>
 <div id="world" aria-hidden="false">
@@ -22,13 +22,23 @@
 
 <aside id="card" hidden>
   <h2></h2><p class="line"></p><dl></dl>
-  <div class="acts"><button id="spin"></button><button id="under"></button><button id="stand">Stand on it</button><button id="cut">Cut it open</button><button id="eclopen">Next eclipse</button><button id="cmp">Put Earth beside it</button><button id="up">Straighten</button></div>
+  <div class="acts"><button id="spin"></button><button id="under"></button><button id="stand">Stand on it</button><button id="cut">Cut it open</button><button id="eclopen">Next eclipse</button><button id="cmp">Put Earth beside it</button><button id="crashhere">Crash an asteroid</button><button id="up">Straighten</button></div>
   <p class="hint"></p>
 </aside>
 
 <section id="motion" hidden><h3>Motion</h3>
   <button id="spinall">Stop all spins</button><button id="real">True spin speeds</button>
   <label>Moons travel <select id="moonspeed"><option value="0">not at all</option><option value="1">1 hour a second</option><option value="3" selected>3 hours a second</option><option value="12">12 hours a second</option><option value="24">1 day a second</option></select></label></section>
+
+<section id="more" hidden><h3>Things to do</h3><div>
+  <button id="crashopen"><b>Crash an asteroid</b>Pick a size, pick a world, and stand well back.</button>
+  <button id="forgeopen"><b>Build a planet</b>Size, distance, water, air. Will it freeze, boil, or live?</button>
+  <button id="wondersopen"><b>Strange stars</b>A black hole, a pulsar, and other suns’ planets.</button>
+  <button id="tonightopen"><b>Your sky tonight</b>Which planets are up over your town, and where to look.</button>
+  <button id="quizopen"><b>Quiz</b>Answer by flying there. Ten questions and a scoreboard.</button>
+  <button id="huntopen">Hunt</button>
+  <button id="skyopen"><b>Planets today</b>The solar system from above, on any date.</button>
+  <button id="youopen"><b>You, on other worlds</b>Your age and weight on every planet.</button></div></section>
 
 <section id="hunt" hidden><button id="huntclose" class="x" aria-label="Close the hunt">×</button><h3>Scavenger hunt</h3><p id="huntcount"></p><ol id="huntlist"></ol><button id="huntreset" class="plain">Start over</button></section>
 <div id="toast" role="status" hidden></div>
@@ -39,6 +49,9 @@
 <section id="ecl" class="bar" hidden><h3 id="eclwhen"></h3><p id="ecltext"></p>
   <div><button id="eclback">Eclipse before</button><button id="eclplay">Pause</button><button id="eclnext">Next eclipse</button><button id="ecltotal">Next total one</button><button id="eclend">Close</button></div></section>
 
+<section id="quiz" class="bar" hidden aria-live="polite"><p class="quiztop"><span id="quizstep"></span><span id="quizscore"></span></p><h3 id="quiztext"></h3><p id="quiznote"></p>
+  <div><button id="quizgo" class="on"></button><button id="quiznext" class="on">Next question</button><button id="quizskip">Show me</button><button id="quizboard">Scoreboard</button><button id="quizend">End the quiz</button></div></section>
+
 <section id="you" hidden><button id="youclose" class="x" aria-label="Close">×</button><h3>You, on other worlds</h3>
   <p class="youin"><label>Birthday <input id="youborn" type="date" min="1890-01-01"></label> <label>Weight <input id="youweight" type="number" min="1" max="1999" inputmode="decimal"></label> <select id="youunit" aria-label="Unit"><option>lb</option><option>kg</option></select></p>
   <table><thead><tr><th></th><th>Age there</th><th>Next birthday</th><th>Weight</th></tr></thead><tbody id="youlist"></tbody></table><p id="youhint"></p><p class="small">What you type stays in this browser.</p></section>
@@ -46,7 +59,10 @@
 <section id="land" hidden><div id="landmarks"></div>
   <div class="skytop"><h2 id="landname"></h2><p id="landspot"></p></div><button id="landclose" class="solid">Back to space</button>
   <div class="talk"><p id="landtext"></p><p id="landnote"></p><p id="landdeck" class="small">The deck is made up. So is the exact view.</p></div>
-  <div class="row"><label>Stand on <select id="landpick"></select></label><label class="wide">Sunrise <input id="landday" type="range" min="0" max="1000" aria-label="Time of day"> Sunset</label><button id="landdrop">Drop a ball</button><button id="landjump">Jump</button></div></section>
+  <div class="row"><label>Stand on <select id="landpick"></select></label><label class="wide">Sunrise <input id="landday" type="range" min="0" max="1000" aria-label="Time of day"> Sunset</label><button id="landdrop">Drop a ball</button><button id="landjump">Jump</button><span id="landmore"></span></div>
+  <div id="drivehud" hidden><svg id="drivearrow" viewBox="-20 -20 40 40" aria-hidden="true"><path d="M0-15 11 12 0 6-11 12Z"/></svg><b id="drivefar"></b><span id="drivespeed"></span><button id="drivestop">Stop driving</button></div>
+  <div id="drivepad"><button data-k="left" aria-label="Left">◀</button><button data-k="right" aria-label="Right">▶</button><button data-k="down" aria-label="Back up">▼</button><button data-k="up" aria-label="Go">▲</button></div>
+  <p id="drivekeys">Arrow keys or W A S D to drive. Drag to look around, wheel to move the camera.</p></section>
 
 <section id="stars" hidden><div id="starmarks"></div>
   <div class="skytop"><h2 id="starwide"></h2><p id="starlight"></p></div><button id="starsclose" class="solid">Back to the journey</button>
@@ -61,7 +77,7 @@
   <div class="tools">
     <div class="ride"><button id="ride" title="Travel at the speed of light">Ride at light speed</button><select id="speed" aria-label="How fast to ride">
       <option value="1">1×</option><option value="10">10×</option><option value="100">100×</option><option value="500">500×</option></select>
-      <button id="touropen">Tour</button><button id="flyopen">Missions</button><button id="skyopen">Planets today</button><button id="starsopen">Stars</button><button id="huntopen">Hunt</button><button id="youopen">You</button></div>
+      <button id="touropen">Tour</button><button id="flyopen">Missions</button><button id="starsopen">Stars</button><button id="timeopen">Time machine</button><button id="moreopen">Things to do</button></div>
     <div class="right"><button id="voice" title="Reads places aloud when you point at them"></button><button id="sound" aria-pressed="false" title="A quiet space hum">Hum off</button><button id="motionopen">Motion</button>
       <button id="one" title="Back to true size: the Moon is one pixel">True size</button>
       <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="about">About</button></div>
@@ -82,11 +98,13 @@
   <p>To keep things findable, a world smaller than a pixel is still drawn as a faint dot. Slow turners are sped up so you can see them move; “True spin speeds” puts them all on one clock, an hour every second. Sunlight is swung a little toward you so the planets aren’t half in the dark. Moons circle at their true distances, all on one clock.</p>
   <p>Spacecraft and Halley’s Comet are drawn hugely larger than life, and simplified. Spacecraft positions are estimates for today. The hum is made up: space is silent. Everything read aloud is a computer voice, Kokoro (Apache licence).</p>
   <p>When you stand on a world, the ground is made up. The size of the Sun and planets in the sky, the pull and the nearness of the horizon are real. Layers inside the worlds are what scientists think today. Eclipses are worked out from the real motion of the Moon (Jean Meeus’s formulas). Mission paths are real orbits through the real flyby dates; Apollo’s path is a sketch. Most of the dots in the Milky Way are made up, but the named stars stand in their true places.</p>
+  <p>“Tonight” works the sky out in your browser, and your town is never sent anywhere. It gets the planets right to a fraction of a degree, and rise and set times to about ten minutes. Crater sizes follow a published formula (Collins, Melosh and Marcus, 2005), but the look of a crash is a sketch. The time machine shows the best guesses of today, and the planet builder uses very simple physics. The planets of other stars were never seen up close: how they look is made up. The black hole is drawn after what the theory says, with its glowing disc made brighter.</p>
+  <p>“My voice here” plays the guide’s voice the way that air would change it. It is an estimate, and it never listens to you. The Mars wind is real, recorded by the microphone on the Perseverance rover in 2021: NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaéro. Quiz scores stay on your device unless you join the scoreboard.</p>
   <p>Parts of Pluto, Charon, Triton, Titan and Jupiter’s moons were never photographed up close. Those areas are filled in to match. The Sun’s surface is simulated.</p>
   <p>Inspired by Josh Worth’s <a href="https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html" target="_blank" rel="noopener">If the Moon Were Only 1 Pixel</a>, which had the idea first. All words and pictures here are separate from it.</p>
   <p>Planet maps: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, colours adjusted). Moons, Ceres and Vesta: NASA, DLR and USGS Astrogeology. Planet positions: JPL’s approximate elements. Pluto: NASA, JHUAPL, SwRI. Drawn with three.js. Typeface: Jost.</p>
   <p>Keys: arrows travel, + and − zoom, 0 to 9 jump to a world, space stops the spinning, Esc closes things.</p>
   <p><a href="https://games.kb3dprints.com/#apps" target="_blank" rel="noopener">link</a> · More free apps, get them from our website</p>
   <form method="dialog"><button class="solid">Close</button></form></dialog>
-<!--DATA--><script src="app.js?v=15e1d1ba"></script>
+<!--DATA--><script src="app.js?v=b7c708c1"></script>
 </body></html>

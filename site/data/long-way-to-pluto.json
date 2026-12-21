@@ -304,6 +304,42 @@
       "title": "The whole Milky Way",
       "text": "Pull back past Pluto and keep going. Everything else on this page is inside one dot.",
       "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-16.jpg",
+      "title": "Drive on Mars",
+      "text": "Follow the arrow to five finds. The Moon has a buggy too.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-17.jpg",
+      "title": "Crash an asteroid",
+      "text": "Pick a size, a speed and a world, then click where it lands.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-18.jpg",
+      "title": "Time machine",
+      "text": "From a cold cloud of gas to the far future. This is 300 million years ago, when all the land was one.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-19.jpg",
+      "title": "Build your own planet",
+      "text": "Set its size, distance, water and air, then stand on it.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-20.jpg",
+      "title": "A black hole",
+      "text": "Its pull bends the light of the disc behind it up and over the top.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/long-way-to-pluto/screenshot-21.jpg",
+      "title": "Your sky tonight",
+      "text": "Pick your town to see which planets are up and where to look.",
+      "hotspots": []
     }
   ]
 }
