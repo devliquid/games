@@ -1101,7 +1101,7 @@
   {
     "id": "deskforge",
     "name": "DeskForge",
-    "tagline": "Documents, spreadsheets and presentations",
+    "tagline": "Documents, spreadsheets, presentations and PDF forms",
     "icon": "apps/deskforge/icon.png",
     "banner": "apps/deskforge/banner.jpg",
     "wideShots": true,
@@ -1122,47 +1122,53 @@
       "apps/deskforge/screenshot-13.jpg",
       "apps/deskforge/screenshot-14.jpg",
       "apps/deskforge/screenshot-15.jpg",
-      "apps/deskforge/screenshot-16.jpg"
+      "apps/deskforge/screenshot-16.jpg",
+      "apps/deskforge/screenshot-17.jpg",
+      "apps/deskforge/screenshot-18.jpg",
+      "apps/deskforge/screenshot-19.jpg",
+      "apps/deskforge/screenshot-20.jpg",
+      "apps/deskforge/screenshot-21.jpg",
+      "apps/deskforge/screenshot-22.jpg"
     ],
     "downloads": [
       {
         "platform": "Windows",
         "repo": "devliquid/deskforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.7.0",
+        "fallbackVersion": "0.8.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^DeskForge-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.7.0/DeskForge-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-Setup-x64.exe",
             "note": "run it and follow the steps"
           },
-              {
-                "label": "Only the sides, for Windows",
-                "asset": "^DeskForge-Sides-Setup-x64\\.exe$",
-                "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.7.0/DeskForge-Sides-Setup-x64.exe",
-                "note": "five more screens around yours, without the office programs; DeskForge already has them"
-              }
+          {
+            "label": "Only the sides, for Windows",
+            "asset": "^DeskForge-Sides-Setup-x64\\.exe$",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-Sides-Setup-x64.exe",
+            "note": "five more screens around yours, without the office programs; DeskForge already has them"
+          }
         ]
       },
       {
         "platform": "Linux",
         "repo": "devliquid/deskforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.7.0",
+        "fallbackVersion": "0.8.0",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DeskForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.7.0/DeskForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-x86_64.AppImage",
             "note": "AppImage for any distro: allow it to run, then double-click"
           },
-              {
-                "label": "Only the sides, for Linux",
-                "asset": "^DeskForge-Sides-x86_64\\.AppImage$",
-                "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.7.0/DeskForge-Sides-x86_64.AppImage",
-                "note": "needs an X11 session"
-              }
+          {
+            "label": "Only the sides, for Linux",
+            "asset": "^DeskForge-Sides-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.8.0/DeskForge-Sides-x86_64.AppImage",
+            "note": "needs an X11 session"
+          }
         ]
       }
     ],
@@ -1188,6 +1194,17 @@
         ]
       },
       {
+        "title": "New in 0.8",
+        "items": [
+          "Fill in PDF forms, type on the page and sign",
+          "Photos of receipts become rows in a spreadsheet",
+          "Projects: everything you had open for one job, back with one click",
+          "Time travel: go back to an earlier version of any file",
+          "What if? Sliders for the numbers in a sheet",
+          "Ready to send? Finds names, comments and hidden things before a file goes out"
+        ]
+      },
+      {
         "title": "Things that save time",
         "items": [
           "Tables in a letter or on a slide that follow a spreadsheet",
@@ -1197,15 +1214,15 @@
         ]
       },
       {
-            "title": "Five more screens around yours",
-            "items": [
-              "Put windows, programs and folders to the left, right, top, bottom or back of your screen",
-              "Turn them all like a cube with the mouse, and click a side to go there",
-              "Lost a window outside the screen? One click brings every window back",
-              "Works with every program, and also as a small download of its own"
-            ]
-          },
-          {
+        "title": "Five more screens around yours",
+        "items": [
+          "Put windows, programs and folders to the left, right, top, bottom or back of your screen",
+          "Turn them all like a cube with the mouse, and click a side to go there",
+          "Lost a window outside the screen? One click brings every window back",
+          "Works with every program, and also as a small download of its own"
+        ]
+      },
+      {
         "title": "AI that stays at home",
         "items": [
           "Summarize, rewrite, correct, make formulas, or ask about a whole folder",

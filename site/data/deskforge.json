@@ -234,6 +234,36 @@
       "src": "apps/deskforge/screenshot-16.jpg",
       "title": "Other windows as tabs",
       "text": "Drop a folder, Notepad++ or browser window on the tabs, and it sits next to your documents. Pull it out and it is a window again. Windows only."
+    },
+    {
+      "src": "apps/deskforge/screenshot-17.jpg",
+      "title": "PDF forms",
+      "text": "Fill in a form, type on the page and sign it. Save a finished copy to send back."
+    },
+    {
+      "src": "apps/deskforge/screenshot-18.jpg",
+      "title": "Receipts to rows",
+      "text": "Photos of receipts become rows in a sheet, read on your own computer. Numbers that are not certain are yellow."
+    },
+    {
+      "src": "apps/deskforge/screenshot-19.jpg",
+      "title": "What if?",
+      "text": "Drag a slider and watch the totals and charts move. Your file stays as it is until you say so."
+    },
+    {
+      "src": "apps/deskforge/screenshot-20.jpg",
+      "title": "Time travel",
+      "text": "Go back to how a file was before, and bring back one thing or everything."
+    },
+    {
+      "src": "apps/deskforge/screenshot-21.jpg",
+      "title": "Projects",
+      "text": "Everything you had open for one job, back with one click."
+    },
+    {
+      "src": "apps/deskforge/screenshot-22.jpg",
+      "title": "Ready to send?",
+      "text": "See what goes along unseen, such as names and comments, and save a clean copy."
     }
   ]
 }
