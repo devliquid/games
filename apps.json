@@ -1756,5 +1756,83 @@
             "label": "All downloads",
             "url": "https://github.com/devliquid/coolerface-releases/releases"
         }
+    },
+    {
+        "id": "rundown",
+        "name": "Rundown",
+        "tagline": "What is running on your PC, in plain words",
+        "icon": "apps/rundown/icon.png",
+        "banner": "apps/rundown/banner.jpg",
+        "wideShots": true,
+        "screenshots": [
+            "apps/rundown/running.jpg",
+            "apps/rundown/details.jpg",
+            "apps/rundown/space.jpg",
+            "apps/rundown/game.jpg",
+            "apps/rundown/services.jpg",
+            "apps/rundown/performance.jpg",
+            "apps/rundown/about.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/rundown-releases",
+                "needs": "Windows 10 or 11, 64-bit",
+                "fallbackVersion": "0.3.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^Rundown-[0-9.]+-Setup\\.exe$",
+                        "fallback": "https://github.com/devliquid/rundown-releases/releases/download/v0.3.0/Rundown-0.3.0-Setup.exe",
+                        "note": "run it and follow the steps; it needs no administrator rights"
+                    }
+                ]
+            }
+        ],
+        "intro": "Windows runs well over a hundred things at once, and their names tell you nothing. Rundown says what each one is, whether you need it, and what happens if you end it.",
+        "sections": [
+            {
+                "title": "What is running",
+                "items": [
+                    "Every program and part of Windows, sorted into groups you can understand",
+                    "What it is for, who made it, what started it and whether its signature is good",
+                    "Processor, memory, files and graphics for each program, and its internet connections",
+                    "Things that are new on your PC are marked"
+                ]
+            },
+            {
+                "title": "Turn off what you don't need",
+                "items": [
+                    "Services and startup programs, with what each one does",
+                    "Turn them off, and back on again from the same page",
+                    "The services Windows cannot do without cannot be turned off here"
+                ]
+            },
+            {
+                "title": "What takes up the space",
+                "items": [
+                    "Installed programs, Windows, your own files and leftovers, by size",
+                    "Drive C to begin with; turn on other drives when you want them",
+                    "Rundown only shows it. It never deletes files"
+                ]
+            },
+            {
+                "title": "Next to Task Manager",
+                "items": [
+                    "Task Manager stays exactly as it is",
+                    "If you like, Windows asks which of the two to open",
+                    "History of up to a week, for as long as Rundown is open",
+                    "Network speed for each program, with an optional helper that is off until you turn it on"
+                ]
+            }
+        ],
+        "footer": [
+            "No account, no ads, no tracking. Rundown looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
+            "When Rundown doesn't know something, it says so instead of guessing. The PC in these pictures is made up. Rundown is not made or endorsed by Microsoft."
+        ],
+        "more": {
+            "label": "All downloads",
+            "url": "https://github.com/devliquid/rundown-releases/releases"
+        }
     }
 ]

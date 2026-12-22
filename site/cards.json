@@ -194,5 +194,12 @@
   "shot": "apps/coolerface/face.jpg",
   "landscape": false,
   "demo": true
+ },
+ "rundown": {
+  "style": "--bg:#060a10;--bg2:#02060a;--surface:#0b121c;--ink:#cfe9f5;--mute:#6f93a9;--accent:#27e1ff;--accent2:#2bff88;--on:#060a10;--font:\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif;--r:2px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/rundown/running.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

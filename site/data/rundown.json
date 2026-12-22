@@ -1,0 +1,340 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#060a10",
+    "bg2": "#02060a",
+    "surface": "#0b121c",
+    "ink": "#cfe9f5",
+    "mute": "#6f93a9",
+    "accent": "#27e1ff",
+    "accent2": "#2bff88",
+    "onAccent": "#060a10",
+    "font": "\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/rundown/running.jpg",
+      "title": "Running",
+      "text": "Every program in its group, with what it is for and whether you need it. The PC in these pictures is made up.",
+      "hotspots": [
+        {
+          "x": 10.3,
+          "y": 23.8,
+          "w": 8.8,
+          "h": 3.7,
+          "to": 4,
+          "label": "Services"
+        },
+        {
+          "x": 28.7,
+          "y": 23.8,
+          "w": 7.3,
+          "h": 3.7,
+          "to": 2,
+          "label": "Space"
+        },
+        {
+          "x": 36.6,
+          "y": 23.8,
+          "w": 11.2,
+          "h": 3.7,
+          "to": 5,
+          "label": "Performance"
+        },
+        {
+          "x": 81.5,
+          "y": 1.5,
+          "w": 4.1,
+          "h": 2.8,
+          "to": 6,
+          "label": "About"
+        },
+        {
+          "x": 1.3,
+          "y": 40.1,
+          "w": 70.1,
+          "h": 3.4,
+          "to": 1,
+          "label": "See the details"
+        }
+      ]
+    },
+    {
+      "src": "apps/rundown/details.jpg",
+      "title": "What is this?",
+      "text": "Click anything to see what it is, who made it, what started it and what happens if you end it.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 23.8,
+          "w": 8.5,
+          "h": 3.7,
+          "to": 0,
+          "label": "Running"
+        },
+        {
+          "x": 10.3,
+          "y": 23.8,
+          "w": 8.8,
+          "h": 3.7,
+          "to": 4,
+          "label": "Services"
+        },
+        {
+          "x": 28.7,
+          "y": 23.8,
+          "w": 7.3,
+          "h": 3.7,
+          "to": 2,
+          "label": "Space"
+        },
+        {
+          "x": 36.6,
+          "y": 23.8,
+          "w": 11.2,
+          "h": 3.7,
+          "to": 5,
+          "label": "Performance"
+        },
+        {
+          "x": 81.5,
+          "y": 1.5,
+          "w": 4.1,
+          "h": 2.8,
+          "to": 6,
+          "label": "About"
+        },
+        {
+          "x": 74.5,
+          "y": 25.8,
+          "w": 6.4,
+          "h": 3.0,
+          "to": 0,
+          "label": "Overview"
+        }
+      ]
+    },
+    {
+      "src": "apps/rundown/space.jpg",
+      "title": "What takes up the space",
+      "text": "Programs, Windows and your own files by size. Other drives join in when you click them.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 23.8,
+          "w": 8.5,
+          "h": 3.7,
+          "to": 0,
+          "label": "Running"
+        },
+        {
+          "x": 10.3,
+          "y": 23.8,
+          "w": 8.8,
+          "h": 3.7,
+          "to": 4,
+          "label": "Services"
+        },
+        {
+          "x": 36.6,
+          "y": 23.8,
+          "w": 11.2,
+          "h": 3.7,
+          "to": 5,
+          "label": "Performance"
+        },
+        {
+          "x": 81.5,
+          "y": 1.5,
+          "w": 4.1,
+          "h": 2.8,
+          "to": 6,
+          "label": "About"
+        },
+        {
+          "x": 1.3,
+          "y": 65.0,
+          "w": 70.1,
+          "h": 3.3,
+          "to": 3,
+          "label": "See inside"
+        }
+      ]
+    },
+    {
+      "src": "apps/rundown/game.jpg",
+      "title": "Inside a program",
+      "text": "Which folder it is in and what is biggest inside.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 23.8,
+          "w": 8.5,
+          "h": 3.7,
+          "to": 0,
+          "label": "Running"
+        },
+        {
+          "x": 10.3,
+          "y": 23.8,
+          "w": 8.8,
+          "h": 3.7,
+          "to": 4,
+          "label": "Services"
+        },
+        {
+          "x": 28.7,
+          "y": 23.8,
+          "w": 7.3,
+          "h": 3.7,
+          "to": 2,
+          "label": "Space"
+        },
+        {
+          "x": 36.6,
+          "y": 23.8,
+          "w": 11.2,
+          "h": 3.7,
+          "to": 5,
+          "label": "Performance"
+        },
+        {
+          "x": 81.5,
+          "y": 1.5,
+          "w": 4.1,
+          "h": 2.8,
+          "to": 6,
+          "label": "About"
+        },
+        {
+          "x": 74.5,
+          "y": 25.8,
+          "w": 6.4,
+          "h": 3.0,
+          "to": 2,
+          "label": "Overview"
+        }
+      ]
+    },
+    {
+      "src": "apps/rundown/services.jpg",
+      "title": "Services",
+      "text": "What each one does and whether Windows needs it. Turn one off, and back on, with one button.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 23.8,
+          "w": 8.5,
+          "h": 3.7,
+          "to": 0,
+          "label": "Running"
+        },
+        {
+          "x": 28.7,
+          "y": 23.8,
+          "w": 7.3,
+          "h": 3.7,
+          "to": 2,
+          "label": "Space"
+        },
+        {
+          "x": 36.6,
+          "y": 23.8,
+          "w": 11.2,
+          "h": 3.7,
+          "to": 5,
+          "label": "Performance"
+        },
+        {
+          "x": 81.5,
+          "y": 1.5,
+          "w": 4.1,
+          "h": 2.8,
+          "to": 6,
+          "label": "About"
+        }
+      ]
+    },
+    {
+      "src": "apps/rundown/performance.jpg",
+      "title": "Performance",
+      "text": "Live, or the last hour, day or week.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 23.8,
+          "w": 8.5,
+          "h": 3.7,
+          "to": 0,
+          "label": "Running"
+        },
+        {
+          "x": 10.3,
+          "y": 23.8,
+          "w": 8.8,
+          "h": 3.7,
+          "to": 4,
+          "label": "Services"
+        },
+        {
+          "x": 28.7,
+          "y": 23.8,
+          "w": 7.3,
+          "h": 3.7,
+          "to": 2,
+          "label": "Space"
+        },
+        {
+          "x": 81.5,
+          "y": 1.5,
+          "w": 4.1,
+          "h": 2.8,
+          "to": 6,
+          "label": "About"
+        }
+      ]
+    },
+    {
+      "src": "apps/rundown/about.jpg",
+      "title": "About",
+      "text": "Updates, and what opens when you open Task Manager.",
+      "hotspots": [
+        {
+          "x": 1.2,
+          "y": 23.8,
+          "w": 8.5,
+          "h": 3.7,
+          "to": 0,
+          "label": "Running"
+        },
+        {
+          "x": 10.3,
+          "y": 23.8,
+          "w": 8.8,
+          "h": 3.7,
+          "to": 4,
+          "label": "Services"
+        },
+        {
+          "x": 28.7,
+          "y": 23.8,
+          "w": 7.3,
+          "h": 3.7,
+          "to": 2,
+          "label": "Space"
+        },
+        {
+          "x": 36.6,
+          "y": 23.8,
+          "w": 11.2,
+          "h": 3.7,
+          "to": 5,
+          "label": "Performance"
+        }
+      ]
+    }
+  ]
+}
