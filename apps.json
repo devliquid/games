@@ -1133,25 +1133,33 @@
       "apps/deskforge/screenshot-24.jpg",
       "apps/deskforge/screenshot-25.jpg",
       "apps/deskforge/screenshot-26.jpg",
-      "apps/deskforge/screenshot-27.jpg"
+      "apps/deskforge/screenshot-27.jpg",
+      "apps/deskforge/screenshot-28.jpg",
+      "apps/deskforge/screenshot-29.jpg",
+      "apps/deskforge/screenshot-30.jpg",
+      "apps/deskforge/screenshot-31.jpg",
+      "apps/deskforge/screenshot-32.jpg",
+      "apps/deskforge/screenshot-33.jpg",
+      "apps/deskforge/screenshot-34.jpg",
+      "apps/deskforge/screenshot-35.jpg"
     ],
     "downloads": [
       {
         "platform": "Windows",
         "repo": "devliquid/deskforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.11.0",
+        "fallbackVersion": "0.12.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^DeskForge-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.11.0/DeskForge-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.12.0/DeskForge-Setup-x64.exe",
             "note": "run it and follow the steps"
           },
           {
             "label": "Only the sides, for Windows",
             "asset": "^DeskForge-Sides-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.11.0/DeskForge-Sides-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.12.0/DeskForge-Sides-Setup-x64.exe",
             "note": "five more screens around yours, without the office programs; DeskForge already has them"
           }
         ]
@@ -1160,19 +1168,33 @@
         "platform": "Linux",
         "repo": "devliquid/deskforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.11.0",
+        "fallbackVersion": "0.12.0",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DeskForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.11.0/DeskForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.12.0/DeskForge-x86_64.AppImage",
             "note": "AppImage for any distro: allow it to run, then double-click"
           },
           {
             "label": "Only the sides, for Linux",
             "asset": "^DeskForge-Sides-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.11.0/DeskForge-Sides-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.12.0/DeskForge-Sides-x86_64.AppImage",
             "note": "needs an X11 session"
+          }
+        ]
+      },
+      {
+        "platform": "Android",
+        "repo": "devliquid/deskforge-releases",
+        "needs": "Android 9 or newer, 64-bit",
+        "fallbackVersion": "0.12.0",
+        "files": [
+          {
+            "label": "Download for Android",
+            "asset": "^DeskForge\\.apk$",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.12.0/DeskForge.apk",
+            "note": "new: documents, spreadsheets and presentations. Open it on your phone and allow the install"
           }
         ]
       }
@@ -1199,7 +1221,21 @@
         ]
       },
       {
-        "title": "Slides that move, new in 0.10",
+        "title": "New in 0.12",
+        "items": [
+          "Read aloud with Heart, a warm natural voice: one free download, then it works without internet",
+          "Spell check, comments, tracked changes, a contents list and footnotes",
+          "Filter buttons, colors by rule and dropdown lists in spreadsheets",
+          "Ask your spreadsheet a question, and see the formula behind the answer",
+          "Bills with due dates, and forms whose answers become rows",
+          "Presenter view, a presentation as a video, and your phone as the remote",
+          "A drawing board for sketches, flowcharts and floor plans",
+          "Talk instead of typing, labels and envelopes, QR codes, and a password on a file",
+          "Work together at home: two computers on the same network, one file, taking turns"
+        ]
+      },
+      {
+        "title": "Slides that move",
         "items": [
           "Magic move: pictures and words glide to their new place on the next slide",
           "Live charts that grow or shrink when the numbers in your spreadsheet change",

@@ -297,6 +297,126 @@
       "src": "apps/deskforge/screenshot-27.jpg",
       "title": "Animations with a timeline",
       "text": "Each bar is something that moves on the slide. Drag it to start later, or drag its end to make it slower."
+    },
+    {
+      "src": "apps/deskforge/screenshot-28.jpg",
+      "title": "Read aloud with Heart",
+      "text": "A warm, natural voice reads your text, and you see where it is. One free download, then it works without internet.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-29.jpg",
+      "title": "Comments and changes",
+      "text": "Leave a note for somebody, or let DeskForge record every change. Accept or reject each one with a click.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-30.jpg",
+      "title": "Spelling",
+      "text": "Words with a mistake get a red line. Pick the right word, or add your own words.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-31.jpg",
+      "title": "Filter a list",
+      "text": "Click the little arrow at a heading and tick what you want to see.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-32.jpg",
+      "title": "Ask your spreadsheet",
+      "text": "Ask in plain English. You get the answer, and the formula behind it.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-33.jpg",
+      "title": "Bills to pay",
+      "text": "Drop in a photo or PDF of a bill. The company, amount and due date go into the sheet, and late ones turn red.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-34.jpg",
+      "title": "Presenter view",
+      "text": "The audience sees the slide. You see your notes, the next slide and the time.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/deskforge/screenshot-35.jpg",
+      "title": "Drawing board",
+      "text": "Sketches, flowcharts and floor plans. The lines stay attached when you move a box.",
+      "hotspots": [
+        {
+          "x": 0.3,
+          "y": 0.3,
+          "w": 5.9,
+          "h": 4.8,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
     }
   ]
 }
