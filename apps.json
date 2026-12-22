@@ -1769,6 +1769,8 @@
             "apps/rundown/details.jpg",
             "apps/rundown/space.jpg",
             "apps/rundown/game.jpg",
+            "apps/rundown/advice.jpg",
+            "apps/rundown/move.jpg",
             "apps/rundown/services.jpg",
             "apps/rundown/performance.jpg",
             "apps/rundown/about.jpg"
@@ -1778,12 +1780,12 @@
                 "platform": "Windows",
                 "repo": "devliquid/rundown-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.3.0",
+                "fallbackVersion": "0.4.0",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^Rundown-[0-9.]+-Setup\\.exe$",
-                        "fallback": "https://github.com/devliquid/rundown-releases/releases/download/v0.3.0/Rundown-0.3.0-Setup.exe",
+                        "fallback": "https://github.com/devliquid/rundown-releases/releases/download/v0.4.0/Rundown-0.4.0-Setup.exe",
                         "note": "run it and follow the steps; it needs no administrator rights"
                     }
                 ]
@@ -1814,6 +1816,15 @@
                     "Installed programs, Windows, your own files and leftovers, by size",
                     "Drive C to begin with; turn on other drives when you want them",
                     "Rundown only shows it. It never deletes files"
+                ]
+            },
+            {
+                "title": "Advice for your PC",
+                "items": [
+                    "What could move to another drive you already have, and what you gain",
+                    "Programs without a sign of use, and leftovers you can clean up",
+                    "How full, worn and healthy your drives are, and what makes Windows start slower",
+                    "Each piece of advice says why, how, and how sure it is. Rundown never moves or removes anything itself"
                 ]
             },
             {
