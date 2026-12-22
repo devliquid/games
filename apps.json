@@ -330,12 +330,12 @@
         "platform": "Windows",
         "repo": "devliquid/driveforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.19",
+        "fallbackVersion": "0.1.20",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^driveforge-windows-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.19/driveforge-windows-x64.exe",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.20/driveforge-windows-x64.exe",
             "note": "open it, then Settings → Install for this user"
           }
         ]
@@ -344,18 +344,18 @@
         "platform": "Linux",
         "repo": "devliquid/driveforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.1.19",
+        "fallbackVersion": "0.1.20",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DriveForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.19/DriveForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.20/DriveForge-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": "Plain program file",
             "asset": "^driveforge-linux-x64$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.19/driveforge-linux-x64"
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.20/driveforge-linux-x64"
           }
         ]
       }
