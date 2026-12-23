@@ -1,0 +1,72 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#060a10",
+    "bg2": "#02060a",
+    "surface": "#0b121c",
+    "ink": "#cfe9f5",
+    "mute": "#6f93a9",
+    "accent": "#27e1ff",
+    "accent2": "#2bff88",
+    "onAccent": "#060a10",
+    "font": "\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/kvmglide/glide.jpg",
+      "title": "Your desk",
+      "text": "Each computer is a glowing monitor that shows its system. Moving dots run to the one you are on. The computers in these pictures are made up.",
+      "hotspots": [
+        {
+          "x": 46.5,
+          "y": 36,
+          "w": 15.8,
+          "h": 20.5,
+          "to": 2,
+          "label": "See this computer"
+        },
+        {
+          "x": 90.6,
+          "y": 21.8,
+          "w": 6.4,
+          "h": 4.2,
+          "to": 1,
+          "label": "Connect"
+        }
+      ]
+    },
+    {
+      "src": "apps/kvmglide/connect.jpg",
+      "title": "The same number on both",
+      "text": "Connecting takes one look: both screens show the same number, and you say yes on both.",
+      "hotspots": [
+        {
+          "x": 60.7,
+          "y": 62.5,
+          "w": 9,
+          "h": 4.6,
+          "to": 0,
+          "label": "Yes, the same"
+        }
+      ]
+    },
+    {
+      "src": "apps/kvmglide/desk.jpg",
+      "title": "Match your desk",
+      "text": "Drag the monitors to where they really stand. The pointer then goes the way you expect.",
+      "hotspots": [
+        {
+          "x": 26.5,
+          "y": 41.5,
+          "w": 16,
+          "h": 21,
+          "to": 0,
+          "label": "Back to gliding"
+        }
+      ]
+    }
+  ]
+}

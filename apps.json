@@ -1845,5 +1845,86 @@
             "label": "All downloads",
             "url": "https://github.com/devliquid/rundown-releases/releases"
         }
+    },
+  {
+    "id": "kvmglide",
+    "name": "KVMGlide",
+    "tagline": "One mouse and keyboard for all your computers",
+    "icon": "apps/kvmglide/icon.png",
+    "banner": "apps/kvmglide/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/kvmglide/glide.jpg",
+      "apps/kvmglide/connect.jpg",
+      "apps/kvmglide/desk.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/kvmglide-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.1",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^KVMGlide-[0-9.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.1/KVMGlide-0.1.1-Setup.exe",
+            "note": "run it and follow the steps; Windows asks for permission once"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/kvmglide-releases",
+        "needs": "64-bit Linux with an X11 desktop, such as Linux Mint; Wayland is not supported yet",
+        "fallbackVersion": "0.1.1",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^KVMGlide-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.1/KVMGlide-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      }
+    ],
+    "intro": "Got more than one computer on your desk? Install KVMGlide on each of them and use the same mouse and keyboard on all. Push the pointer past the edge of one screen and it glides onto the next one. What you copy on one computer, you can paste on the other. No cables to swap, no account, nothing to pay.",
+    "sections": [
+      {
+        "title": "Just glide over",
+        "items": [
+          "Push the pointer past the edge of the screen, and the keyboard follows",
+          "No computer is the main one: the mouse and keyboard of each work on all",
+          "Lock the pointer to one screen while you play a game",
+          "The pointer comes back by itself when a computer goes to sleep or drops off the network"
+        ]
+      },
+      {
+        "title": "Copy here, paste there",
+        "items": [
+          "Text, pictures, files and whole folders",
+          "Right-click and Copy on one computer, right-click and Paste on the other",
+          "Files only travel when you paste them",
+          "Passwords that a password manager marks as private stay where they are"
+        ]
+      },
+      {
+        "title": "Set up in a minute",
+        "items": [
+          "It finds your other computers on the home network",
+          "Check that both screens show the same number, and say yes",
+          "Drag the monitors to match how they stand on your desk",
+          "Starts with the computer and connects again by itself"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Everything between your computers is encrypted and stays on your own network. KVMGlide looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
+      "This is the first version. After a restart, sign in once with the computer's own keyboard; KVMGlide starts after that. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/kvmglide-releases/releases"
     }
+  }
 ]
