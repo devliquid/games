@@ -1,0 +1,158 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#060a10",
+    "bg2": "#02060a",
+    "surface": "#0b121c",
+    "ink": "#cfe9f5",
+    "mute": "#6f93a9",
+    "accent": "#27e1ff",
+    "accent2": "#2bff88",
+    "onAccent": "#060a10",
+    "font": "\"Bahnschrift SemiCondensed\", Bahnschrift, \"Segoe UI\", \"Ubuntu Condensed\", sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/voicenotepad/recording.jpg",
+      "title": "Talking and recording",
+      "text": "The mic is on and a video is running. The words appear while you speak. The garden and the notes in these pictures are made up.",
+      "hotspots": [
+        {
+          "x": 74.8,
+          "y": 2.4,
+          "w": 8.7,
+          "h": 4.4,
+          "to": 3,
+          "label": "Checklist"
+        },
+        {
+          "x": 90.5,
+          "y": 2.4,
+          "w": 8.6,
+          "h": 4.4,
+          "to": 4,
+          "label": "Settings"
+        },
+        {
+          "x": 49.8,
+          "y": 76.4,
+          "w": 24,
+          "h": 6.8,
+          "to": 1,
+          "label": "Stop the video"
+        },
+        {
+          "x": 2.8,
+          "y": 20,
+          "w": 45.5,
+          "h": 43.5,
+          "to": 2,
+          "label": "Draw on the picture"
+        }
+      ]
+    },
+    {
+      "src": "apps/voicenotepad/notes.jpg",
+      "title": "The video in your notes",
+      "text": "Small frames from the video, with what you said under them. Double-click to play it. COPY ALL TO ZIP puts everything in one file to send.",
+      "hotspots": [
+        {
+          "x": 74.8,
+          "y": 2.4,
+          "w": 8.7,
+          "h": 4.4,
+          "to": 3,
+          "label": "Checklist"
+        },
+        {
+          "x": 90.5,
+          "y": 2.4,
+          "w": 8.6,
+          "h": 4.4,
+          "to": 4,
+          "label": "Settings"
+        },
+        {
+          "x": 1,
+          "y": 76.4,
+          "w": 24,
+          "h": 6.8,
+          "to": 0,
+          "label": "Start the mic"
+        },
+        {
+          "x": 49.8,
+          "y": 76.4,
+          "w": 24,
+          "h": 6.8,
+          "to": 0,
+          "label": "Record a video"
+        },
+        {
+          "x": 66.4,
+          "y": 84.2,
+          "w": 32.6,
+          "h": 6,
+          "to": 3,
+          "label": "Store and clear"
+        }
+      ]
+    },
+    {
+      "src": "apps/voicenotepad/draw.jpg",
+      "title": "Draw on a picture",
+      "text": "Arrows, boxes, circles, a pen, text and crop.",
+      "hotspots": [
+        {
+          "x": 87,
+          "y": 1,
+          "w": 9.4,
+          "h": 5,
+          "to": 0,
+          "label": "Save"
+        },
+        {
+          "x": 78,
+          "y": 1,
+          "w": 8.6,
+          "h": 5,
+          "to": 0,
+          "label": "Cancel"
+        }
+      ]
+    },
+    {
+      "src": "apps/voicenotepad/checklist.jpg",
+      "title": "The checklist",
+      "text": "Everything you stored, with its pictures and videos. Search it, and tick what's done.",
+      "hotspots": [
+        {
+          "x": 86,
+          "y": 92,
+          "w": 12.5,
+          "h": 5,
+          "to": 1,
+          "label": "Close"
+        }
+      ]
+    },
+    {
+      "src": "apps/voicenotepad/settings.jpg",
+      "title": "Settings",
+      "text": "Choose how your voice is written down, what to capture, and how long the replay is.",
+      "hotspots": [
+        {
+          "x": 1.5,
+          "y": 1,
+          "w": 97,
+          "h": 97,
+          "to": 0,
+          "label": "Back to the notepad"
+        }
+      ]
+    }
+  ]
+}

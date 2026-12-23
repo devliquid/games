@@ -1929,5 +1929,86 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/kvmglide-releases/releases"
     }
+  },
+  {
+    "id": "voicenotepad",
+    "name": "Voice Notepad",
+    "tagline": "Talk, type, take screenshots and record short videos, all in one notepad",
+    "icon": "apps/voicenotepad/icon.png",
+    "banner": "apps/voicenotepad/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/voicenotepad/recording.jpg",
+      "apps/voicenotepad/notes.jpg",
+      "apps/voicenotepad/draw.jpg",
+      "apps/voicenotepad/checklist.jpg",
+      "apps/voicenotepad/settings.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/voicenotepad-releases",
+        "needs": "Windows 10 (version 2004 or newer) or Windows 11, 64-bit, and a microphone for dictation",
+        "fallbackVersion": "1.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^VoiceNotepad-[0-9.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/voicenotepad-releases/releases/download/v1.1.0/VoiceNotepad-1.1.0-Setup.exe",
+            "note": "run it and follow the steps; the first time you start the mic, it offers to download the speech model (466 MB)"
+          },
+          {
+            "label": "Portable, no install",
+            "asset": "^VoiceNotepad-[0-9.]+-Portable\\.exe$",
+            "fallback": "https://github.com/devliquid/voicenotepad-releases/releases/download/v1.1.0/VoiceNotepad-1.1.0-Portable.exe"
+          }
+        ]
+      }
+    ],
+    "intro": "Voice Notepad writes down what you say. Add a screenshot, draw an arrow on it, record a short video of your screen, and it all lands in the same note. Later, tick things off in the checklist.",
+    "sections": [
+      {
+        "title": "Talk or type",
+        "items": [
+          "Press the mic button and talk; the words show up while you speak",
+          "Your voice is turned into text on your own computer",
+          "Say \"new line\" or \"bullet point\" to format as you go",
+          "A word list for names it should always spell right",
+          "Dictation understands English"
+        ]
+      },
+      {
+        "title": "Show what you mean",
+        "items": [
+          "Screenshots of the whole main screen or just one program",
+          "Draw arrows, boxes, circles and text on a picture, or crop it",
+          "Record short videos. They have no sound, but what you say is written down next to them",
+          "Instant replay: turn it on, and save the last 30 seconds after something happened"
+        ]
+      },
+      {
+        "title": "Keep it and send it",
+        "items": [
+          "Everything you store goes into one file per day, with the pictures and videos next to it",
+          "A checklist of all your notes, with search. Tick what's done",
+          "Copy everything to one .zip, text, pictures and videos, and paste it into an email or a chat. It opens in any browser on the other computer"
+        ]
+      },
+      {
+        "title": "From any program",
+        "items": [
+          "Ctrl+Alt+M for the mic, Ctrl+Alt+S for a screenshot, Ctrl+Alt+V for a video, Ctrl+Alt+R for the replay",
+          "The notepad can stay on top of other windows"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Your notes stay on your computer. Two options in the settings do send what you say over the internet, and both are off unless you choose them: Microsoft's Windows dictation, and correction with Claude, which needs your own API key.",
+      "It looks for a new version when it starts (you can turn that off), and every update is checked before it is installed. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/voicenotepad-releases/releases"
+    }
   }
 ]
