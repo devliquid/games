@@ -218,7 +218,7 @@ function appPage(a, data, apps) {
     <div>
       ${a.banner ? `<img src="${esc(a.banner)}" alt="" style="display:block;width:100%;aspect-ratio:1024/380;object-fit:cover;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);margin-bottom:26px;box-shadow:0 20px 50px #0006">` : ''}
       <div class="idrow"><img src="${esc(a.icon)}" alt=""><div><h1>${esc(a.name)}${verOf(a) ? `<span class="ver" data-ver="${esc(a.id)}">v${esc(verOf(a))}</span>` : ''}</h1><p class="tag">${esc(a.tagline)}</p>
-        <div class="chips">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}<span>No ads</span><span>No account</span></div></div></div>
+        <div class="chips">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}<span>No ads</span><span>${a.account ? 'Free account' : 'No account'}</span></div></div></div>
       <p class="lead">${esc(a.intro)}</p>
       <div class="actions">${a.web ? `<a class="btn" href="${esc(a.web)}" target="_blank" rel="noopener">▶ Open ${esc(a.name)}</a>` : ''}${shots.length ? `<a class="btn${a.web ? ' ghost' : ''}" href="javascript:void 0" data-go="demo">${a.web ? 'Look around first' : '▶ Try the demo'}</a>` : ''}${a.web ? '' : '<a class="btn ghost" href="javascript:void 0" data-go="get">⬇ Get it free</a>'}</div>
     </div>

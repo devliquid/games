@@ -140,9 +140,9 @@
   "demo": true
  },
  "comms": {
-  "style": "--bg:#0d1117;--bg2:#121821;--surface:#18202b;--ink:#e6edf3;--mute:#93a1b1;--accent:#1db99a;--accent2:#f0b44c;--on:#04140f;--font:\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, -apple-system, \"Noto Sans\", Ubuntu, sans-serif;--r:10px;color-scheme:dark",
+  "style": "--bg:#05090f;--bg2:#0a121b;--surface:#0b1420;--ink:#e6edf3;--mute:#93a1b1;--accent:#26e0ff;--accent2:#f0b44c;--on:#04141a;--font:\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, -apple-system, \"Noto Sans\", Ubuntu, sans-serif;--r:4px;color-scheme:dark",
   "font": "",
-  "shot": "apps/comms/screenshot-1.jpg",
+  "shot": "apps/comms/phone-rooms.jpg",
   "landscape": false,
   "demo": true
  },

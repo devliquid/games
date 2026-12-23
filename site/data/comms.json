@@ -3,88 +3,189 @@
   "device": "phone",
   "theme": {
     "mode": "dark",
-    "bg": "#0d1117",
-    "bg2": "#121821",
-    "surface": "#18202b",
+    "bg": "#05090f",
+    "bg2": "#0a121b",
+    "surface": "#0b1420",
     "ink": "#e6edf3",
     "mute": "#93a1b1",
-    "accent": "#1db99a",
+    "accent": "#26e0ff",
     "accent2": "#f0b44c",
-    "onAccent": "#04140f",
+    "onAccent": "#04141a",
     "font": "\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, -apple-system, \"Noto Sans\", Ubuntu, sans-serif",
-    "radius": 10
+    "radius": 4
   },
   "shots": [
     {
-      "src": "apps/comms/screenshot-1.jpg",
-      "title": "Your space",
-      "text": "A space for your group, with text channels and voice rooms. Tap a channel to start talking.",
-      "hotspots": [
-        { "x": 17, "y": 22.6, "w": 81, "h": 5.4, "to": 1, "label": "#lobby channel" },
-        { "x": 17, "y": 29, "w": 81, "h": 4, "to": 3, "label": "Hangout voice room" },
-        { "x": 2.3, "y": 4.7, "w": 11, "h": 6.2, "to": 2, "label": "Private conversations" }
-      ]
-    },
-    {
-      "src": "apps/comms/screenshot-2.jpg",
-      "title": "Chat in a channel",
-      "text": "Everyone in the space can read and write here, from a phone or a computer.",
-      "hotspots": [
-        { "x": 0.5, "y": 4.5, "w": 7, "h": 4.5, "to": 0, "label": "Back to channels" }
-      ]
-    },
-    {
-      "src": "apps/comms/screenshot-3.jpg",
-      "title": "Private messages",
-      "text": "A conversation just between two people, end-to-end encrypted so not even the server can read it.",
-      "hotspots": []
-    },
-    {
-      "src": "apps/comms/screenshot-4.jpg",
-      "title": "Voice call",
-      "text": "Join the voice room to talk. Mute, turn off the sound or switch on your camera with one tap.",
-      "hotspots": [
-        { "x": 0.5, "y": 4.5, "w": 7, "h": 4.5, "to": 0, "label": "Back to channels" },
-        { "x": 53, "y": 5, "w": 22, "h": 3.5, "to": 1, "label": "Back to chat" }
-      ]
-    },
-    {
-      "src": "apps/comms/desktop-1.jpg",
+      "src": "apps/comms/home.jpg",
       "device": "desktop",
-      "title": "On the computer",
-      "text": "The same space on a computer. Reply in a thread to keep side conversations out of the main chat.",
+      "title": "Who's around",
+      "text": "Home shows who is online and which rooms have people talking. One click on Join and you're in.",
       "hotspots": [
-        { "x": 14.8, "y": 8.3, "w": 8.4, "h": 3.8, "to": 5, "label": "Wiki tab" },
-        { "x": 0.9, "y": 1.4, "w": 3.4, "h": 6.4, "to": 6, "label": "Private conversations" },
-        { "x": 5.6, "y": 27.3, "w": 17.9, "h": 3.4, "to": 7, "label": "Hangout voice room" }
+        {
+          "x": 1,
+          "y": 14,
+          "w": 3.7,
+          "h": 6,
+          "to": 1,
+          "label": "Game Night group"
+        },
+        {
+          "x": 29.9,
+          "y": 36.8,
+          "w": 6,
+          "h": 4.6,
+          "to": 2,
+          "label": "Join the talk room"
+        }
       ]
     },
     {
-      "src": "apps/comms/desktop-2.jpg",
+      "src": "apps/comms/group.jpg",
       "device": "desktop",
-      "title": "Built-in wiki",
-      "text": "Every space has its own wiki pages for rules, guides and notes.",
+      "title": "Your group",
+      "text": "Chat rooms and talk rooms for your people. Rooms with people in them are at the top, under Live now.",
       "hotspots": [
-        { "x": 5.9, "y": 8.3, "w": 8.5, "h": 3.8, "to": 4, "label": "Channels tab" },
-        { "x": 0.9, "y": 1.4, "w": 3.4, "h": 6.4, "to": 6, "label": "Private conversations" }
+        {
+          "x": 0.9,
+          "y": 3.6,
+          "w": 3.7,
+          "h": 6,
+          "to": 0,
+          "label": "Home"
+        },
+        {
+          "x": 14,
+          "y": 12.9,
+          "w": 4.5,
+          "h": 3.4,
+          "to": 3,
+          "label": "Notes"
+        },
+        {
+          "x": 6.8,
+          "y": 21.4,
+          "w": 19,
+          "h": 4,
+          "to": 2,
+          "label": "Hangout talk room"
+        }
       ]
     },
     {
-      "src": "apps/comms/desktop-3.jpg",
+      "src": "apps/comms/call.jpg",
       "device": "desktop",
-      "title": "Private and encrypted",
-      "text": "Private conversations show a lock: they are end-to-end encrypted. The phone button starts a call.",
+      "title": "Talk, camera and screen",
+      "text": "Click a talk room to talk. Share your screen at up to 4K, free for everyone.",
       "hotspots": [
-        { "x": 0.9, "y": 10.9, "w": 3.4, "h": 6.5, "to": 4, "label": "Game Night space" }
+        {
+          "x": 90,
+          "y": 6.8,
+          "w": 7.2,
+          "h": 3.6,
+          "to": 1,
+          "label": "Show the chat"
+        },
+        {
+          "x": 0.9,
+          "y": 3.6,
+          "w": 3.7,
+          "h": 6,
+          "to": 0,
+          "label": "Home"
+        }
       ]
     },
     {
-      "src": "apps/comms/desktop-4.jpg",
+      "src": "apps/comms/notes.jpg",
       "device": "desktop",
-      "title": "Share your screen",
-      "text": "Talk and share your screen at up to 4K. Everyone in the call can watch, on a computer or a phone.",
+      "title": "Notes",
+      "text": "Every group has pages for rules, guides and answers.",
       "hotspots": [
-        { "x": 92, "y": 1.5, "w": 7, "h": 4, "to": 4, "label": "Back to chat" }
+        {
+          "x": 7,
+          "y": 12.9,
+          "w": 6,
+          "h": 3.6,
+          "to": 1,
+          "label": "Rooms"
+        },
+        {
+          "x": 0.9,
+          "y": 3.6,
+          "w": 3.7,
+          "h": 6,
+          "to": 0,
+          "label": "Home"
+        }
+      ]
+    },
+    {
+      "src": "apps/comms/private.jpg",
+      "device": "desktop",
+      "title": "Private chats",
+      "text": "Private chats are end-to-end encrypted: not even the server can read them.",
+      "hotspots": [
+        {
+          "x": 1,
+          "y": 14,
+          "w": 3.7,
+          "h": 6,
+          "to": 1,
+          "label": "Game Night group"
+        }
+      ]
+    },
+    {
+      "src": "apps/comms/phone-rooms.jpg",
+      "title": "On your phone",
+      "text": "The same groups and rooms on your phone. Tap a room to open it.",
+      "hotspots": [
+        {
+          "x": 17,
+          "y": 40,
+          "w": 81,
+          "h": 5,
+          "to": 6,
+          "label": "lobby chat room"
+        },
+        {
+          "x": 17,
+          "y": 20.6,
+          "w": 81,
+          "h": 4,
+          "to": 7,
+          "label": "Hangout talk room"
+        }
+      ]
+    },
+    {
+      "src": "apps/comms/phone-chat.jpg",
+      "title": "Chat from anywhere",
+      "text": "Messages, pictures, videos, voice messages and stickers.",
+      "hotspots": [
+        {
+          "x": 0,
+          "y": 1.5,
+          "w": 8,
+          "h": 5,
+          "to": 5,
+          "label": "Back to the rooms"
+        }
+      ]
+    },
+    {
+      "src": "apps/comms/phone-call.jpg",
+      "title": "Calls on your phone",
+      "text": "Calls keep going with the screen off or while you use other apps.",
+      "hotspots": [
+        {
+          "x": 0,
+          "y": 1.5,
+          "w": 8,
+          "h": 5,
+          "to": 5,
+          "label": "Back to the rooms"
+        }
       ]
     }
   ]
