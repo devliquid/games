@@ -229,5 +229,12 @@
   "shot": "apps/aquarium-life/reef.jpg",
   "landscape": false,
   "demo": true
+ },
+ "taskanvil": {
+  "style": "--bg:#0b0e12;--bg2:#06080b;--surface:#12171d;--ink:#e8edf2;--mute:#97a5b2;--accent:#ff8a3d;--accent2:#ffb668;--on:#1b0d02;--font:Bahnschrift, \"Segoe UI Semibold\", \"Ubuntu\", sans-serif;--r:2px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/taskanvil/home.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

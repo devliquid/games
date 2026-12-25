@@ -2191,5 +2191,102 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/aquarium-life-releases/releases"
     }
+  },
+  {
+    "id": "taskanvil",
+    "name": "TaskAnvil",
+    "tagline": "Your computer does it for you, at the right time",
+    "icon": "apps/taskanvil/icon.png",
+    "banner": "apps/taskanvil/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/taskanvil/home.jpg",
+      "apps/taskanvil/new.jpg",
+      "apps/taskanvil/edit.jpg",
+      "apps/taskanvil/tasks.jpg",
+      "apps/taskanvil/task.jpg",
+      "apps/taskanvil/history.jpg",
+      "apps/taskanvil/settings.jpg",
+      "apps/taskanvil/light.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/taskanvil-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^TaskAnvil-[0-9.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/taskanvil-releases/releases/download/v0.1.0/TaskAnvil-0.1.0-Setup.exe",
+            "note": "run it and follow the steps; it needs no administrator rights"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/taskanvil-releases",
+        "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^TaskAnvil-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/taskanvil-releases/releases/download/v0.1.0/TaskAnvil-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      }
+    ],
+    "intro": "Reminders, backups, programs and scripts, right on time. Tell TaskAnvil what should happen and when, close the window, and it goes on working quietly next to the clock.",
+    "sections": [
+      {
+        "title": "What it can do",
+        "items": [
+          "Remind you of something",
+          "Back up a folder into one dated .zip file, check that it can be read, and keep only the newest ones",
+          "Open a file, a folder or a website",
+          "Run a program or your own script",
+          "Turn the computer off, restart it, let it sleep or lock it, with a minute to say no"
+        ]
+      },
+      {
+        "title": "When it does it",
+        "items": [
+          "On chosen days, once, every so many minutes, or on days of the month",
+          "When the computer starts or wakes up, or nobody has used it for a while",
+          "When a file arrives in a folder, or a program opens or closes",
+          "After another task went well, or went wrong",
+          "Cron lines too, for those who know them"
+        ]
+      },
+      {
+        "title": "Made to be left alone",
+        "items": [
+          "The part that waits needs about 2 MB of its own memory and practically no processor time",
+          "If it ever stops by accident, it starts again by itself",
+          "Was the computer off or asleep? It catches up once, if you want that",
+          "Start it when you sign in, or with the computer before anybody signs in"
+        ]
+      },
+      {
+        "title": "You always know what happened",
+        "items": [
+          "Every run in the history, with what the program printed and why something failed",
+          "Try again after a problem, and stop a task that takes too long",
+          "Pause everything for an hour, a day or as long as you like",
+          "Save all your tasks to a file and take them to another computer"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. TaskAnvil looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The tasks in these pictures are made up."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/taskanvil-releases/releases"
+    }
   }
 ]
