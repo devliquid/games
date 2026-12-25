@@ -2032,12 +2032,12 @@
         "platform": "Linux",
         "repo": "devliquid/lights-out",
         "needs": "Linux Mint 21 or newer, or another 64-bit Ubuntu or Debian system from 2022 or later",
-        "fallbackVersion": "1.1.0",
+        "fallbackVersion": "1.2.0",
         "files": [
           {
             "label": "Download for Linux Mint",
             "asset": "^lights-out_[0-9.]+_amd64\\.deb$",
-            "fallback": "https://github.com/devliquid/lights-out/releases/download/v1.1.0/lights-out_1.1.0_amd64.deb",
+            "fallback": "https://github.com/devliquid/lights-out/releases/download/v1.2.0/lights-out_1.2.0_amd64.deb",
             "note": "double-click it and choose Install, then open Lights Out Screensaver from your desktop"
           }
         ]
@@ -2046,23 +2046,23 @@
         "platform": "Windows",
         "repo": "devliquid/lights-out",
         "needs": "Windows 11 or an up-to-date Windows 10, 64-bit",
-        "fallbackVersion": "1.1.0",
+        "fallbackVersion": "1.2.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^LightsOut\\.scr$",
-            "fallback": "https://github.com/devliquid/lights-out/releases/download/v1.1.0/LightsOut.scr",
+            "fallback": "https://github.com/devliquid/lights-out/releases/download/v1.2.0/LightsOut.scr",
             "note": "right-click it and choose Install"
           },
           {
             "label": "Control panel only",
             "asset": "^LightsOut\\.exe$",
-            "fallback": "https://github.com/devliquid/lights-out/releases/download/v1.1.0/LightsOut.exe"
+            "fallback": "https://github.com/devliquid/lights-out/releases/download/v1.2.0/LightsOut.exe"
           }
         ]
       }
     ],
-    "intro": "Lights Out brings back the screensavers of the 90s: fish tanks, rainy skylines, sliding penguins and 80 more, all newly drawn, with chiptune music. Pick one in the control panel and it comes on when you walk away.",
+    "intro": "Lights Out brings back the screensavers of the 90s: fish tanks, rainy skylines, sliding penguins and 80 more, all newly drawn. Pick one in the control panel and it comes on when you walk away.",
     "sections": [
       {
         "title": "83 to pick from",
@@ -2078,7 +2078,7 @@
         "items": [
           "Retro pixels and old-monitor lines, or a smooth, sharp picture",
           "Change the speed and how much is on screen",
-          "Music and sound effects, or silence"
+          "Sound effects such as thunder, fireworks and typewriter keys, or silence"
         ]
       },
       {
@@ -2093,7 +2093,7 @@
       }
     ],
     "footer": [
-      "No account, no ads, no tracking. On Linux, Lights Out looks for a new version when you open the control panel, and every update is checked before it is installed. On Windows, get new versions from this page.",
+      "No account, no ads, no tracking. Lights Out looks for a new version when you open the control panel, and every update is checked before it is installed.",
       "The Windows files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time."
     ],
     "more": {
