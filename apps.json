@@ -2120,12 +2120,12 @@
         "platform": "Windows",
         "repo": "devliquid/aquarium-life-releases",
         "needs": "Windows 10 or 11, 64-bit, with an up-to-date graphics driver",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.1.1",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^AquariumLife\\.exe$",
-            "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.0/AquariumLife.exe",
+            "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.1/AquariumLife.exe",
             "note": "open it and press Use as my screen saver"
           }
         ]
@@ -2134,12 +2134,12 @@
         "platform": "Linux",
         "repo": "devliquid/aquarium-life-releases",
         "needs": "Linux Mint 21 or newer, Ubuntu 22.04 or newer, or Debian 12 or newer, 64-bit, with an X11 desktop",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.1.1",
         "files": [
           {
             "label": "Download for Linux Mint",
             "asset": "^aquarium-life_amd64\\.deb$",
-            "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.0/aquarium-life_amd64.deb",
+            "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.1/aquarium-life_amd64.deb",
             "note": "double-click it and choose Install, then open Aquarium Life from the menu"
           }
         ]
@@ -2162,6 +2162,7 @@
           "Two layers of rippling light over the sand, the rocks and the fish",
           "Sunbeams from the surface, and bubbles that bend the picture behind them like glass",
           "Tails beat, bodies bend into the turns, and anemones sway",
+          "Fish in full color with crisp scales and stripes, solid from every side as they turn",
           "Sharp on a 4K screen too"
         ]
       },
@@ -2185,7 +2186,7 @@
     ],
     "footer": [
       "No account, no ads, no tracking. Aquarium Life only looks for a new version when you press the button, and every update is checked before it is installed.",
-      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The photos and scans are all free to use; the list is on the download page."
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The photos and scans are all free to use; two of the fish photos ask for credit: (c) Jhonatan Matheus and (c) cello caruso-turiello, iNaturalist, CC BY 4.0. The full list is on the download page."
     ],
     "more": {
       "label": "All downloads",
