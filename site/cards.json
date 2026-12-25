@@ -215,5 +215,12 @@
   "shot": "apps/voicenotepad/recording.jpg",
   "landscape": false,
   "demo": true
+ },
+ "lights-out": {
+  "style": "--bg:#0a4a4a;--bg2:#062f30;--surface:#0f5c5c;--ink:#f2efe6;--mute:#a9c7c3;--accent:#ffb347;--accent2:#8fa6ee;--on:#141414;--font:Tahoma, Verdana, \"Segoe UI\", system-ui, sans-serif;--r:2px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/lights-out/panel.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

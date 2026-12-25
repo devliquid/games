@@ -1,0 +1,88 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0a4a4a",
+    "bg2": "#062f30",
+    "surface": "#0f5c5c",
+    "ink": "#f2efe6",
+    "mute": "#a9c7c3",
+    "accent": "#ffb347",
+    "accent2": "#8fa6ee",
+    "onAccent": "#141414",
+    "font": "Tahoma, Verdana, \"Segoe UI\", system-ui, sans-serif",
+    "radius": 2
+  },
+  "shots": [
+    {
+      "src": "apps/lights-out/panel.jpg",
+      "title": "The control panel",
+      "text": "Pick a screensaver, watch it on the little monitor, and choose when it starts.",
+      "hotspots": [
+        {
+          "x": 3.5,
+          "y": 15.0,
+          "w": 20,
+          "h": 3,
+          "to": 1,
+          "label": "Night Aquarium"
+        },
+        {
+          "x": 3.5,
+          "y": 18.0,
+          "w": 20,
+          "h": 3,
+          "to": 2,
+          "label": "Skyline Rain"
+        },
+        {
+          "x": 3.5,
+          "y": 30.4,
+          "w": 20,
+          "h": 3,
+          "to": 4,
+          "label": "Snowfall Village"
+        },
+        {
+          "x": 88.8,
+          "y": 87.5,
+          "w": 9.5,
+          "h": 4,
+          "to": 5,
+          "label": "Start"
+        }
+      ]
+    },
+    {
+      "src": "apps/lights-out/aquarium.jpg",
+      "title": "Night Aquarium",
+      "text": "Fish drift past swaying kelp, in retro pixels.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/lights-out/skyline.jpg",
+      "title": "Skyline Rain",
+      "text": "Windows light up while the rain comes down.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/lights-out/penguin.jpg",
+      "title": "Penguin Slide",
+      "text": "They take turns, all night long.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/lights-out/snow.jpg",
+      "title": "Snowfall Village",
+      "text": "Smoke from every chimney.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/lights-out/smooth.jpg",
+      "title": "Prefer it smooth?",
+      "text": "Turn off Retro pixels and CRT scanlines, and the same scenes are drawn sharp. This is Paper Fleet.",
+      "hotspots": []
+    }
+  ]
+}
