@@ -1,0 +1,83 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#062338",
+    "bg2": "#03131f",
+    "surface": "#0b3350",
+    "ink": "#e8f6fb",
+    "mute": "#9cc3d6",
+    "accent": "#ffd23f",
+    "accent2": "#3fd0e0",
+    "onAccent": "#1c1600",
+    "font": "\"Segoe UI\", Ubuntu, system-ui, sans-serif",
+    "radius": 14
+  },
+  "shots": [
+    {
+      "src": "apps/aquarium-life/reef.jpg",
+      "title": "The reef",
+      "text": "This is a real picture of the program, not a photo.",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 58,
+          "w": 32,
+          "h": 24,
+          "to": 1,
+          "label": "Look closer"
+        }
+      ]
+    },
+    {
+      "src": "apps/aquarium-life/anemones.jpg",
+      "title": "Up close",
+      "text": "A regal angelfish passes the clownfish and their anemone. The corals are scans of real ones.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/aquarium-life/evening.jpg",
+      "title": "Calm evening",
+      "text": "Softer light, for a darker room.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/aquarium-life/crowded.jpg",
+      "title": "Crowded reef",
+      "text": "More fish, under a bright noon sun.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/aquarium-life/settings.jpg",
+      "title": "The settings",
+      "text": "Try every choice in the little tank before you keep it.",
+      "hotspots": [
+        {
+          "x": 19.4,
+          "y": 54.2,
+          "w": 28.5,
+          "h": 4.0,
+          "to": 3,
+          "label": "A crowded reef"
+        },
+        {
+          "x": 19.4,
+          "y": 61.1,
+          "w": 28.5,
+          "h": 4.0,
+          "to": 2,
+          "label": "A calm evening"
+        },
+        {
+          "x": 3.8,
+          "y": 75.7,
+          "w": 25.1,
+          "h": 4.9,
+          "to": 0,
+          "label": "Watch full screen"
+        }
+      ]
+    }
+  ]
+}

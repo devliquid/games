@@ -2100,5 +2100,96 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/lights-out/releases"
     }
+  },
+  {
+    "id": "aquarium-life",
+    "name": "Aquarium Life",
+    "tagline": "A living coral reef as your screen saver",
+    "icon": "apps/aquarium-life/icon.png",
+    "banner": "apps/aquarium-life/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/aquarium-life/reef.jpg",
+      "apps/aquarium-life/anemones.jpg",
+      "apps/aquarium-life/evening.jpg",
+      "apps/aquarium-life/crowded.jpg",
+      "apps/aquarium-life/settings.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/aquarium-life-releases",
+        "needs": "Windows 10 or 11, 64-bit, with an up-to-date graphics driver",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^AquariumLife\\.exe$",
+            "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.0/AquariumLife.exe",
+            "note": "open it and press Use as my screen saver"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/aquarium-life-releases",
+        "needs": "Linux Mint 21 or newer, Ubuntu 22.04 or newer, or Debian 12 or newer, 64-bit, with an X11 desktop",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux Mint",
+            "asset": "^aquarium-life_amd64\\.deb$",
+            "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.0/aquarium-life_amd64.deb",
+            "note": "double-click it and choose Install, then open Aquarium Life from the menu"
+          }
+        ]
+      }
+    ],
+    "intro": "Leave your computer alone for a while and it turns into a coral reef. Fish school, explore and weave around the corals while the light ripples over the sand. The fish are made from photos of real, living fish, and the corals from 3D scans of real ones.",
+    "sections": [
+      {
+        "title": "It never repeats",
+        "items": [
+          "14 kinds of fish, from clownfish in their anemone to a big emperor angelfish",
+          "Each fish decides for itself where to go: some stay in a school, some keep to their coral",
+          "Now and then one darts off to look at the bubbles",
+          "There is no film and no loop"
+        ]
+      },
+      {
+        "title": "Looks like the sea",
+        "items": [
+          "Two layers of rippling light over the sand, the rocks and the fish",
+          "Sunbeams from the surface, and bubbles that bend the picture behind them like glass",
+          "Tails beat, bodies bend into the turns, and anemones sway",
+          "Sharp on a 4K screen too"
+        ]
+      },
+      {
+        "title": "Set it your way",
+        "items": [
+          "A few fish, a lively reef or a crowded one",
+          "Calm evening, daylight or bright noon",
+          "Choose how fine and how smooth the picture is, or leave it on automatic",
+          "See every change right away in the settings window"
+        ]
+      },
+      {
+        "title": "Easy on your computer",
+        "items": [
+          "The graphics card draws it, so the processor has almost nothing to do",
+          "It draws less detail by itself on older computers",
+          "Any key or a move of the mouse brings your desktop back"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Aquarium Life only looks for a new version when you press the button, and every update is checked before it is installed.",
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The photos and scans are all free to use; the list is on the download page."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/aquarium-life-releases/releases"
+    }
   }
 ]

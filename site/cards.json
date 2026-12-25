@@ -222,5 +222,12 @@
   "shot": "apps/lights-out/panel.jpg",
   "landscape": false,
   "demo": true
+ },
+ "aquarium-life": {
+  "style": "--bg:#062338;--bg2:#03131f;--surface:#0b3350;--ink:#e8f6fb;--mute:#9cc3d6;--accent:#ffd23f;--accent2:#3fd0e0;--on:#1c1600;--font:\"Segoe UI\", Ubuntu, system-ui, sans-serif;--r:14px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/aquarium-life/reef.jpg",
+  "landscape": false,
+  "demo": true
  }
 }
