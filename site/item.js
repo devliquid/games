@@ -185,6 +185,13 @@ const HELP = [
     <li>Tap the Android download button on your phone or tablet.</li>
     <li>If your browser warns that the file might be harmful, tap <b>Download anyway</b>. Browsers say this about every app that doesn’t come from the Play Store.</li>
     <li>Open the downloaded file. The first time, Android asks to allow your browser to <b>install unknown apps</b>: turn it on, go back, and tap <b>Install</b>.</li></ol>` },
+  { app: 'aquarium-life', title: 'Help installing on a Roku', html: `<ol>
+    <li>On the Roku remote, press <b>Home</b> 3 times, <b>Up</b> 2 times, then <b>Right, Left, Right, Left, Right</b>.</li>
+    <li>Turn on the developer mode, choose a password, and write down the address it shows. The Roku restarts.</li>
+    <li>On a computer in the same home network, open that address in a browser. The user name is <code>rokudev</code>, with the password you chose.</li>
+    <li>Choose the <b>AquariumLife-Roku.zip</b> file you downloaded (don’t unzip it) and press <b>Install</b>.</li>
+    <li>On the Roku, open <b>Settings &gt; Theme &gt; Screensavers</b> (on some models <b>Settings &gt; Screensaver</b>) and pick Aquarium Life.</li></ol>
+    <p>A Roku holds only one app installed this way at a time, so this replaces any other. To get a newer version, install the new file the same way.</p>` },
   { app: 'breaker-40-cb', title: 'Running your own base station', html: `<p>You don’t need one: the radio connects to the free hosted base station by itself. Run your own if you want a private set of channels for your family or friends.</p><ol>
     <li><b>Windows:</b> open <b>Breaker40-BaseStation.exe</b> (click <b>More info</b>, then <b>Run anyway</b> if Windows warns you). It shows the addresses to use and who’s on. If Windows Firewall asks, click <b>Allow</b>.</li>
     <li><b>Linux:</b> run <code>chmod +x Breaker40-BaseStation-linux-*</code>, then start it with <code>./Breaker40-BaseStation-linux-x64</code> (or the arm64 one on a Raspberry Pi).</li>

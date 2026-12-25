@@ -2113,7 +2113,9 @@
       "apps/aquarium-life/anemones.jpg",
       "apps/aquarium-life/evening.jpg",
       "apps/aquarium-life/crowded.jpg",
-      "apps/aquarium-life/settings.jpg"
+      "apps/aquarium-life/settings.jpg",
+      "apps/aquarium-life/roku.jpg",
+      "apps/aquarium-life/roku-settings.jpg"
     ],
     "downloads": [
       {
@@ -2141,6 +2143,17 @@
             "asset": "^aquarium-life_amd64\\.deb$",
             "fallback": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.1/aquarium-life_amd64.deb",
             "note": "double-click it and choose Install, then open Aquarium Life from the menu"
+          }
+        ]
+      },
+      {
+        "platform": "Roku",
+        "needs": "A Roku player or Roku TV with its developer mode turned on; the steps are below",
+        "note": "New: so far tried only in a Roku simulator, not on a real Roku. It does not update itself.",
+        "files": [
+          {
+            "label": "Download for Roku",
+            "url": "https://github.com/devliquid/aquarium-life-releases/releases/download/v0.1.1/AquariumLife-Roku.zip"
           }
         ]
       }
@@ -2181,6 +2194,14 @@
           "The graphics card draws it, so the processor has almost nothing to do",
           "It draws less detail by itself on older computers",
           "Any key or a move of the mouse brings your desktop back"
+        ]
+      },
+      {
+        "title": "On your TV, with a Roku",
+        "items": [
+          "The same reef with all 14 kinds of fish, as a screen saver for a Roku player or Roku TV",
+          "Its own settings on the TV: how many fish, and evening, daylight or bright noon",
+          "The reef and the fish are pictures drawn by the computer version, because a Roku cannot run the program itself"
         ]
       }
     ],

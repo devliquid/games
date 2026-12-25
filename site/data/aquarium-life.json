@@ -78,6 +78,18 @@
           "label": "Watch full screen"
         }
       ]
+    },
+    {
+      "src": "apps/aquarium-life/roku.jpg",
+      "title": "On a Roku",
+      "text": "The Roku version, pictured in a Roku simulator.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/aquarium-life/roku-settings.jpg",
+      "title": "Roku settings",
+      "text": "Choose the fish and the light with the arrows on the remote.",
+      "hotspots": []
     }
   ]
 }
