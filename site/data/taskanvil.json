@@ -33,7 +33,7 @@
           "y": 23.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 3,
+          "to": 5,
           "label": "Tasks"
         },
         {
@@ -41,7 +41,7 @@
           "y": 29.1,
           "w": 15.8,
           "h": 5.0,
-          "to": 5,
+          "to": 7,
           "label": "History"
         },
         {
@@ -49,7 +49,7 @@
           "y": 34.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 6,
+          "to": 8,
           "label": "Settings"
         },
         {
@@ -57,7 +57,7 @@
           "y": 42.4,
           "w": 7.1,
           "h": 3.9,
-          "to": 4,
+          "to": 6,
           "label": "Look at it"
         }
       ]
@@ -80,7 +80,7 @@
           "y": 23.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 3,
+          "to": 5,
           "label": "Tasks"
         },
         {
@@ -88,7 +88,7 @@
           "y": 29.1,
           "w": 15.8,
           "h": 5.0,
-          "to": 5,
+          "to": 7,
           "label": "History"
         },
         {
@@ -96,7 +96,7 @@
           "y": 34.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 6,
+          "to": 8,
           "label": "Settings"
         },
         {
@@ -104,7 +104,7 @@
           "y": 25.5,
           "w": 16.1,
           "h": 9.6,
-          "to": 2,
+          "to": 3,
           "label": "Back up a folder"
         },
         {
@@ -135,7 +135,7 @@
           "y": 23.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 3,
+          "to": 5,
           "label": "Tasks"
         },
         {
@@ -143,7 +143,7 @@
           "y": 29.1,
           "w": 15.8,
           "h": 5.0,
-          "to": 5,
+          "to": 7,
           "label": "History"
         },
         {
@@ -151,7 +151,7 @@
           "y": 34.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 6,
+          "to": 8,
           "label": "Settings"
         },
         {
@@ -159,7 +159,7 @@
           "y": 37.9,
           "w": 22.1,
           "h": 4.9,
-          "to": 3,
+          "to": 5,
           "label": "Save the task"
         },
         {
@@ -168,6 +168,76 @@
           "w": 22.1,
           "h": 4.9,
           "to": 0,
+          "label": "Cancel"
+        }
+      ]
+    },
+    {
+      "src": "apps/taskanvil/backup.jpg",
+      "title": "Backups, and waking up for them",
+      "text": "Save everything every time, or only what changed. The computer can wake from sleep for a task and go back to sleep afterwards.",
+      "hotspots": [
+        {
+          "x": 1.0,
+          "y": 18.0,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 0,
+          "label": "Overview"
+        },
+        {
+          "x": 1.0,
+          "y": 23.6,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 5,
+          "label": "Tasks"
+        },
+        {
+          "x": 1.0,
+          "y": 29.1,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 7,
+          "label": "History"
+        },
+        {
+          "x": 1.0,
+          "y": 34.6,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 8,
+          "label": "Settings"
+        },
+        {
+          "x": 73.1,
+          "y": 35.0,
+          "w": 22.1,
+          "h": 4.9,
+          "to": 5,
+          "label": "Save the task"
+        },
+        {
+          "x": 73.1,
+          "y": 46.9,
+          "w": 22.1,
+          "h": 4.9,
+          "to": 0,
+          "label": "Cancel"
+        }
+      ]
+    },
+    {
+      "src": "apps/taskanvil/restore.jpg",
+      "title": "Get files back",
+      "text": "Pick a date, look through the folders or search, and take one file or everything.",
+      "hotspots": [
+        {
+          "x": 32.5,
+          "y": 86.8,
+          "w": 6.7,
+          "h": 4.8,
+          "to": 5,
           "label": "Cancel"
         }
       ]
@@ -198,7 +268,7 @@
           "y": 29.1,
           "w": 15.8,
           "h": 5.0,
-          "to": 5,
+          "to": 7,
           "label": "History"
         },
         {
@@ -206,7 +276,7 @@
           "y": 34.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 6,
+          "to": 8,
           "label": "Settings"
         },
         {
@@ -214,7 +284,7 @@
           "y": 11.2,
           "w": 34.5,
           "h": 7.4,
-          "to": 4,
+          "to": 6,
           "label": "Open a task"
         }
       ]
@@ -229,7 +299,7 @@
           "y": 49.1,
           "w": 6.0,
           "h": 4.9,
-          "to": 3,
+          "to": 5,
           "label": "Close"
         }
       ]
@@ -260,7 +330,7 @@
           "y": 23.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 3,
+          "to": 5,
           "label": "Tasks"
         },
         {
@@ -268,7 +338,7 @@
           "y": 34.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 6,
+          "to": 8,
           "label": "Settings"
         }
       ]
@@ -276,7 +346,7 @@
     {
       "src": "apps/taskanvil/settings.jpg",
       "title": "Settings",
-      "text": "Start with the computer, even before anybody signs in.",
+      "text": "Start with the computer, even before anybody signs in, and choose how it tells you about problems.",
       "hotspots": [
         {
           "x": 1.0,
@@ -299,7 +369,7 @@
           "y": 23.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 3,
+          "to": 5,
           "label": "Tasks"
         },
         {
@@ -307,7 +377,7 @@
           "y": 29.1,
           "w": 15.8,
           "h": 5.0,
-          "to": 5,
+          "to": 7,
           "label": "History"
         },
         {
@@ -315,8 +385,55 @@
           "y": 60.1,
           "w": 13.6,
           "h": 5.0,
-          "to": 7,
+          "to": 10,
           "label": "Colors"
+        },
+        {
+          "x": 20.4,
+          "y": 79.5,
+          "w": 76.0,
+          "h": 14.0,
+          "to": 9,
+          "label": "Messages to your phone"
+        }
+      ]
+    },
+    {
+      "src": "apps/taskanvil/phone.jpg",
+      "title": "Messages to your phone",
+      "text": "If you want, a message arrives on your phone when a task fails. It uses ntfy, a free app without an account. The name in this picture is made up.",
+      "hotspots": [
+        {
+          "x": 1.0,
+          "y": 10.4,
+          "w": 15.8,
+          "h": 5.5,
+          "to": 1,
+          "label": "New task"
+        },
+        {
+          "x": 1.0,
+          "y": 18.0,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 0,
+          "label": "Overview"
+        },
+        {
+          "x": 1.0,
+          "y": 23.6,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 5,
+          "label": "Tasks"
+        },
+        {
+          "x": 1.0,
+          "y": 29.1,
+          "w": 15.8,
+          "h": 5.0,
+          "to": 7,
+          "label": "History"
         }
       ]
     },
@@ -346,7 +463,7 @@
           "y": 23.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 3,
+          "to": 5,
           "label": "Tasks"
         },
         {
@@ -354,7 +471,7 @@
           "y": 29.1,
           "w": 15.8,
           "h": 5.0,
-          "to": 5,
+          "to": 7,
           "label": "History"
         },
         {
@@ -362,7 +479,7 @@
           "y": 34.6,
           "w": 15.8,
           "h": 5.0,
-          "to": 6,
+          "to": 8,
           "label": "Settings"
         },
         {
@@ -370,7 +487,7 @@
           "y": 42.4,
           "w": 7.1,
           "h": 3.9,
-          "to": 4,
+          "to": 6,
           "label": "Look at it"
         }
       ]

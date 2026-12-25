@@ -2203,10 +2203,13 @@
       "apps/taskanvil/home.jpg",
       "apps/taskanvil/new.jpg",
       "apps/taskanvil/edit.jpg",
+      "apps/taskanvil/backup.jpg",
+      "apps/taskanvil/restore.jpg",
       "apps/taskanvil/tasks.jpg",
       "apps/taskanvil/task.jpg",
       "apps/taskanvil/history.jpg",
       "apps/taskanvil/settings.jpg",
+      "apps/taskanvil/phone.jpg",
       "apps/taskanvil/light.jpg"
     ],
     "downloads": [
@@ -2214,12 +2217,12 @@
         "platform": "Windows",
         "repo": "devliquid/taskanvil-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.2.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^TaskAnvil-[0-9.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/taskanvil-releases/releases/download/v0.1.0/TaskAnvil-0.1.0-Setup.exe",
+            "fallback": "https://github.com/devliquid/taskanvil-releases/releases/download/v0.2.0/TaskAnvil-0.2.0-Setup.exe",
             "note": "run it and follow the steps; it needs no administrator rights"
           }
         ]
@@ -2228,12 +2231,12 @@
         "platform": "Linux",
         "repo": "devliquid/taskanvil-releases",
         "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.2.0",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^TaskAnvil-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/taskanvil-releases/releases/download/v0.1.0/TaskAnvil-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/taskanvil-releases/releases/download/v0.2.0/TaskAnvil-x86_64.AppImage",
             "note": "AppImage, updates itself"
           }
         ]
@@ -2246,6 +2249,8 @@
         "items": [
           "Remind you of something",
           "Back up a folder into one dated .zip file, check that it can be read, and keep only the newest ones",
+          "Save everything every time, or only what changed since the last backup",
+          "Get one file or a whole folder back from any backup",
           "Open a file, a folder or a website",
           "Run a program or your own script",
           "Turn the computer off, restart it, let it sleep or lock it, with a minute to say no"
@@ -2258,6 +2263,7 @@
           "When the computer starts or wakes up, or nobody has used it for a while",
           "When a file arrives in a folder, or a program opens or closes",
           "After another task went well, or went wrong",
+          "While the computer sleeps, if you want: it wakes up for the task and goes back to sleep. Turned off, it stays off",
           "Cron lines too, for those who know them"
         ]
       },
@@ -2274,6 +2280,7 @@
         "title": "You always know what happened",
         "items": [
           "Every run in the history, with what the program printed and why something failed",
+          "A message on your phone when a task fails, if you turn that on. It uses the free app ntfy",
           "Try again after a problem, and stop a task that takes too long",
           "Pause everything for an hour, a day or as long as you like",
           "Save all your tasks to a file and take them to another computer"
@@ -2281,7 +2288,7 @@
       }
     ],
     "footer": [
-      "No account, no ads, no tracking. TaskAnvil looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
+      "No account, no ads, no tracking. Your tasks stay on your computer. Only if you turn on phone messages do the name of the task, what went wrong and the name of the computer go through the servers of ntfy.sh, or your own. TaskAnvil looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
       "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The tasks in these pictures are made up."
     ],
     "more": {
