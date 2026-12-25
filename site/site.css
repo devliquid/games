@@ -283,6 +283,13 @@ footer.foot a.lock:hover{opacity:.9;filter:none}
 .req-form .req-count{align-self:flex-end;font-size:13px}
 .req-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .req-form .btn{align-self:flex-start}
+.req-pics{display:flex;flex-direction:column;gap:10px;border:1px dashed var(--line);border-radius:12px;padding:14px}
+.req-pics.over{border-color:var(--accent);background:var(--soft)}
+.req-pics .btn:disabled{opacity:.5;cursor:default}.req-pics .req-msg:empty{display:none}
+.req-thumbs{display:flex;flex-wrap:wrap;gap:10px}.req-thumbs:empty{display:none}
+.req-thumbs div{position:relative}
+.req-thumbs img{display:block;width:110px;height:110px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.req-thumbs button{position:absolute;top:4px;right:4px;width:30px;height:30px;border:0;border-radius:50%;background:#000000b8;color:#fff;font-size:20px;line-height:1;cursor:pointer}
 .req-msg{margin:0;min-height:1.4em;color:#ff9d9d}.req-msg.ok{color:#3ee0b4}
 .req-fine{margin:0;font-size:14px;color:var(--mute)}
 .req-thanks{text-align:center;align-items:center}.req-thanks h2{margin:0}.req-thanks p{margin:0;color:var(--mute)}
