@@ -55,6 +55,20 @@ Breaker 40 CB's Android version is in closed testing, so its button opens the te
 When it's public on Google Play, change the Android `url` in its downloads to
 https://play.google.com/store/apps/details?id=com.breaker40.cb and drop the note.
 
+## Adding something to Created by Claude
+
+This section is only for projects that are Claude's own, made by Claude from start to finish: DevLiquid gives
+the okay to start, and Claude chooses the idea, the kind of thing and the platforms. They are listed in
+`claude.json`. An entry has `"type": "game"` and the fields of `games.json`, or `"type": "app"` and the
+fields of `apps.json` (use this one for anything that is neither, with `web` for something that opens in
+the browser). The id must not be used by a game or an app. Its page is `claude/<id>/`; it needs a
+`site/data/<id>.json` and a run of `node tools/build-pages.js` like the others.
+
+To move a game or an app here, move its entry to `claude.json`, give it a `type` and add its old address,
+such as `"was": ["game/chrono-sphere"]`, so old links lead to the new page. The visitor counter
+(`C:/Users/Devliquid/games-scores/src/index.js`, `visit`) only knows `game/` and `app/` pages: let it accept
+`claude/` when the first one goes up.
+
 ## Each game's and app's own page
 
 - `site/data/<id>.json` — the page's colours (`theme`), its captioned pictures (`shots`), and for apps

@@ -1,5 +1,5 @@
-// Makes each game's and app's own page (game/<id>/index.html, app/<id>/index.html) and site/cards.json
-// for the home page, from games.json, apps.json and site/data/<id>.json (theme + captioned screenshots).
+// Makes each game's and app's own page (game/<id>/, app/<id>/ and claude/<id>/index.html) and site/cards.json
+// for the home page, from games.json, apps.json, claude.json and site/data/<id>.json (theme + captioned screenshots).
 // Run after adding or changing a game or an app:  node tools/build-pages.js
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -21,9 +21,10 @@ const fontFace = t => t && t.fontFile && t.font && !/[,"]/.test(t.font)
 
 function page(kind, item, data) {
   const t = { ...FALLBACK, ...data.theme };
-  const what = kind === 'game' ? 'Free game' : 'Free app';
-  const desc = kind === 'game' ? item.description : item.intro;
-  const img = kind === 'game' ? (data.shots[0] || {}).src || item.icon : item.banner || item.icon;
+  const game = kind === 'game' || item.type === 'game';
+  const what = kind === 'claude' ? 'Created by Claude' : game ? 'Free game' : 'Free app';
+  const desc = game ? item.description : item.intro;
+  const img = game ? (data.shots[0] || {}).src || item.icon : item.banner || item.icon;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -41,7 +42,7 @@ function page(kind, item, data) {
 <link rel="stylesheet" href="site/site.css">
 <style>${fontFace(t)}:root{${vars(t)}}</style>
 </head>
-<body class="${kind}">
+<body class="${game ? 'game' : 'app'}">
 <div id="root"></div>
 <noscript>Turn on JavaScript to play ${esc(item.name)} and see its pictures. <a href="index.html">All games and apps</a></noscript>
 <script>window.ITEM = { kind: "${kind}", id: "${item.id}" };</script>
@@ -52,28 +53,29 @@ function page(kind, item, data) {
 `;
 }
 
-const games = read('games.json'), apps = read('apps.json'), cards = {};
+const games = read('games.json'), apps = read('apps.json'), made = read('claude.json'), KINDS = [['game', games], ['app', apps], ['claude', made]], cards = {};
 let n = 0;
-for (const [kind, list] of [['game', games], ['app', apps]]) for (const item of list) {
+for (const [kind, list] of KINDS) for (const item of list) {
   const data = dataOf(item.id); data.shots = data.shots || [];
   const dir = path.join(ROOT, kind, item.id);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), page(kind, item, data));
   const t = { ...FALLBACK, ...data.theme };
-  cards[item.id] = { style: vars(t), font: fontFace(t), shot: ((kind === 'game' ? data.shots[Math.min(2, data.shots.length - 1)] : data.shots.find(s => !s.device || s.device === 'phone')) || data.shots[0] || {}).src || '', landscape: !!data.landscape, demo: data.shots.length > 0 };
+  cards[item.id] = { style: vars(t), font: fontFace(t), shot: ((kind === 'game' || item.type === 'game' ? data.shots[Math.min(2, data.shots.length - 1)] : data.shots.find(s => !s.device || s.device === 'phone')) || data.shots[0] || {}).src || '', landscape: !!data.landscape, demo: data.shots.length > 0 };
   // an item that was renamed: its old address ("was" in games.json or apps.json) leads to the new page
   for (const old of item.was || []) {
-    const od = path.join(ROOT, kind, old);
+    const at = old.includes('/') ? old : kind + '/' + old;   // a name with a section, such as game/<id>: it moved here from another section
+    const od = path.join(ROOT, at);
     fs.mkdirSync(od, { recursive: true });
     fs.writeFileSync(path.join(od, 'index.html'), `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>${esc(item.name)}</title>
-<meta http-equiv="refresh" content="0; url=../${item.id}/">
+<meta http-equiv="refresh" content="0; url=../../${kind}/${item.id}/">
 <link rel="canonical" href="${SITE}${kind}/${item.id}/">
 </head>
-<body><a href="../${item.id}/">This is now called ${esc(item.name)}</a></body>
+<body><a href="../../${kind}/${item.id}/">${esc(item.name)} is here now</a></body>
 </html>
 `);
   }
@@ -81,9 +83,10 @@ for (const [kind, list] of [['game', games], ['app', apps]]) for (const item of 
   n++;
 }
 // pages of games or apps that are no longer listed
-for (const [kind, list] of [['game', games], ['app', apps]]) {
+for (const [kind, list] of KINDS) {
+  const moved = KINDS.flatMap(([k, l]) => l.flatMap(x => (x.was || []).map(o => o.includes('/') ? o : k + '/' + o)));
   const dir = path.join(ROOT, kind); if (!fs.existsSync(dir)) continue;
-  for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d || (x.was || []).includes(d))) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
+  for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d) && !moved.includes(kind + '/' + d)) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
 }
 fs.writeFileSync(path.join(ROOT, 'site', 'cards.json'), JSON.stringify(cards, null, 1) + '\n');
 console.log(`Made ${n} pages and site/cards.json`);

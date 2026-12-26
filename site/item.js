@@ -1,17 +1,18 @@
 // One game's or app's own page. The page (game/<id>/ or app/<id>/, made by tools/build-pages.js) sets
-// window.ITEM = { kind, id } and its colours; this draws everything else from games.json / apps.json
+// window.ITEM = { kind, id } and its colours (kind 'claude': claude/<id>/, from claude.json); this draws everything else from games.json / apps.json
 // and site/data/<id>.json (theme, captioned screenshots, demo hotspots).
 'use strict';
 (async () => {
   const { kind, id } = window.ITEM;
   const root = $('root');
   try {
-    const [list, data] = await Promise.all([getJSON(kind === 'game' ? 'games.json' : 'apps.json'), getJSON(`site/data/${id}.json`).catch(() => ({ shots: [] }))]);
+    const [list, data] = await Promise.all([getJSON({ game: 'games.json', app: 'apps.json', claude: 'claude.json' }[kind]), getJSON(`site/data/${id}.json`).catch(() => ({ shots: [] }))]);
     const item = list.find(x => x.id === id);
     if (!item) throw new Error('not listed');
     data.shots = data.shots || [];
-    root.innerHTML = topbar(kind === 'game' ? 'games' : 'apps') + (kind === 'game' ? gamePage(item, data, list) : appPage(item, data, list)) + footer();
-    (kind === 'game' ? wireGame : wireApp)(item, data);
+    const isGame = kind === 'game' || item.type === 'game';   // something Claude made looks like a game's page or an app's page
+    root.innerHTML = topbar({ game: 'games', app: 'apps', claude: 'claude' }[kind]) + (isGame ? gamePage(item, data, list) : appPage(item, data, list)) + footer();
+    (isGame ? wireGame : wireApp)(item, data);
     for (const b of document.querySelectorAll('[data-shot]')) b.addEventListener('click', () => zoomOpen(data.shots, +b.dataset.shot));
   } catch (e) {
     root.innerHTML = topbar() + `<div class="wrap"><section class="block"><h2>Couldn’t load this page</h2><p class="sub">Check your connection and try again, or go back to <a href="index.html">all games and apps</a>.</p></section></div>` + footer();
@@ -42,6 +43,8 @@ function wireModels(list) {
   for (const b of row.querySelectorAll('[data-model]')) b.addEventListener('click', () => zoomOpen(list, +b.dataset.model));
   show();
 }
+const more = (list, kind, id) => window.ITEM.kind !== 'claude' ? `<section class="block"><h2>More free ${kind}s</h2>${others(list, kind, id)}</section>`
+  : list.length > 1 ? `<section class="block"><h2>More created by Claude</h2>${others(list, 'claude', id)}</section>` : '';
 const others = (list, kind, id) => `<div class="others">${list.filter(x => x.id !== id).map(x =>
   `<a href="${pageOf(kind, x.id)}" title="${esc(x.tagline)}"><img src="${esc(x.icon)}" alt="" loading="lazy">${esc(x.name)}</a>`).join('')}</div>`;
 
@@ -115,7 +118,7 @@ function gamePage(g, data, games) {
     </ol>
     <p class="fine">Games update themselves: small changes arrive in the background, and when a new version of the app is out, the game shows an <b>Update</b> button. Install it over the old one; your progress stays.</p></section>` : ''}
 
-  <section class="block"><h2>More free games</h2>${others(games, 'game', g.id)}</section>
+  ${more(games, 'game', g.id)}
   </main>`;
 }
 
@@ -252,7 +255,7 @@ function appPage(a, data, apps) {
     <div class="links">${a.more ? `<a href="${esc(a.more.url)}">${esc(a.more.label)}</a>` : ''}${a.manual ? `<a href="${esc(a.manual)}">User manual</a>` : ''}${a.privacy ? `<a href="${esc(a.privacy)}">Privacy</a>` : ''}</div>
   </section>
 
-  <section class="block"><h2>More free apps</h2>${others(apps, 'app', a.id)}</section>
+  ${more(apps, 'app', a.id)}
   </main>`;
 }
 
