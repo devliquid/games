@@ -118,6 +118,8 @@ function gamePage(g, data, games) {
     </ol>
     <p class="fine">Games update themselves: small changes arrive in the background, and when a new version of the app is out, the game shows an <b>Update</b> button. Install it over the old one; your progress stays.</p></section>` : ''}
 
+  ${data.note ? `<section class="block" id="note"><h2>${esc(data.note.title)}</h2>${data.note.text.map(t => `<p style="max-width:68ch;line-height:1.65">${esc(t)}</p>`).join('')}<p><b>${esc(data.note.by)}</b></p></section>` : ''}
+
   ${more(games, 'game', g.id)}
   </main>`;
 }

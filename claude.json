@@ -1,1 +1,51 @@
-[]
+[
+    {
+        "id": "chrono-sphere",
+        "type": "game",
+        "was": [
+            "game/chrono-sphere"
+        ],
+        "name": "Chrono Sphere",
+        "tagline": "One planet, from molten rock to the end of matter",
+        "description": "Watch a whole planet live its life. Drag through time from glowing lava and the first seas to forests, great herds, warring kingdoms, modern cities, a Dyson sphere around the star, a harnessed black hole and what comes after. Zoom from orbit right down to the ground, follow a city or a nation through its story, and let the Animals and People buttons take you to a herd, a campfire or a busy street. Click on someone and they look up, wave and tell you who they are; click on a dog, a cart or a car and it has a story too. You can also follow how people and their vehicles changed, step by step. Then change history: throw an asteroid, wake a volcano, start a war or save a city, and see what becomes of the world. There are six kinds of worlds, each with its own nations, and you can save them or share them with a short code. A guided tour tells it all in about three minutes. Five picture levels run from Brilliant, for powerful graphics cards, down to Simplest, for old and small computers; with built-in graphics it is still slow close to the ground. For Windows and Linux; no ads, no purchases.",
+        "version": "0.3.0",
+        "icon": "icons/chrono-sphere.svg",
+        "added": "2026-12-26",
+        "scores": false,
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/chrono-sphere-releases",
+                "needs": "Windows 10 or 11, 64-bit; a graphics card is recommended",
+                "fallbackVersion": "0.3.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^ChronoSphere-Setup-[0-9.]+\\.exe$",
+                        "fallback": "https://github.com/devliquid/chrono-sphere-releases/releases/download/v0.3.0/ChronoSphere-Setup-0.3.0.exe",
+                        "note": "installer: run it and follow the steps, no administrator needed"
+                    },
+                    {
+                        "label": ".zip to unzip and play without installing",
+                        "asset": "^ChronoSphere-[0-9.]+-win-x64\\.zip$",
+                        "fallback": "https://github.com/devliquid/chrono-sphere-releases/releases/download/v0.3.0/ChronoSphere-0.3.0-win-x64.zip"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/chrono-sphere-releases",
+                "needs": "64-bit Linux with Vulkan or OpenGL 4.5; a graphics card is recommended",
+                "fallbackVersion": "0.3.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^ChronoSphere-[0-9.]+-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/chrono-sphere-releases/releases/download/v0.3.0/ChronoSphere-0.3.0-x86_64.AppImage",
+                        "note": "AppImage for any distro: make it runnable, then double-click it"
+                    }
+                ]
+            }
+        ]
+    }
+]
