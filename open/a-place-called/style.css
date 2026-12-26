@@ -29,6 +29,7 @@ button{cursor:pointer}
 #name i{font-style:normal;display:inline-block;white-space:pre}
 #name i.on{animation:sing 1.1s ease-out}
 @keyframes sing{0%{color:#fffaf0;transform:none}12%{color:#ffd27a;transform:translateY(-.07em)}100%{color:#fffaf0;transform:none}}
+#name{text-align:left}#name.tall{line-height:1.42}
 #line{font-size:clamp(18px,1.7vw,23px);font-style:italic;max-width:38em;text-wrap:pretty}
 #go{pointer-events:auto;display:flex;flex-direction:column;gap:8px}
 #go div{display:flex;background:var(--paper);border-radius:8px;padding:5px;box-shadow:0 6px 22px rgba(0,0,0,.25)}

@@ -54,7 +54,7 @@
         "name": "A Place Called",
         "tagline": "Type any word and it becomes a place",
         "added": "2026-12-26",
-        "version": "1.0",
+        "version": "1.1",
         "icon": "apps/a-place-called/icon.png",
         "banner": "apps/a-place-called/banner.jpg",
         "wideShots": true,
@@ -93,7 +93,7 @@
             {
                 "title": "What you can do",
                 "items": [
-                    "Type any word, name or sentence of up to 60 letters; more than 1,100 words are known by meaning, and every other one is read by its sound",
+                    "Type any word, name or sentence of up to 60 letters; more than 1,100 English words, and words from 15 other languages, are known by meaning, and every other one is read by its sound",
                     "Numbers, colors and words like “old”, “tiny”, “flying” and “no” change what you get",
                     "Hear the word: each letter is a note, and it lights up in the name as it plays",
                     "Tap anything on an island and it tells you something",
@@ -107,7 +107,7 @@
                     "Free, with no ads, no account and nothing to buy",
                     "Your words stay in your browser and are never sent anywhere",
                     "Works with mouse, touch or keyboard, and holds still if your device asks for less motion",
-                    "It understands English best; words in other languages become islands by their sound"
+                    "It understands English best, and a couple of hundred words each of Spanish, French, German, Italian, Portuguese, Dutch, Swedish, Polish, Turkish, Russian, Japanese, Chinese, Korean, Arabic and Hindi; anything else becomes an island by its sound"
                 ]
             }
         ],
