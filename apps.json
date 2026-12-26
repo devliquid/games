@@ -85,10 +85,9 @@
         "files": [
           {
             "label": "Get it on Google Play",
-            "url": "https://play.google.com/apps/testing/com.breaker40.cb"
+            "url": "https://play.google.com/store/apps/details?id=com.breaker40.cb"
           }
-        ],
-        "note": "The Android version is in testing on Google Play for now. Ask to be added as a tester, then open this link on your phone and tap Become a tester."
+        ]
       }
     ],
     "intro": "Breaker 40 CB puts a classic CB radio in your pocket. Pick a channel, hold the big PUSH TO TALK button and talk to everyone else on that channel, on phones and computers alike.",

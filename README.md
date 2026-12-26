@@ -53,9 +53,8 @@ button and any others as small links. Files with an `asset` name pattern are loo
 GitHub Releases (`repo`) when the page opens, so a new release needs no change here; `fallback` is
 used if GitHub can't be reached.
 
-Breaker 40 CB's Android version is in closed testing, so its button opens the tester sign-up link.
-When it's public on Google Play, change the Android `url` in its downloads to
-https://play.google.com/store/apps/details?id=com.breaker40.cb and drop the note.
+Breaker 40 CB's Android version is public on Google Play (since December 2026), so its button opens the Play Store page.
+Android files for it never go on GitHub or this site.
 
 ## Adding something to Created by Claude
 
