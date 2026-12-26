@@ -2421,5 +2421,78 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/mossbar-releases/releases"
     }
+  },
+  {
+    "id": "tandrive",
+    "name": "Tandrive",
+    "tagline": "Share drives and folders between your PCs",
+    "icon": "apps/tandrive/icon.png",
+    "banner": "apps/tandrive/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/tandrive/drives.jpg",
+      "apps/tandrive/share.jpg",
+      "apps/tandrive/add.jpg",
+      "apps/tandrive/number.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/tandrive-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Tandrive-[0-9.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/tandrive-releases/releases/download/v0.1.0/Tandrive-0.1.0-Setup.exe",
+            "note": "install it on each PC; Windows asks for permission when you set it up"
+          }
+        ]
+      }
+    ],
+    "intro": "Two Windows PCs, and the files you need are always on the other one? Pick a drive or a folder on one PC, and it becomes a drive on the other, in every program. Tandrive uses the file sharing that Windows already has and does all the settings for you: no accounts, no passwords, no permissions to work out.",
+    "sections": [
+      {
+        "title": "Pick it, and it is shared",
+        "items": [
+          "Share a whole drive or just one folder",
+          "Choose whether the other PC may change files or only open them",
+          "Stop sharing with one click; your files stay where they are"
+        ]
+      },
+      {
+        "title": "Found by itself",
+        "items": [
+          "The other PC and what it shares show up on their own, or when you click Scan",
+          "Works on home networks and with just a cable between the two PCs",
+          "Works whether Windows calls your network public or private, and never changes that"
+        ]
+      },
+      {
+        "title": "A real drive, in every program",
+        "items": [
+          "Gets its own drive letter and a clear name, such as Photos on LIVING-ROOM",
+          "Comes back after a restart, and works without Tandrive being open",
+          "Works both ways: each PC can share and add"
+        ]
+      },
+      {
+        "title": "Only your own PCs",
+        "items": [
+          "The first time, both PCs show the same number and you say yes on both; after that they know each other",
+          "Only PCs on your own local network can reach the shares, and only the ones you connected can open them",
+          "Removing Tandrive takes back everything it set up"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Tandrive looks for a new version when it opens (you can turn that off), and every update is checked before it is installed.",
+      "This is the first version. The other PC has to be on and awake for its drives to open. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The PCs in these pictures are made up. Tandrive is not made or endorsed by Microsoft."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/tandrive-releases/releases"
+    }
   }
 ]
