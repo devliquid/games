@@ -121,7 +121,7 @@
         "name": "Easy Does It",
         "tagline": "Get the car out without hurting it",
         "added": "2026-12-26",
-        "version": "1.0",
+        "version": "1.1",
         "icon": "apps/easy-does-it/icon.png",
         "banner": "apps/easy-does-it/banner.jpg",
         "wideShots": true,
