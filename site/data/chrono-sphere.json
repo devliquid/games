@@ -1,0 +1,79 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#070b14",
+    "bg2": "#16294a",
+    "surface": "#0f1829",
+    "ink": "#eef4fb",
+    "mute": "#a6b6c9",
+    "accent": "#f5bf3a",
+    "accent2": "#5cc8ff",
+    "onAccent": "#231803",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "site/shots/chrono-sphere/1.jpg",
+      "title": "A shell around the star",
+      "text": "Thousands of years from now, a Dyson sphere drinks in the light of the whole sun."
+    },
+    {
+      "src": "site/shots/chrono-sphere/2.jpg",
+      "title": "Nations rise and fall",
+      "text": "Hundreds of cities, borders that move, and wars that break out while you watch."
+    },
+    {
+      "src": "site/shots/chrono-sphere/3.jpg",
+      "title": "It starts as fire",
+      "text": "Stand on the molten planet, billions of years ago, before the first rain."
+    },
+    {
+      "src": "site/shots/chrono-sphere/4.jpg",
+      "title": "Herds of the ice age",
+      "text": "The Animals button takes you to whatever lives at that moment."
+    },
+    {
+      "src": "site/shots/chrono-sphere/5.jpg",
+      "title": "A city under attack",
+      "text": "Fly down from orbit to an army in the woods below the walls."
+    },
+    {
+      "src": "site/shots/chrono-sphere/6.jpg",
+      "title": "Change history",
+      "text": "Pick a moment and what happens there. Everything after it plays out anew, and you can take it back."
+    },
+    {
+      "src": "site/shots/chrono-sphere/7.jpg",
+      "title": "Throw an asteroid",
+      "text": "You choose where it lands."
+    },
+    {
+      "src": "site/shots/chrono-sphere/8.jpg",
+      "title": "Down in the streets",
+      "text": "The People button brings you to a market, a field or a crossing full of traffic."
+    },
+    {
+      "src": "site/shots/chrono-sphere/9.jpg",
+      "title": "Cities of tomorrow",
+      "text": "Towers fill the valleys once the planet works as one."
+    },
+    {
+      "src": "site/shots/chrono-sphere/10.jpg",
+      "title": "A planet that is one city",
+      "text": "With rings, a rebuilt moon and a wormhole gate next door."
+    },
+    {
+      "src": "site/shots/chrono-sphere/11.jpg",
+      "title": "A harnessed black hole",
+      "text": "Fed in a thin stream, it powers a civilization of galaxies."
+    },
+    {
+      "src": "site/shots/chrono-sphere/12.jpg",
+      "title": "The end of matter",
+      "text": "The planet turns into light, and the way to other realities opens."
+    }
+  ]
+}

@@ -97,6 +97,13 @@
   "landscape": true,
   "demo": true
  },
+ "chrono-sphere": {
+  "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
+  "font": "",
+  "shot": "site/shots/chrono-sphere/3.jpg",
+  "landscape": true,
+  "demo": true
+ },
  "breaker-40-cb": {
   "style": "--bg:#17110c;--bg2:#2a2019;--surface:#22242a;--ink:#f4f5f7;--mute:#a9adb3;--accent:#b8291a;--accent2:#ffb347;--on:#ffffff;--font:\"Segoe UI\", Roboto, Arial, system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",
