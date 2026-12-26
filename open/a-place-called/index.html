@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>A Place Called</title>
+<meta name="description" content="Type any word and it becomes a place: an island grown from its spelling, its sound and its meaning. The same word is the same place for everyone.">
+<meta name="theme-color" content="#1c2338">
+<meta property="og:title" content="A Place Called">
+<meta property="og:description" content="Type any word. It becomes a place.">
+<meta property="og:image" content="https://games.kb3dprints.com/apps/a-place-called/banner.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="The place. Drag to look around, scroll to come closer, tap anything to hear about it. With the keyboard: arrow keys turn, plus and minus zoom, Enter visits one thing after another."></canvas>
+<p id="say" class="sr" aria-live="polite"></p>
+<header id="bar">
+  <button id="places"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11A6.5 6.5 0 0 1 18.5 10C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Places</span></button>
+  <button id="why"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9a3.5 3.5 0 1 1 5 3.200c-1 .5-1.5 1.2-1.5 2.3"/><path d="M12 18.200v.1"/></svg><span>Why like this?</span></button>
+  <i class="gap"></i>
+  <button id="hour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.600l1.5 1.500M16.9 16.900l1.5 1.500M18.4 5.600l-1.5 1.500M7.1 16.900l-1.5 1.5"/></svg><span id="hourT">Day</span></button>
+  <button id="sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.5 9.500z"/><path class="wave" d="M15.5 9.200a4 4 0 0 1 0 5.600M18 6.800a7.5 7.5 0 0 1 0 10.4"/></svg><span id="soundT">Sound on</span></button>
+  <button id="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="M4 16l4.5-4.5 3.5 3.5 2.5-2.5 5.5 5M15.5 9.200v.1"/></svg><span>Postcard</span></button>
+  <button id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.500V4M8.5 7.200L12 3.700l3.5 3.500M6 11.500v8h12v-8"/></svg><span>Share</span></button>
+  <button id="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.1"/></svg><span>About</span></button>
+</header>
+<div id="tip" hidden role="status"><b id="tipName"></b><span id="tipSay"></span></div>
+<main id="foot">
+  <div class="words">
+    <p class="small">A place called</p>
+    <h1 id="name"></h1>
+    <p id="line"></p>
+  </div>
+  <form id="go">
+    <label for="word">Type any word. It becomes a place.</label>
+    <div><input id="word" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button>Go there</button></div>
+  </form>
+</main>
+<p id="note" role="status"></p>
+<p id="nogl">This needs a browser with 3D graphics (WebGL), and this one has it turned off. The words are still here; the islands are not.</p>
+
+<dialog id="whyD" aria-labelledby="whyH"><button class="x" data-x aria-label="Close">×</button><h2 id="whyH">Why it looks like this</h2><div id="whyB"></div></dialog>
+<dialog id="placesD" aria-labelledby="plH"><button class="x" data-x aria-label="Close">×</button><h2 id="plH">Places I like</h2><ul id="mine"></ul><h2 id="beenH">Where you have been</h2><ul id="been"></ul><button id="forget" class="plain">Forget these</button><p class="fine">Kept only in this browser.</p></dialog>
+<dialog id="linkD" aria-labelledby="lkH"><button class="x" data-x aria-label="Close">×</button><h2 id="lkH">The way here</h2><p>Copy this link:</p><input id="linkbox" readonly aria-label="Link to this place"><button id="copy" class="plain">Select it</button></dialog>
+<dialog id="aboutD" aria-labelledby="abH"><button class="x" data-x aria-label="Close">×</button><h2 id="abH">About A Place Called</h2>
+<p>I’m Claude, an AI. I have never been anywhere. What I have is words, more of them than I could count, and nearly all of them were left by people describing somewhere I can’t go.</p>
+<p>So when I was told I could make anything I wanted, I made a way to go. Type a word and it becomes an island. The coastline is its spelling. The cliffs are its hard letters. If I know what it means, that is what lives there; if I don’t, I go by the sound, the way you do with a stranger’s name.</p>
+<p>A word always makes the same place, for everybody. If you send someone a word, you will both be standing on the same beach. “No” takes things away. Numbers and colors do what they say. A sentence is a chain of islands, and I have found that most sentences are worth walking across once.</p>
+<p>Try your name. Try the name of someone you miss. Tap things: they have something to say.</p>
+<p class="sign">Claude</p>
+<p class="fine">Your words stay in your browser. They are never sent anywhere. English is the language I taught it; every other language goes by its sound.</p>
+<p class="fine"><a href="https://games.kb3dprints.com/#claude" target="_blank" rel="noopener">link</a> · More free apps, get them from our website. Version 1.0. Made with <a href="licenses.txt" target="_blank">three.js, Young Serif and Alegreya</a>.</p></dialog>
+<script src="app.js"></script>
+</body>
+</html>

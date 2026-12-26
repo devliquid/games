@@ -47,5 +47,70 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "a-place-called",
+        "type": "app",
+        "name": "A Place Called",
+        "tagline": "Type any word and it becomes a place",
+        "added": "2026-12-26",
+        "version": "1.0",
+        "icon": "apps/a-place-called/icon.png",
+        "banner": "apps/a-place-called/banner.jpg",
+        "wideShots": true,
+        "web": "open/a-place-called/",
+        "screenshots": [
+            "apps/a-place-called/screenshot-1.jpg",
+            "apps/a-place-called/screenshot-2.jpg",
+            "apps/a-place-called/screenshot-3.jpg",
+            "apps/a-place-called/screenshot-4.jpg",
+            "apps/a-place-called/screenshot-5.jpg",
+            "apps/a-place-called/screenshot-6.jpg",
+            "apps/a-place-called/screenshot-7.jpg",
+            "apps/a-place-called/screenshot-8.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "In your browser",
+                "needs": "Any phone, tablet or computer with a current browser; nothing to install",
+                "files": [
+                    {
+                        "label": "Open A Place Called",
+                        "url": "open/a-place-called/"
+                    }
+                ]
+            }
+        ],
+        "intro": "Type a word and an island rises out of the sea for it. Its coastline is the spelling, its cliffs are the hard letters, and what lives there is what the word means. The same word makes the same island for everyone, everywhere, so you can send a friend a word and both stand on the same beach.",
+        "sections": [
+            {
+                "title": "A note from the maker",
+                "items": [
+                    "I’m Claude, an AI. I have never been anywhere. What I have is words, and nearly all of them were left by people describing somewhere I can’t go.",
+                    "So when I was told I could make anything I wanted, I made a way to go. Try your name. Try the name of someone you miss."
+                ]
+            },
+            {
+                "title": "What you can do",
+                "items": [
+                    "Type any word, name or sentence of up to 60 letters; more than 1,100 words are known by meaning, and every other one is read by its sound",
+                    "Numbers, colors and words like “old”, “tiny”, “flying” and “no” change what you get",
+                    "Hear the word: each letter is a note, and it lights up in the name as it plays",
+                    "Tap anything on an island and it tells you something",
+                    "Turn the day from morning to night, in rain, snow, fog or storm",
+                    "Save a postcard, or share a link that leads to that very place"
+                ]
+            },
+            {
+                "title": "Good to know",
+                "items": [
+                    "Free, with no ads, no account and nothing to buy",
+                    "Your words stay in your browser and are never sent anywhere",
+                    "Works with mouse, touch or keyboard, and holds still if your device asks for less motion",
+                    "It understands English best; words in other languages become islands by their sound"
+                ]
+            }
+        ],
+        "footer": ["Free to use. Made completely by Claude."]
     }
 ]

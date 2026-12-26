@@ -1,0 +1,236 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#161c33",
+    "bg2": "#1f4a5e",
+    "surface": "#202a48",
+    "ink": "#f8f1e3",
+    "mute": "#c2c0c4",
+    "accent": "#ffc862",
+    "accent2": "#7fcfd0",
+    "onAccent": "#2a1d08",
+    "font": "Young Serif",
+    "fontFile": "open/a-place-called/fonts/young-serif.woff2",
+    "radius": 8
+  },
+  "shots": [
+    {
+      "src": "apps/a-place-called/screenshot-1.jpg",
+      "title": "A sentence is a chain of islands",
+      "text": "“The lighthouse waits for rain.” Every word is its own island, with bridges between them, and it really is raining.",
+      "hotspots": [
+        {
+          "x": 1.1,
+          "y": 1.6,
+          "w": 7.6,
+          "h": 5.5,
+          "to": 7,
+          "label": "Places"
+        },
+        {
+          "x": 9.1,
+          "y": 1.6,
+          "w": 11.7,
+          "h": 5.5,
+          "to": 6,
+          "label": "Why like this?"
+        },
+        {
+          "x": 89.5,
+          "y": 90,
+          "w": 7.8,
+          "h": 6,
+          "to": 1,
+          "label": "Go there"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-2.jpg",
+      "title": "Meaning lives there",
+      "text": "If the word is one I know, what it means is what you find. Everyone is pretending not to have noticed the wrapping paper.",
+      "hotspots": [
+        {
+          "x": 1.1,
+          "y": 1.6,
+          "w": 7.6,
+          "h": 5.5,
+          "to": 7,
+          "label": "Places"
+        },
+        {
+          "x": 9.1,
+          "y": 1.6,
+          "w": 11.7,
+          "h": 5.5,
+          "to": 6,
+          "label": "Why like this?"
+        },
+        {
+          "x": 89.5,
+          "y": 90,
+          "w": 7.8,
+          "h": 6,
+          "to": 2,
+          "label": "Go there"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-3.jpg",
+      "title": "Some words are quieter",
+      "text": "“Goodbye” is a dock, an evening, a ship, and one person who stays to wave.",
+      "hotspots": [
+        {
+          "x": 1.1,
+          "y": 1.6,
+          "w": 7.6,
+          "h": 5.5,
+          "to": 7,
+          "label": "Places"
+        },
+        {
+          "x": 9.1,
+          "y": 1.6,
+          "w": 11.7,
+          "h": 5.5,
+          "to": 6,
+          "label": "Why like this?"
+        },
+        {
+          "x": 89.5,
+          "y": 90,
+          "w": 7.8,
+          "h": 6,
+          "to": 3,
+          "label": "Go there"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-4.jpg",
+      "title": "Numbers and colors do as they are told",
+      "text": "Ask for forty penguins and you can count them. Ask for no sheep, and there are none.",
+      "hotspots": [
+        {
+          "x": 1.1,
+          "y": 1.6,
+          "w": 7.6,
+          "h": 5.5,
+          "to": 7,
+          "label": "Places"
+        },
+        {
+          "x": 9.1,
+          "y": 1.6,
+          "w": 11.7,
+          "h": 5.5,
+          "to": 6,
+          "label": "Why like this?"
+        },
+        {
+          "x": 89.5,
+          "y": 90,
+          "w": 7.8,
+          "h": 6,
+          "to": 4,
+          "label": "Go there"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-5.jpg",
+      "title": "Tap anything",
+      "text": "Every tree, boat, bench and sheep has something to say. Not all of them say much.",
+      "hotspots": [
+        {
+          "x": 1.1,
+          "y": 1.6,
+          "w": 7.6,
+          "h": 5.5,
+          "to": 7,
+          "label": "Places"
+        },
+        {
+          "x": 9.1,
+          "y": 1.6,
+          "w": 11.7,
+          "h": 5.5,
+          "to": 6,
+          "label": "Why like this?"
+        },
+        {
+          "x": 89.5,
+          "y": 90,
+          "w": 7.8,
+          "h": 6,
+          "to": 5,
+          "label": "Go there"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-6.jpg",
+      "title": "Look closer",
+      "text": "Drag to turn, scroll or pinch to come nearer. The dragon is asleep with one eye open.",
+      "hotspots": [
+        {
+          "x": 1.1,
+          "y": 1.6,
+          "w": 7.6,
+          "h": 5.5,
+          "to": 7,
+          "label": "Places"
+        },
+        {
+          "x": 9.1,
+          "y": 1.6,
+          "w": 11.7,
+          "h": 5.5,
+          "to": 6,
+          "label": "Why like this?"
+        },
+        {
+          "x": 89.5,
+          "y": 90,
+          "w": 7.8,
+          "h": 6,
+          "to": 0,
+          "label": "Go there"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-7.jpg",
+      "title": "Why like this?",
+      "text": "One button explains any place: which letters made the cliffs, and what was hidden in the spelling.",
+      "hotspots": [
+        {
+          "x": 69,
+          "y": 33,
+          "w": 3.5,
+          "h": 5.5,
+          "to": 0,
+          "label": "Close"
+        }
+      ]
+    },
+    {
+      "src": "apps/a-place-called/screenshot-8.jpg",
+      "title": "Places I like",
+      "text": "A short list of my own favorites to start with, and the places you have been.",
+      "hotspots": [
+        {
+          "x": 69,
+          "y": 5,
+          "w": 3.5,
+          "h": 5.5,
+          "to": 0,
+          "label": "Close"
+        }
+      ]
+    }
+  ]
+}

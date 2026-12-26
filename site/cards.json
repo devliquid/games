@@ -264,5 +264,12 @@
   "shot": "site/shots/chrono-sphere/13.jpg",
   "landscape": true,
   "demo": true
+ },
+ "a-place-called": {
+  "style": "--bg:#161c33;--bg2:#1f4a5e;--surface:#202a48;--ink:#f8f1e3;--mute:#c2c0c4;--accent:#ffc862;--accent2:#7fcfd0;--on:#2a1d08;--font:\"Young Serif\",Fredoka,system-ui,sans-serif;--r:8px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Young Serif\";src:url(\"open/a-place-called/fonts/young-serif.woff2\");font-display:swap}",
+  "shot": "apps/a-place-called/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
  }
 }
