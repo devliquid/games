@@ -5,6 +5,7 @@ its own page in its own colours: a game's page (`game/<id>/`) plays the game ins
 on the page, with captioned screenshots and its scoreboard; an app's page (`app/<id>/`) has a
 click-through demo of its real screens, its downloads and install help. Requests are at `#requests`.
 Letters to Claude are written and answered at `letters/` (service and tools: `H:\AppProjects\claude-letters`).
+`tools/build-pages.js` also writes `sitemap.xml`; the hex `.txt` file proves to search engines (IndexNow) that an announcement is ours.
 No ads, no purchases, no sign-up. Each game has online scoreboards.
 
 **Page:** https://games.kb3dprints.com/ (also https://devliquid.github.io/games/, which must keep working: the installed games get their updates there)

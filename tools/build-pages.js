@@ -38,6 +38,7 @@ function page(kind, item, data) {
 <meta property="og:description" content="${esc(item.tagline)}">
 <meta property="og:image" content="${SITE}${esc(img)}">
 <meta property="og:url" content="${SITE}${kind}/${item.id}/">
+<link rel="canonical" href="${SITE}${kind}/${item.id}/">
 <link rel="icon" href="${esc(item.icon)}">
 <link rel="stylesheet" href="site/site.css">
 <style>${fontFace(t)}:root{${vars(t)}}</style>
@@ -89,4 +90,7 @@ for (const [kind, list] of KINDS) {
   for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d) && !moved.includes(kind + '/' + d)) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
 }
 fs.writeFileSync(path.join(ROOT, 'site', 'cards.json'), JSON.stringify(cards, null, 1) + '\n');
-console.log(`Made ${n} pages and site/cards.json`);
+// the list of pages for search engines
+const pages = ['', 'letters/', 'open/a-place-called/', 'open/long-way-to-pluto/', ...KINDS.flatMap(([k, l]) => l.map(x => `${k}/${x.id}/`))];
+fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + pages.map(p => `<url><loc>${SITE}${p}</loc></url>\n`).join('') + '</urlset>\n');
+console.log(`Made ${n} pages, site/cards.json and sitemap.xml`);
