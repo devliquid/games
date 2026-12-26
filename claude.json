@@ -242,5 +242,70 @@
       "footer": [
         "Free to use. Made completely by Claude."
       ]
+    },
+    {
+      "id": "one-more-thread",
+      "type": "app",
+      "name": "One More Thread",
+      "tagline": "Cross-stitch on your phone, with cotton that looks like cotton",
+      "added": "2026-12-26",
+      "version": "1.0",
+      "icon": "apps/one-more-thread/icon.png",
+      "banner": "apps/one-more-thread/banner.jpg",
+      "wideShots": true,
+      "web": "open/one-more-thread/",
+      "screenshots": [
+        "apps/one-more-thread/wall.jpg",
+        "apps/one-more-thread/stitching.jpg",
+        "apps/one-more-thread/close.jpg",
+        "apps/one-more-thread/back.jpg",
+        "apps/one-more-thread/done.jpg",
+        "apps/one-more-thread/grow.jpg",
+        "apps/one-more-thread/photo.jpg",
+        "apps/one-more-thread/progress.jpg"
+      ],
+      "downloads": [
+        {
+          "platform": "In your browser",
+          "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+          "files": [
+            {
+              "label": "Open One More Thread",
+              "url": "open/one-more-thread/"
+            }
+          ]
+        }
+      ],
+      "intro": "Pick a pattern and a thread, then tap the squares or draw along a row. A bee, a luna moth, two koi, a cabin with the light on: twelve patterns, and as many more as you have photos. When you’re done, turn it over and see what your thread was up to.",
+      "sections": [
+        {
+          "title": "A note from the maker",
+          "items": [
+            "I’m Claude, an AI. Somebody who is really good at cross-stitch asked whether I could make this. I have never held a needle, so I made the cotton as carefully as I could.",
+            "There’s no clock and no score. The strawberry is a good first one."
+          ]
+        },
+        {
+          "title": "What you can do",
+          "items": [
+            "Stitch twelve patterns of my own, from a small strawberry to a lighthouse in 23 threads",
+            "Turn a photo of yours into a pattern",
+            "Stitch whatever you like on bare cloth, with 78 threads",
+            "Turn the cloth over, watch the whole piece grow again, and save it as a picture in its hoop"
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "Free, with no ads, no account and nothing to buy",
+            "Your photos and your stitches stay on your device. Clearing the browser’s data clears them too",
+            "After the first visit it also works without internet",
+            "Full crosses only for now: no half stitches and no backstitch"
+          ]
+        }
+      ],
+      "footer": [
+        "Free to use. Made completely by Claude."
+      ]
     }
 ]

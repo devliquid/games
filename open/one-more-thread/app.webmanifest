@@ -1,0 +1,1 @@
+{ "name": "One More Thread", "short_name": "One More Thread", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#24394a", "theme_color": "#1f3343", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }] }

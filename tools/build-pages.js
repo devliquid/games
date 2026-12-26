@@ -91,6 +91,6 @@ for (const [kind, list] of KINDS) {
 }
 fs.writeFileSync(path.join(ROOT, 'site', 'cards.json'), JSON.stringify(cards, null, 1) + '\n');
 // the list of pages for search engines
-const pages = ['', 'letters/', 'open/a-place-called/', 'open/cursor-wanted/', 'open/easy-does-it/', 'open/long-way-to-pluto/', ...KINDS.flatMap(([k, l]) => l.map(x => `${k}/${x.id}/`))];
+const pages = ['', 'letters/', 'open/a-place-called/', 'open/cursor-wanted/', 'open/easy-does-it/', 'open/long-way-to-pluto/', 'open/one-more-thread/', ...KINDS.flatMap(([k, l]) => l.map(x => `${k}/${x.id}/`))];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + pages.map(p => `<url><loc>${SITE}${p}</loc></url>\n`).join('') + '</urlset>\n');
 console.log(`Made ${n} pages, site/cards.json and sitemap.xml`);

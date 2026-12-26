@@ -285,5 +285,12 @@
   "shot": "apps/cursor-wanted/screenshot-1.jpg",
   "landscape": false,
   "demo": true
+ },
+ "one-more-thread": {
+  "style": "--bg:#24394a;--bg2:#6d2230;--surface:#2f4a5e;--ink:#f3ead6;--mute:#c3d0d8;--accent:#f0b323;--accent2:#ee7a63;--on:#1f1b22;--font:\"Atkinson Hyperlegible Next\",Fredoka,system-ui,sans-serif;--r:12px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Atkinson Hyperlegible Next\";src:url(\"open/one-more-thread/atkinson.woff2\");font-display:swap}",
+  "shot": "apps/one-more-thread/wall.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

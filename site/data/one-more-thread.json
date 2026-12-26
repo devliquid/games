@@ -1,0 +1,60 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#24394a",
+    "bg2": "#6d2230",
+    "surface": "#2f4a5e",
+    "ink": "#f3ead6",
+    "mute": "#c3d0d8",
+    "accent": "#f0b323",
+    "accent2": "#ee7a63",
+    "onAccent": "#1f1b22",
+    "font": "Atkinson Hyperlegible Next",
+    "fontFile": "open/one-more-thread/atkinson.woff2",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "apps/one-more-thread/wall.jpg",
+      "title": "The wall",
+      "text": "Twelve patterns, from 419 stitches to 5,369."
+    },
+    {
+      "src": "apps/one-more-thread/stitching.jpg",
+      "title": "Two fish, one thread at a time",
+      "text": "The needle follows your finger, and the cotton follows the needle."
+    },
+    {
+      "src": "apps/one-more-thread/close.jpg",
+      "title": "Up close",
+      "text": "Every stitch is two strands, twisted, and catches the light."
+    },
+    {
+      "src": "apps/one-more-thread/back.jpg",
+      "title": "The back",
+      "text": "It’s drawn from the order you really stitched in. Nobody else needs to see it."
+    },
+    {
+      "src": "apps/one-more-thread/done.jpg",
+      "title": "The last stitch",
+      "text": "It knows how much thread you would have used."
+    },
+    {
+      "src": "apps/one-more-thread/grow.jpg",
+      "title": "Watch it grow",
+      "text": "Every stitch again, in the order you made them."
+    },
+    {
+      "src": "apps/one-more-thread/photo.jpg",
+      "title": "From a photo",
+      "text": "Choose the size and the number of threads. The picture stays on your device."
+    },
+    {
+      "src": "apps/one-more-thread/progress.jpg",
+      "title": "On your lap",
+      "text": "What you’ve started waits where you left it."
+    }
+  ]
+}
