@@ -236,5 +236,12 @@
   "shot": "apps/taskanvil/home.jpg",
   "landscape": false,
   "demo": true
+ },
+ "mossbar": {
+  "style": "--bg:#101a1d;--bg2:#0a1214;--surface:#16262a;--ink:#dfe9e4;--mute:#93aaa7;--accent:#ffbe55;--accent2:#8cc65a;--on:#2b1c00;--font:\"Segoe UI Variable Display\", \"Segoe UI\", \"Ubuntu\", sans-serif;--r:8px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/mossbar/day.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

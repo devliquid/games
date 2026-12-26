@@ -1,0 +1,225 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#101a1d",
+    "bg2": "#0a1214",
+    "surface": "#16262a",
+    "ink": "#dfe9e4",
+    "mute": "#93aaa7",
+    "accent": "#ffbe55",
+    "accent2": "#8cc65a",
+    "onAccent": "#2b1c00",
+    "font": "\"Segoe UI Variable Display\", \"Segoe UI\", \"Ubuntu\", sans-serif",
+    "radius": 8
+  },
+  "shots": [
+    {
+      "src": "apps/mossbar/day.jpg",
+      "title": "Your screen, alive",
+      "text": "The garden grows above your taskbar. Click the small icon to open the Greenhouse. This desktop is made up; the garden is real.",
+      "hotspots": [
+        {
+          "x": 11.4,
+          "y": 96.8,
+          "w": 2.2,
+          "h": 2.8,
+          "to": 1,
+          "label": "Open the Greenhouse"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/garden.jpg",
+      "title": "The Greenhouse",
+      "text": "Everything living in your garden right now. Choose one to turn it around, read its genes, protect it or print it.",
+      "hotspots": [
+        {
+          "x": 1,
+          "y": 13.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 4,
+          "label": "Collection"
+        },
+        {
+          "x": 1,
+          "y": 18.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 2,
+          "label": "Breeding"
+        },
+        {
+          "x": 1,
+          "y": 23.3,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 8,
+          "label": "Settings"
+        },
+        {
+          "x": 73,
+          "y": 50,
+          "w": 11.5,
+          "h": 4.6,
+          "to": 2,
+          "label": "Use for breeding"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/breed.jpg",
+      "title": "Breeding",
+      "text": "Two parents, eight young. Mark the two you like best and breed on, or select for a trait over 12 generations.",
+      "hotspots": [
+        {
+          "x": 1,
+          "y": 8.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 1,
+          "label": "Garden"
+        },
+        {
+          "x": 1,
+          "y": 13.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 4,
+          "label": "Collection"
+        },
+        {
+          "x": 1,
+          "y": 23.3,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 8,
+          "label": "Settings"
+        },
+        {
+          "x": 48.3,
+          "y": 15.5,
+          "w": 8.6,
+          "h": 4.5,
+          "to": 3,
+          "label": "Cross them"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/figures.jpg",
+      "title": "For your 3D printer",
+      "text": "Any specimen becomes a figure with its name on the stand. These are pictures of the STL files, not of prints.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/mossbar/kept.jpg",
+      "title": "Collection",
+      "text": "The ones worth keeping. This flower glows and is golden, giant and variegated.",
+      "hotspots": [
+        {
+          "x": 1,
+          "y": 8.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 1,
+          "label": "Garden"
+        },
+        {
+          "x": 1,
+          "y": 18.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 2,
+          "label": "Breeding"
+        },
+        {
+          "x": 1,
+          "y": 23.3,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 8,
+          "label": "Settings"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/storm.jpg",
+      "title": "A big download",
+      "text": "Rain fills the ponds and waters the soil.",
+      "hotspots": [
+        {
+          "x": 11.4,
+          "y": 96.8,
+          "w": 2.2,
+          "h": 2.8,
+          "to": 1,
+          "label": "Open the Greenhouse"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/night.jpg",
+      "title": "At night",
+      "text": "The moon comes up and fireflies come out.",
+      "hotspots": [
+        {
+          "x": 11.4,
+          "y": 96.8,
+          "w": 2.2,
+          "h": 2.8,
+          "to": 1,
+          "label": "Open the Greenhouse"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/sun.jpg",
+      "title": "Hard work",
+      "text": "A busy processor makes a blazing sun, and everything grows faster.",
+      "hotspots": [
+        {
+          "x": 11.4,
+          "y": 96.8,
+          "w": 2.2,
+          "h": 2.8,
+          "to": 1,
+          "label": "Open the Greenhouse"
+        }
+      ]
+    },
+    {
+      "src": "apps/mossbar/settings.jpg",
+      "title": "Settings",
+      "text": "Where it grows, how large it is, and when it stays quiet.",
+      "hotspots": [
+        {
+          "x": 1,
+          "y": 8.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 1,
+          "label": "Garden"
+        },
+        {
+          "x": 1,
+          "y": 13.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 4,
+          "label": "Collection"
+        },
+        {
+          "x": 1,
+          "y": 18.2,
+          "w": 12.7,
+          "h": 4.8,
+          "to": 2,
+          "label": "Breeding"
+        }
+      ]
+    }
+  ]
+}

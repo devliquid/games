@@ -2328,5 +2328,98 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/taskanvil-releases/releases"
     }
+  },
+  {
+    "id": "mossbar",
+    "name": "Mossbar",
+    "tagline": "A living garden along the bottom of your screen",
+    "icon": "apps/mossbar/icon.png",
+    "banner": "apps/mossbar/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/mossbar/day.jpg",
+      "apps/mossbar/garden.jpg",
+      "apps/mossbar/breed.jpg",
+      "apps/mossbar/figures.jpg",
+      "apps/mossbar/kept.jpg",
+      "apps/mossbar/storm.jpg",
+      "apps/mossbar/night.jpg",
+      "apps/mossbar/sun.jpg",
+      "apps/mossbar/settings.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/mossbar-releases",
+        "needs": "Windows 10 or 11, 64-bit, with an up-to-date graphics driver",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Mossbar-[0-9.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/mossbar-releases/releases/download/v0.1.0/Mossbar-0.1.0-Setup.exe",
+            "note": "run it and follow the steps; it needs no administrator rights"
+          }
+        ]
+      }
+    ],
+    "intro": "Mossbar turns the bottom edge of your screen into a little world that lives from what you do. Let the computer work hard and the sun comes out. Download something and it rains. Type fast and the wind carries seeds past your taskbar.",
+    "sections": [
+      {
+        "title": "It reacts to your computer",
+        "items": [
+          "A busy processor makes the sun stronger, and plants grow faster",
+          "Downloads bring rain that fills the ponds, sometimes with a rainbow after it",
+          "Typing makes wind that blows seeds and petals along",
+          "Day and night follow your clock, with a moon and fireflies",
+          "Plants give way to your mouse, and shy creatures run from it"
+        ]
+      },
+      {
+        "title": "It lives by itself",
+        "items": [
+          "8 kinds of plants, from ferns and mushrooms to trees and cacti",
+          "6 kinds of creatures: snails, beetles, newts, butterflies, frogs and caterpillars",
+          "They grow, eat, breed, lay eggs and grow old",
+          "Every seed and egg gets half its genes from each parent, with a mutation now and then"
+        ]
+      },
+      {
+        "title": "Breed your own",
+        "items": [
+          "Cross any two plants or any two creatures and choose from eight young",
+          "Or say what you want, such as golden, glowing, crystal or giant, and let it breed 12 generations",
+          "Genes can hide and come back later: the gene chart shows what each one carries",
+          "Very rare ones born in your garden go to your collection by themselves",
+          "Copy the code of a specimen and send it to a friend with Mossbar"
+        ]
+      },
+      {
+        "title": "Print the best ones",
+        "items": [
+          "Save any plant or creature as an STL file for a 3D printer",
+          "From 30 to 150 mm, with its name on the stand if you like",
+          "Thin parts are made thick enough to print, and every figure is one closed piece",
+          "Fine leaves and hanging parts need supports"
+        ]
+      },
+      {
+        "title": "Never in the way",
+        "items": [
+          "It steps behind large windows, or stays always in front, or only on the desktop: you choose",
+          "Clicks go through it, except on a plant or creature with only the desktop behind it",
+          "It hides while a game or film fills the screen",
+          "Pause it any time from the icon next to the clock"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Mossbar never sees which keys you press, only that a key was pressed. It goes online only to look for a new version of itself, and every update is checked before it is installed.",
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The garden shows on your main screen. The desktop in these pictures is made up; the garden is drawn by Mossbar."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/mossbar-releases/releases"
+    }
   }
 ]
