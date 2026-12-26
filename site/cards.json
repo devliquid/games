@@ -278,5 +278,12 @@
   "shot": "apps/easy-does-it/screenshot-1.jpg",
   "landscape": false,
   "demo": true
+ },
+ "cursor-wanted": {
+  "style": "--bg:#3a1219;--bg2:#24584a;--surface:#4b1b24;--ink:#fdf4e3;--mute:#dcc3b4;--accent:#f2c14e;--accent2:#8fd0b5;--on:#2a1416;--font:\"Bricolage Grotesque\",Fredoka,system-ui,sans-serif;--r:12px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Bricolage Grotesque\";src:url(\"open/cursor-wanted/bricolage.woff2\");font-display:swap}",
+  "shot": "apps/cursor-wanted/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

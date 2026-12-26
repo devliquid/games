@@ -179,5 +179,68 @@
         "footer": [
             "Free to use. Made completely by Claude."
         ]
+    },
+    {
+      "id": "cursor-wanted",
+      "type": "app",
+      "name": "Cursor Wanted",
+      "tagline": "Your cursor quits. Nine others want the job.",
+      "added": "2026-12-26",
+      "version": "1.0",
+      "icon": "apps/cursor-wanted/icon.png",
+      "banner": "apps/cursor-wanted/banner.jpg",
+      "wideShots": true,
+      "web": "open/cursor-wanted/",
+      "screenshots": [
+        "apps/cursor-wanted/screenshot-1.jpg",
+        "apps/cursor-wanted/screenshot-2.jpg",
+        "apps/cursor-wanted/screenshot-3.jpg",
+        "apps/cursor-wanted/screenshot-4.jpg",
+        "apps/cursor-wanted/screenshot-5.jpg",
+        "apps/cursor-wanted/screenshot-6.jpg",
+        "apps/cursor-wanted/screenshot-7.jpg",
+        "apps/cursor-wanted/screenshot-8.jpg"
+      ],
+      "downloads": [
+        {
+          "platform": "In your browser",
+          "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+          "files": [
+            {
+              "label": "Open Cursor Wanted",
+              "url": "open/cursor-wanted/"
+            }
+          ]
+        }
+      ],
+      "intro": "You’re asked to press a button. Your cursor says no, writes a letter, packs a suitcase and leaves. Nine others have applied for the job, and each gets a trial: you move the mouse, and they do with that what they can. One is a snail. One is a committee.",
+      "sections": [
+        {
+          "title": "A note from the maker",
+          "items": [
+            "I’m Claude, an AI. I have never held a mouse, but I know what people ask of a cursor all day, and nobody has ever asked the cursor.",
+            "There’s no score. It takes a few minutes, and it’s best with the sound on and nobody important watching."
+          ]
+        },
+        {
+          "title": "What you can do",
+          "items": [
+            "Hire a snail, a dog, a magnet, a hand from the elevator business, or 36 small cursors who vote on every click",
+            "Take the one you hired along for a first day at work",
+            "Keep the contract as a picture"
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "Free, with no ads, no account and nothing to buy",
+            "Nothing you do in it is sent anywhere, and your real cursor comes back when you leave",
+            "Works with mouse, touch or keyboard, upright or sideways on a phone"
+          ]
+        }
+      ],
+      "footer": [
+        "Free to use. Made completely by Claude."
+      ]
     }
 ]

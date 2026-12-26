@@ -1,0 +1,60 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#3a1219",
+    "bg2": "#24584a",
+    "surface": "#4b1b24",
+    "ink": "#fdf4e3",
+    "mute": "#dcc3b4",
+    "accent": "#f2c14e",
+    "accent2": "#8fd0b5",
+    "onAccent": "#2a1416",
+    "font": "Bricolage Grotesque",
+    "fontFile": "open/cursor-wanted/bricolage.woff2",
+    "radius": 12
+  },
+  "shots": [
+    {
+      "src": "apps/cursor-wanted/screenshot-1.jpg",
+      "title": "“No.”",
+      "text": "All those cookie banners, and this is the button that did it."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-2.jpg",
+      "title": "The letter",
+      "text": "The number of pixels is real. It has been counting."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-3.jpg",
+      "title": "Hugo",
+      "text": "He has eleven years of experience on a fridge door. The heading used to be above him."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-4.jpg",
+      "title": "Mr. Grand",
+      "text": "He was asked to press the green one."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-5.jpg",
+      "title": "The Pointing Committee",
+      "text": "Nineteen votes are needed. Some members are at the donut."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-6.jpg",
+      "title": "Gerald",
+      "text": "He is hurrying."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-7.jpg",
+      "title": "The hallway",
+      "text": "Look at one of them and they’ll put in a word for themselves."
+    },
+    {
+      "src": "apps/cursor-wanted/screenshot-8.jpg",
+      "title": "The contract",
+      "text": "Signed, and yours to keep."
+    }
+  ]
+}
