@@ -22,8 +22,8 @@
       "hotspots": [
         { "x": 0.7, "y": 23.9, "w": 18.2, "h": 4.8, "to": 1, "label": "RAID" },
         { "x": 0.7, "y": 53.2, "w": 18.2, "h": 4.8, "to": 2, "label": "Partitions" },
-        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" },
-        { "x": 0.7, "y": 78.9, "w": 18.2, "h": 4.8, "to": 5, "label": "Settings" }
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 6, "label": "Analyze" },
+        { "x": 0.7, "y": 78.9, "w": 18.2, "h": 4.8, "to": 7, "label": "Settings" }
       ]
     },
     {
@@ -43,17 +43,44 @@
       "hotspots": [
         { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
         { "x": 0.7, "y": 58.7, "w": 18.2, "h": 4.8, "to": 3, "label": "Copy drives" },
-        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" }
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 6, "label": "Analyze" }
       ]
     },
     {
       "src": "apps/driveforge/screenshot-5.jpg",
       "title": "Copy drives",
-      "text": "Copy a whole disk onto a bigger one, or turn an installer image into a bootable USB stick.",
+      "text": "Copy a whole disk or one partition onto another: for moving to a bigger drive or keeping an exact spare copy.",
       "hotspots": [
-        { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
-        { "x": 0.7, "y": 53.2, "w": 18.2, "h": 4.8, "to": 2, "label": "Partitions" },
-        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" }
+        { "x": 0.7, "y": 12.7, "w": 18.1, "h": 5.2, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 23.7, "w": 18.1, "h": 5.2, "to": 1, "label": "RAID" },
+        { "x": 0.7, "y": 53.0, "w": 18.1, "h": 5.2, "to": 2, "label": "Partitions" },
+        { "x": 0.7, "y": 64.0, "w": 18.1, "h": 5.2, "to": 4, "label": "Bootable USB" },
+        { "x": 0.7, "y": 69.5, "w": 18.1, "h": 5.2, "to": 6, "label": "Analyze" },
+        { "x": 42.9, "y": 53.2, "w": 8.9, "h": 3.5, "to": 4, "label": "their own page" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-7.jpg",
+      "title": "Bootable USB",
+      "text": "Pick an image you have, or download a well-known Linux system straight from its maker, and write it to a USB stick.",
+      "hotspots": [
+        { "x": 0.7, "y": 12.7, "w": 18.1, "h": 5.2, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 23.7, "w": 18.1, "h": 5.2, "to": 1, "label": "RAID" },
+        { "x": 0.7, "y": 53.0, "w": 18.1, "h": 5.2, "to": 2, "label": "Partitions" },
+        { "x": 0.7, "y": 58.5, "w": 18.1, "h": 5.2, "to": 3, "label": "Copy drives" },
+        { "x": 0.7, "y": 69.5, "w": 18.1, "h": 5.2, "to": 6, "label": "Analyze" }
+      ]
+    },
+    {
+      "src": "apps/driveforge/screenshot-8.jpg",
+      "title": "Windows setup choices",
+      "text": "Making a Windows installer? Skip the TPM and hardware checks, set it up without a Microsoft account, and turn telemetry and ads down.",
+      "hotspots": [
+        { "x": 0.7, "y": 12.7, "w": 18.1, "h": 5.2, "to": 0, "label": "Overview" },
+        { "x": 0.7, "y": 23.7, "w": 18.1, "h": 5.2, "to": 1, "label": "RAID" },
+        { "x": 0.7, "y": 53.0, "w": 18.1, "h": 5.2, "to": 2, "label": "Partitions" },
+        { "x": 0.7, "y": 58.5, "w": 18.1, "h": 5.2, "to": 3, "label": "Copy drives" },
+        { "x": 0.7, "y": 69.5, "w": 18.1, "h": 5.2, "to": 6, "label": "Analyze" }
       ]
     },
     {
@@ -63,7 +90,7 @@
       "hotspots": [
         { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
         { "x": 0.7, "y": 58.7, "w": 18.2, "h": 4.8, "to": 3, "label": "Copy drives" },
-        { "x": 0.7, "y": 78.9, "w": 18.2, "h": 4.8, "to": 5, "label": "Settings" }
+        { "x": 0.7, "y": 78.9, "w": 18.2, "h": 4.8, "to": 7, "label": "Settings" }
       ]
     },
     {
@@ -73,7 +100,7 @@
       "hotspots": [
         { "x": 0.7, "y": 13.0, "w": 18.2, "h": 4.8, "to": 0, "label": "Overview" },
         { "x": 0.7, "y": 23.9, "w": 18.2, "h": 4.8, "to": 1, "label": "RAID" },
-        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 4, "label": "Analyze" }
+        { "x": 0.7, "y": 64.1, "w": 18.2, "h": 4.8, "to": 6, "label": "Analyze" }
       ]
     }
   ]

@@ -324,6 +324,8 @@
       "apps/driveforge/screenshot-3.jpg",
       "apps/driveforge/screenshot-4.jpg",
       "apps/driveforge/screenshot-5.jpg",
+      "apps/driveforge/screenshot-7.jpg",
+      "apps/driveforge/screenshot-8.jpg",
       "apps/driveforge/screenshot-6.jpg"
     ],
     "downloads": [
@@ -331,12 +333,12 @@
         "platform": "Windows",
         "repo": "devliquid/driveforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.21",
+        "fallbackVersion": "0.1.22",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^driveforge-windows-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.21/driveforge-windows-x64.exe",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.22/driveforge-windows-x64.exe",
             "note": "open it, then Settings → Install for this user"
           }
         ]
@@ -345,23 +347,23 @@
         "platform": "Linux",
         "repo": "devliquid/driveforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.1.21",
+        "fallbackVersion": "0.1.22",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DriveForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.21/DriveForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.22/DriveForge-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": "Plain program file",
             "asset": "^driveforge-linux-x64$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.21/driveforge-linux-x64"
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.22/driveforge-linux-x64"
           }
         ]
       }
     ],
-    "intro": "DriveForge joins your drives into one big drive without erasing anything: every file stays a plain file on its own disk, so you can unplug a drive and still read it anywhere. It also builds real RAID arrays, keeps an eye on every drive's health, and has handy tools for partitions, copying disks and making bootable USB sticks.",
+    "intro": "DriveForge joins your drives into one big drive without erasing anything: every file stays a plain file on its own disk, so you can unplug a drive and still read it anywhere. It also builds real RAID arrays, keeps an eye on every drive's health, and has handy tools for partitions, copying disks and making bootable USB sticks, with Linux downloads and Windows setup choices built in.",
     "sections": [
       {
         "title": "Pools and RAID",
@@ -389,8 +391,17 @@
           "See every disk and partition at a glance, colour-coded: system drives in red, blank drives in black",
           "Create, format, resize, split and delete partitions; system partitions are locked",
           "Copy a whole disk or partition onto a bigger drive",
-          "Make a bootable USB stick from an ISO or disk image, Windows installers included",
           "A drive speed test with sequential and random reads and writes, a map of what fills a drive, and a duplicate file finder"
+        ]
+      },
+      {
+        "title": "Bootable USB",
+        "items": [
+          "Download Ubuntu, Linux Mint, Debian, Fedora, Arch, Kali, Raspberry Pi OS and more with one click, straight from their makers",
+          "Make a Windows installer that skips the TPM and other hardware checks, needs no Microsoft account and turns telemetry and ads down as far as Windows allows",
+          "On Windows: make a Windows that runs from the drive itself, without installing it",
+          "Live Linux sticks that keep your files and settings (Ubuntu, Linux Mint, Debian, Kali and relatives)",
+          "Format a USB drive, test it for bad spots and faked size, or save a drive or disc as an image"
         ]
       }
     ],
