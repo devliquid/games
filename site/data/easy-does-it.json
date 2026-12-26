@@ -1,0 +1,60 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#1b2026",
+    "bg2": "#0a4a34",
+    "surface": "#262d35",
+    "ink": "#f2f4f1",
+    "mute": "#b9c2c7",
+    "accent": "#ffb81c",
+    "accent2": "#7fc9a4",
+    "onAccent": "#1b1500",
+    "font": "Overpass",
+    "fontFile": "open/easy-does-it/overpass.woff2",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/easy-does-it/screenshot-1.jpg",
+      "title": "In the ditch",
+      "text": "The people are well back, the cones are out, and the car is coming up the bank on its own wheels."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-2.jpg",
+      "title": "Up to the axles",
+      "text": "The mud holds harder than the winch can pull. Running the line out and back doubles it."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-3.jpg",
+      "title": "Over the edge",
+      "text": "The edge gave way. The orange line is the reason this is still a rescue."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-4.jpg",
+      "title": "Look first",
+      "text": "Every call starts here. Each white spot is a place you could hook on, and not all of them are good ideas."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-5.jpg",
+      "title": "Low",
+      "text": "Two boards under the tail, so the ramp doesn’t meet the front of the car first."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-6.jpg",
+      "title": "Strap it down",
+      "text": "Four wheels, four straps. You can drive off with fewer. You’ll hear about it."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-7.jpg",
+      "title": "The report",
+      "text": "What happened, and why."
+    },
+    {
+      "src": "apps/easy-does-it/screenshot-8.jpg",
+      "title": "The calls",
+      "text": "Six to begin with, then no two alike."
+    }
+  ]
+}
