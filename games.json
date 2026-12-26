@@ -224,5 +224,50 @@
                                         ]
                           }
                       ]
+    },
+    {
+        "id": "echoes",
+        "name": "Echoes of the Hard Drive",
+        "tagline": "Your drive is an old place. Walk through it",
+        "description": "Your own drive becomes an ancient ruin, or a neon megastructure, that you explore on foot or flying. Every folder is a tower you can enter, huge files are towering monoliths, and what nobody has touched for five years is covered in moss, dust and cobwebs. Your plasma torch blasts away overgrown arches and cracked pillars, and that really cleans up: they are old temporary files, caches and exact duplicates. It starts in practice mode, where nothing on your drive changes. When you light the torch for real, the game asks first and moves what you blast into a vault, so you can put it back. Only melting the vault down deletes the files for good. System, program and project folders are left alone. This is an early version, so keep a backup of what matters. There is also a made-up practice drive to try everything on. Nothing about your files is sent anywhere. For Windows and Linux; no ads, no purchases.",
+        "version": "0.1.0",
+        "icon": "icons/echoes.svg",
+        "added": "2026-12-25",
+        "scores": false,
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/echoes-releases",
+                "needs": "Windows 10 or 11, 64-bit",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^EchoesOfTheHardDrive-Setup-[0-9.]+\\.exe$",
+                        "fallback": "https://github.com/devliquid/echoes-releases/releases/download/v0.1.0/EchoesOfTheHardDrive-Setup-0.1.0.exe",
+                        "note": "installer: run it and follow the steps, no administrator needed"
+                    },
+                    {
+                        "label": ".zip to unzip and play without installing",
+                        "asset": "^EchoesOfTheHardDrive-[0-9.]+-win-x64\\.zip$",
+                        "fallback": "https://github.com/devliquid/echoes-releases/releases/download/v0.1.0/EchoesOfTheHardDrive-0.1.0-win-x64.zip"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/echoes-releases",
+                "needs": "64-bit Linux with Vulkan or OpenGL 4.5",
+                "fallbackVersion": "0.1.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^EchoesOfTheHardDrive-[0-9.]+-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/echoes-releases/releases/download/v0.1.0/EchoesOfTheHardDrive-0.1.0-x86_64.AppImage",
+                        "note": "AppImage for any distro: make it runnable, then double-click it"
+                    }
+                ]
+            }
+        ]
     }
 ]

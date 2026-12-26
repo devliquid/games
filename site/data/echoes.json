@@ -1,0 +1,69 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#17110c",
+    "bg2": "#4a3320",
+    "surface": "#231a12",
+    "ink": "#f7ecd8",
+    "mute": "#c4b299",
+    "accent": "#f2a94a",
+    "accent2": "#5fe0dc",
+    "onAccent": "#2a1a08",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "site/shots/echoes/1.jpg",
+      "title": "Where do you want to dig?",
+      "text": "Pick a drive, your own folder, or a made-up practice drive where nothing is real."
+    },
+    {
+      "src": "site/shots/echoes/2.jpg",
+      "title": "Folders are towers",
+      "text": "Every folder is a tower with its name on it. Walk up to the door and go in, as deep as your folders go."
+    },
+    {
+      "src": "site/shots/echoes/3.jpg",
+      "title": "The plasma torch",
+      "text": "Old temporary files are overgrown arches and duplicates are cracked pillars. Hold the button to blast them."
+    },
+    {
+      "src": "site/shots/echoes/4.jpg",
+      "title": "Or a neon megastructure",
+      "text": "The same drive in its other look. Switch whenever you like."
+    },
+    {
+      "src": "site/shots/echoes/5.jpg",
+      "title": "Huge files are monoliths",
+      "text": "The bigger the file, the taller the stone. This one hasn't been touched in years, so moss covers it."
+    },
+    {
+      "src": "site/shots/echoes/6.jpg",
+      "title": "A forgotten photo album",
+      "text": "Pictures hang in frames. Here nobody has been since 2009."
+    },
+    {
+      "src": "site/shots/echoes/7.jpg",
+      "title": "Digging by night",
+      "text": "Clearing out the temporary files in the megastructure."
+    },
+    {
+      "src": "site/shots/echoes/8.jpg",
+      "title": "Old giants",
+      "text": "Films nobody has watched for years, overgrown in the dark."
+    },
+    {
+      "src": "site/shots/echoes/9.jpg",
+      "title": "Where to dig",
+      "text": "The map lists what can be cleared away, the biggest first, and takes you there. It also finds your biggest and oldest files."
+    },
+    {
+      "src": "site/shots/echoes/10.jpg",
+      "title": "A door into a folder",
+      "text": "The sign says how much is inside."
+    }
+  ]
+}
