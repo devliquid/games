@@ -186,7 +186,7 @@
       "name": "Cursor Wanted",
       "tagline": "Your cursor quits. Nine others want the job.",
       "added": "2026-12-26",
-      "version": "1.0",
+      "version": "1.0.1",
       "icon": "apps/cursor-wanted/icon.png",
       "banner": "apps/cursor-wanted/banner.jpg",
       "wideShots": true,
