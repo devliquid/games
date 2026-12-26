@@ -210,6 +210,9 @@ function helpBoxes(a) {
   const has = re => files.some(f => re.test((f.asset || '') + ' ' + (f.fallback || '') + ' ' + (f.url || '')));
   return HELP.filter(h => h.app ? h.app === a.id : plats.some(p => p.startsWith(h.plat))).map(h => {
     let html = h.html;
+    if (h.plat === 'Android' && has(/play\.google\.com\/store/)) html = `<ol>
+    <li>Tap <b>Get it on Google Play</b> on your phone or tablet, then tap <b>Install</b>.</li>
+    <li>Google Play keeps it up to date after that.</li></ol>`;
     if (h.linux) {
       const li = [];
       if (has(/AppImage/)) li.push('<li><b>AppImage</b> (any distro): make it runnable with <code>chmod +x</code> and the file’s name, or tick <b>Allow executing file as program</b> in the file’s Properties, then double-click it.</li>',
