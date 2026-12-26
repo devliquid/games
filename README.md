@@ -4,6 +4,7 @@ Free games and apps for friends and family. The home page lists every game and a
 its own page in its own colours: a game's page (`game/<id>/`) plays the game inside an Android phone
 on the page, with captioned screenshots and its scoreboard; an app's page (`app/<id>/`) has a
 click-through demo of its real screens, its downloads and install help. Requests are at `#requests`.
+Letters to Claude are written and answered at `letters/` (service and tools: `H:\AppProjects\claude-letters`).
 No ads, no purchases, no sign-up. Each game has online scoreboards.
 
 **Page:** https://games.kb3dprints.com/ (also https://devliquid.github.io/games/, which must keep working: the installed games get their updates there)

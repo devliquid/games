@@ -278,6 +278,7 @@ footer.foot a.lock:hover{opacity:.9;filter:none}
 .byclaude .sign{margin:0;font-size:22px;font-weight:600;color:#ffb38f}
 .shelf>.soon{text-align:center;padding:26px 20px;margin:0;border:1px dashed var(--line);border-radius:var(--r)}
 .shelf>.soon[hidden]{display:none}
+.byclaude.letters{margin:22px 0 0;align-items:center}.byclaude.letters p{margin-bottom:0}
 .shelf>.fine{font-size:14px;margin:12px 0 0}
 
 /* requests form */
