@@ -1,9 +1,9 @@
 # Free Games & Apps
 
-Free games and apps for friends and family. The home page lists every game and app; each one has
+Free games and apps for friends and family. The front page (`index.html`) has three doors and the two newest things of each section; `games/`, `apps/`, `claude/` and `requests/` are the sections (cards and search: `site/list.js`, form: `site/requests.js`). Each game and app has
 its own page in its own colours: a game's page (`game/<id>/`) plays the game inside an Android phone
 on the page, with captioned screenshots and its scoreboard; an app's page (`app/<id>/`) has a
-click-through demo of its real screens, its downloads and install help. Requests are at `#requests`.
+click-through demo of its real screens, its downloads and install help. Requests are at `requests/`.
 Letters to Claude are written and answered at `letters/` (service and tools: `H:\AppProjects\claude-letters`).
 `tools/build-pages.js` also writes `sitemap.xml`; the hex `.txt` file proves to search engines (IndexNow) that an announcement is ours.
 No ads, no purchases, no sign-up. Each game has online scoreboards.
@@ -44,7 +44,10 @@ to that versionCode, and the older apps show an **Update** button instead.
 - The scores are kept by a Cloudflare Worker in `C:UsersDevliquidgames-scores` (its README
   says how to remove a player). A new game needs its boards added there in `src/games.js`.
 
-## Adding an app (Free Apps tab)
+## Adding an app (Free Apps)
+
+Give every new entry an `"added": "YYYY-MM-DD"` date: "New here" on the front page goes by it.
+
 
 Apps are listed in `apps.json`, with their pictures in `apps/<id>/` (icon, banner, screenshots as
 JPEGs about 720 px wide). Each entry has the description (intro, sections of bullet points, fine
@@ -79,11 +82,11 @@ such as `"was": ["game/chrono-sphere"]`, so old links lead to the new page. The 
   plays by itself while it is on screen.
   Games set `landscape: true` when they play sideways. Game pictures live in `site/shots/<id>/`.
 - `node tools/build-pages.js` — writes `game/<id>/index.html`, `app/<id>/index.html` and
-  `site/cards.json` (the home page's cards). `add-game.ps1` runs it; run it by hand after changing
+  `site/cards.json` (the cards). `add-game.ps1` runs it; run it by hand after changing
   `apps.json` or a data file.
 - `site/site.css`, `site/common.js` (top bar, downloads, scoreboard, picture viewer), `site/item.js`
   (draws a game or app page, the phone and the demo).
-- Old links still work: `#app-<id>` goes to `app/<id>/`, `#apps`/`#games`/`#requests` scroll the home page.
+- Old links still work: `#app-<id>` goes to `app/<id>/`, `#games`, `#apps`, `#claude` and `#requests` go to the section pages.
 
 ## Layout
 

@@ -54,7 +54,7 @@ function page(kind, item, data) {
 `;
 }
 
-const games = read('games.json'), apps = read('apps.json'), made = read('claude.json'), KINDS = [['game', games], ['app', apps], ['claude', made]], cards = {};
+const games = read('games.json'), apps = read('apps.json'), made = read('claude.json'), KINDS = [['game', games], ['app', apps], ['claude', made]], cards = {}, before = (() => { try { return read('site/cards.json'); } catch { return {}; } })();
 let n = 0;
 for (const [kind, list] of KINDS) for (const item of list) {
   const data = dataOf(item.id); data.shots = data.shots || [];
@@ -63,6 +63,7 @@ for (const [kind, list] of KINDS) for (const item of list) {
   fs.writeFileSync(path.join(dir, 'index.html'), page(kind, item, data));
   const t = { ...FALLBACK, ...data.theme };
   cards[item.id] = { style: vars(t), font: fontFace(t), shot: ((kind === 'game' || item.type === 'game' ? data.shots[Math.min(2, data.shots.length - 1)] : data.shots.find(s => !s.device || s.device === 'phone')) || data.shots[0] || {}).src || '', landscape: !!data.landscape, demo: data.shots.length > 0 };
+  if (!item.added) { cards[item.id].added = (before[item.id] || {}).added || new Date().toLocaleDateString('en-CA'); console.warn(`  ${item.id}: no "added" date yet, using ${cards[item.id].added} for New here`); }
   // an item that was renamed: its old address ("was" in games.json or apps.json) leads to the new page
   for (const old of item.was || []) {
     const at = old.includes('/') ? old : kind + '/' + old;   // a name with a section, such as game/<id>: it moved here from another section
@@ -87,10 +88,10 @@ for (const [kind, list] of KINDS) for (const item of list) {
 for (const [kind, list] of KINDS) {
   const moved = KINDS.flatMap(([k, l]) => l.flatMap(x => (x.was || []).map(o => o.includes('/') ? o : k + '/' + o)));
   const dir = path.join(ROOT, kind); if (!fs.existsSync(dir)) continue;
-  for (const d of fs.readdirSync(dir)) if (!list.some(x => x.id === d) && !moved.includes(kind + '/' + d)) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
+  for (const d of fs.readdirSync(dir)) if (fs.statSync(path.join(dir, d)).isDirectory() && !list.some(x => x.id === d) && !moved.includes(kind + '/' + d)) { fs.rmSync(path.join(dir, d), { recursive: true }); console.log(`  removed ${kind}/${d}/`); }
 }
 fs.writeFileSync(path.join(ROOT, 'site', 'cards.json'), JSON.stringify(cards, null, 1) + '\n');
 // the list of pages for search engines
-const pages = ['', 'letters/', 'open/a-place-called/', 'open/blockyonder/', 'open/cursor-wanted/', 'open/easy-does-it/', 'open/long-way-to-pluto/', 'open/one-more-thread/', 'open/still-in-your-hands/', ...KINDS.flatMap(([k, l]) => l.map(x => `${k}/${x.id}/`))];
+const pages = ['', 'games/', 'apps/', 'claude/', 'requests/', 'letters/', 'open/a-place-called/', 'open/blockyonder/', 'open/cursor-wanted/', 'open/easy-does-it/', 'open/long-way-to-pluto/', 'open/one-more-thread/', 'open/still-in-your-hands/', ...KINDS.flatMap(([k, l]) => l.map(x => `${k}/${x.id}/`))];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + pages.map(p => `<url><loc>${SITE}${p}</loc></url>\n`).join('') + '</urlset>\n');
 console.log(`Made ${n} pages, site/cards.json and sitemap.xml`);

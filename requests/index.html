@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>Requests</title>
+<meta name="description" content="Suggest a game or an app. Every idea gets read, and the ones that get made are free for everyone.">
+<meta name="theme-color" content="#0f1220">
+<meta property="og:title" content="Requests">
+<meta property="og:description" content="Suggest a game or an app. Every idea gets read, and the ones that get made are free for everyone.">
+<link rel="canonical" href="https://games.kb3dprints.com/requests/">
+<link rel="icon" href="icons/sweet-cascade.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<div id="top"></div>
+<main class="wrap">
+  <section class="home-hero small">
+    <h1><span>Requests</span></h1>
+    <p>Is there a game you’d love to play, or an app that would make life easier? Tell me about it. Every idea gets read, and the ones that get made turn up on this site, free.</p>
+  </section>
+  <noscript>Turn on JavaScript to send a request.</noscript>
+  <section class="block" id="requests">
+    <form id="req-form" class="req-form" novalidate>
+      <fieldset class="kind"><legend>What is it?</legend>
+        <label><input type="radio" name="kind" value="game" checked> 🎮 A game</label>
+        <label><input type="radio" name="kind" value="app"> 📻 An app</label>
+      </fieldset>
+      <label>Give it a name or a short title<input id="req-title" maxlength="80" placeholder="For example: a slot-car racing game" autocomplete="off"></label>
+      <label>What should it do?<textarea id="req-details" maxlength="2000" rows="6" placeholder="How it works, what you’d like in it, who it’s for. Any detail helps."></textarea><small class="req-count" id="req-count">0 / 2000</small></label>
+      <fieldset class="dev"><legend>Where would you use it? <small>(tick any)</small></legend>
+        <label><input type="checkbox" value="Android"> Android phone or tablet</label>
+        <label><input type="checkbox" value="Windows"> Windows PC</label>
+        <label><input type="checkbox" value="Linux"> Linux</label>
+        <label><input type="checkbox" value="Browser"> In the web browser</label>
+        <label><input type="checkbox" value="Not sure"> Not sure</label>
+      </fieldset>
+      <div class="req-pics" id="req-pics">
+        <b>Pictures <small>(optional, up to 4)</small></b>
+        <div class="req-thumbs" id="req-thumbs"></div>
+        <button class="btn ghost" id="req-add" type="button">🖼️ Add screenshots or pictures</button>
+        <input id="req-files" type="file" accept="image/*" multiple hidden>
+        <small>You can also paste a screenshot with Ctrl+V, or drop picture files here.</small>
+        <p class="req-msg" id="req-picmsg" role="status"></p>
+      </div>
+      <label>Your name <small>(optional, so I know who asked)</small><input id="req-name" maxlength="40" autocomplete="given-name"></label>
+      <label class="hp" aria-hidden="true">Website<input id="req-website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" id="req-send">Send my idea</button>
+      <p class="req-msg" id="req-msg" role="status"></p>
+      <p class="req-fine">Requests go privately to the maker; nobody else sees them, and nothing is published. Please leave out web links and anything private, in the pictures too. No account, no email address, no tracking.</p>
+    </form>
+    <div class="req-thanks" id="req-thanks" hidden>
+      <h2>Thank you! 💡</h2>
+      <p>Your idea is on its way. If it gets made, it will show up on this site.</p>
+      <button class="btn ghost" id="req-again" type="button">Send another idea</button>
+    </div>
+  </section>
+</main>
+<script src="site/common.js"></script>
+<script src="site/requests.js"></script>
+</body>
+</html>

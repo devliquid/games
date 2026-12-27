@@ -152,7 +152,7 @@ function wireGame(g, data) {
     frame = view.querySelector('iframe');
     frame.addEventListener('load', () => {
       try {   // the game's "Play a different game" button: come back here instead of opening the site inside the phone
-        const w = frame.contentWindow; if (w.HUB) w.HUB.home = () => { location.href = ROOT; };
+        const w = frame.contentWindow; if (w.HUB) w.HUB.home = () => { location.href = ROOT + 'games/'; };
       } catch (e) {}
       frame.focus();
     });

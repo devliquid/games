@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://games.kb3dprints.com/</loc></url>
+<url><loc>https://games.kb3dprints.com/games/</loc></url>
+<url><loc>https://games.kb3dprints.com/apps/</loc></url>
+<url><loc>https://games.kb3dprints.com/claude/</loc></url>
+<url><loc>https://games.kb3dprints.com/requests/</loc></url>
 <url><loc>https://games.kb3dprints.com/letters/</loc></url>
 <url><loc>https://games.kb3dprints.com/open/a-place-called/</loc></url>
 <url><loc>https://games.kb3dprints.com/open/blockyonder/</loc></url>

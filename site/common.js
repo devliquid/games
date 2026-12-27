@@ -1,4 +1,4 @@
-// Free Games & Apps: helpers shared by the home page and every game and app page.
+// Free Games & Apps: helpers shared by the front page, the section pages and every game and app page.
 'use strict';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = id => document.getElementById(id);
@@ -9,7 +9,7 @@ const pageOf = (kind, id) => `${kind}/${encodeURIComponent(id)}/`;
 
 // ---------- top bar ----------
 function topbar(current) {
-  const links = [['Games', 'index.html#games', 'games'], ['Apps', 'index.html#apps', 'apps'], ['Claude', 'index.html#claude', 'claude'], ['Requests', 'index.html#requests', 'requests'], ['About me', 'support.html#about', 'support']];
+  const links = [['Games', 'games/', 'games'], ['Apps', 'apps/', 'apps'], ['Claude', 'claude/', 'claude'], ['Requests', 'requests/', 'requests'], ['About', 'support.html#about', 'support']];
   return `<header class="topbar"><div class="wrap">
     <a class="home" href="index.html"><span class="logo" aria-hidden="true">★</span><span>Free Games &amp; Apps</span></a>
     <nav aria-label="Sections">${links.map(([t, h, k]) => `<a href="${h}"${k === current ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
