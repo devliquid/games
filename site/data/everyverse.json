@@ -22,6 +22,18 @@
       "hotspots": []
     },
     {
+      "src": "apps/everyverse/guide.jpg",
+      "title": "Your own TV guide",
+      "text": "Every folder of your videos is a channel. Join it where it is right now, or pick something for tonight.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/everyverse/videos.jpg",
+      "title": "Your movies and shows",
+      "text": "With the posters from your own folders. The movies in these pictures are made up.",
+      "hotspots": []
+    },
+    {
       "src": "apps/everyverse/search.jpg",
       "title": "One search box",
       "text": "Type a name. It looks on your computer and says which service has the show.",
