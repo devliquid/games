@@ -1,0 +1,55 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#1b3440",
+    "bg2": "#101c25",
+    "surface": "#24424f",
+    "ink": "#eef5f6",
+    "mute": "#a9bfc7",
+    "accent": "#ffc557",
+    "accent2": "#7fb3c4",
+    "onAccent": "#1a1a12",
+    "font": "\"Ubuntu\", \"Segoe UI\", system-ui, sans-serif",
+    "radius": 6
+  },
+  "shots": [
+    {
+      "src": "apps/paneless/program.jpg",
+      "title": "A Windows program on Linux",
+      "text": "Notepad++ with a file from the Linux Documents folder. It is a normal window among your others.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/paneless/install.jpg",
+      "title": "Install like on Windows",
+      "text": "Double-click an .exe or .msi and follow its own steps.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/paneless/programs.jpg",
+      "title": "Your Windows programs",
+      "text": "They are here and in your Linux menu.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/paneless/menu.jpg",
+      "title": "Right-click for more",
+      "text": "Open it, remove it, or move it to the hidden Windows if it doesn't work well without.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/paneless/windows.jpg",
+      "title": "Windows only if needed",
+      "text": "Set up the hidden Windows with Microsoft's 90-day trial or your own copy.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/paneless/folders.jpg",
+      "title": "You choose the folders",
+      "text": "Windows programs see only the folders you share.",
+      "hotspots": []
+    }
+  ]
+}
