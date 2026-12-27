@@ -2523,12 +2523,12 @@
         "platform": "Windows",
         "repo": "devliquid/everyverse-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.1.1",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Everyverse-[0-9.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.1.0/Everyverse-0.1.0-Setup.exe",
+            "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.1.1/Everyverse-0.1.1-Setup.exe",
             "note": "run it and follow the steps; it needs no administrator rights"
           }
         ]
@@ -2537,12 +2537,12 @@
         "platform": "Linux",
         "repo": "devliquid/everyverse-releases",
         "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.1.1",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Everyverse-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.1.0/Everyverse-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.1.1/Everyverse-x86_64.AppImage",
             "note": "AppImage, updates itself"
           }
         ]
