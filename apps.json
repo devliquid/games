@@ -2664,5 +2664,83 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/paneless-releases/releases"
     }
+  },
+  {
+    "id": "voice-to-voxel",
+    "name": "Voice to Voxel",
+    "tagline": "Say a scene, watch it build itself",
+    "icon": "apps/voice-to-voxel/icon.png",
+    "banner": "apps/voice-to-voxel/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/voice-to-voxel/building.jpg",
+      "apps/voice-to-voxel/night.jpg",
+      "apps/voice-to-voxel/castle.jpg",
+      "apps/voice-to-voxel/farm.jpg",
+      "apps/voice-to-voxel/moon.jpg",
+      "apps/voice-to-voxel/canyon.jpg",
+      "apps/voice-to-voxel/island.jpg",
+      "apps/voice-to-voxel/export.jpg",
+      "apps/voice-to-voxel/shelf.jpg",
+      "apps/voice-to-voxel/help.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/voice-to-voxel-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.1",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Voice-to-Voxel-Setup-.*\\.exe$",
+            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.1.1/Voice-to-Voxel-Setup-0.1.1.exe",
+            "note": "the speech model comes with it"
+          }
+        ]
+      }
+    ],
+    "intro": "Say “a cozy log cabin on a snowy cliff with a glowing campfire and pine trees”, and tiny blocks rain from the sky and build it. Then use it in a game or print it in 3D.",
+    "sections": [
+      {
+        "title": "Talk or type",
+        "items": [
+          "Press the microphone and talk, hold the space bar, or just type",
+          "About 110 things and 15 kinds of landscape, from castles and dragons to a rocket on the moon",
+          "It tells you which words it doesn't know"
+        ]
+      },
+      {
+        "title": "Change it with your voice",
+        "items": [
+          "“Add a dragon behind the castle”, “paint the roof blue”, “more trees”",
+          "“Make it night”, “let it snow”, “show the northern lights”",
+          "“Zoom in on the campfire”, “look from above”, “spin around”",
+          "Or use the buttons and the mouse"
+        ]
+      },
+      {
+        "title": "For games",
+        "items": [
+          "GLB and FBX for Unity, Unreal, Godot and Blender",
+          "Every thing is its own named part, and you choose how big a block is"
+        ]
+      },
+      {
+        "title": "For 3D printers",
+        "items": [
+          "3MF in 1 to 16 filament colors, or STL in one piece",
+          "Choose the width of the print, with or without the wooden plinth"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Your voice is turned into words on your own computer, without internet, and nothing you say is recorded.",
+      "This is the first version. It understands English only, and it will mishear you now and then. The files were checked in Blender and OrcaSlicer; Unity, Unreal and Godot are not tried yet. The installer is not signed, so Windows may show a notice the first time."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/voice-to-voxel-releases/releases"
+    }
   }
 ]

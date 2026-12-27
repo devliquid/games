@@ -272,6 +272,13 @@
   "landscape": false,
   "demo": true
  },
+ "voice-to-voxel": {
+  "style": "--bg:#1b1930;--bg2:#121023;--surface:#262344;--ink:#f4f2ff;--mute:#b9bbd8;--accent:#ffc93c;--accent2:#ff6b5e;--on:#2b1d02;--font:\"Outfit\", \"Segoe UI\", \"Ubuntu\", sans-serif;--r:4px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/voice-to-voxel/building.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

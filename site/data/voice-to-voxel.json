@@ -1,0 +1,271 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#1b1930",
+    "bg2": "#121023",
+    "surface": "#262344",
+    "ink": "#f4f2ff",
+    "mute": "#b9bbd8",
+    "accent": "#ffc93c",
+    "accent2": "#ff6b5e",
+    "onAccent": "#2b1d02",
+    "font": "\"Outfit\", \"Segoe UI\", \"Ubuntu\", sans-serif",
+    "radius": 4
+  },
+  "shots": [
+    {
+      "src": "apps/voice-to-voxel/building.jpg",
+      "title": "Blocks rain down",
+      "text": "One sentence, and the cabin, the campfire and the trees fall into place.",
+      "hotspots": [
+        {
+          "x": 84.9,
+          "y": 48.7,
+          "w": 12.9,
+          "h": 4.3,
+          "to": 1,
+          "label": "Northern lights"
+        },
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/night.jpg",
+      "title": "Keep talking",
+      "text": "“Make it night. Show the northern lights. Add a dragon behind the cabin.”",
+      "hotspots": [
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/castle.jpg",
+      "title": "A castle at sunset",
+      "text": "With a river, a dragon and a flag in the wind.",
+      "hotspots": [
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/farm.jpg",
+      "title": "A morning on the farm",
+      "text": "Things that belong together come along, such as hay bales and a fence.",
+      "hotspots": [
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/moon.jpg",
+      "title": "A rocket on the moon",
+      "text": "With a robot and a ringed planet.",
+      "hotspots": [
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/canyon.jpg",
+      "title": "Over the canyon",
+      "text": "The river runs through it and the balloon sways.",
+      "hotspots": [
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/island.jpg",
+      "title": "The lighthouse",
+      "text": "Its light turns when it gets dark.",
+      "hotspots": [
+        {
+          "x": 85,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 7,
+          "label": "Export"
+        },
+        {
+          "x": 76.6,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 8,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.4,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 9,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/export.jpg",
+      "title": "Take it with you",
+      "text": "GLB and FBX for games, 3MF and STL for 3D printing. Here a print in four colors.",
+      "hotspots": [
+        {
+          "x": 65.6,
+          "y": 18.9,
+          "w": 2.5,
+          "h": 4.6,
+          "to": 1,
+          "label": "Close"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/shelf.jpg",
+      "title": "Your dioramas",
+      "text": "Saved ones wait here with their picture.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/voice-to-voxel/help.jpg",
+      "title": "What you can say",
+      "text": "Press a sentence to try it.",
+      "hotspots": []
+    }
+  ]
+}
