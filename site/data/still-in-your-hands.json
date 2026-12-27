@@ -1,0 +1,60 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0d0a0c",
+    "bg2": "#4a1420",
+    "surface": "#1d181a",
+    "ink": "#f3ecdd",
+    "mute": "#b9ac98",
+    "accent": "#e2b45c",
+    "accent2": "#6fc3ff",
+    "onAccent": "#1c1512",
+    "font": "Figtree",
+    "fontFile": "open/still-in-your-hands/figtree.woff2",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/still-in-your-hands/piano.jpg",
+      "title": "The piano",
+      "text": "The lacquer shows the room, and later the notes."
+    },
+    {
+      "src": "apps/still-in-your-hands/learn.jpg",
+      "title": "It waits",
+      "text": "The notes come down as light. Nothing happens until you press the right key."
+    },
+    {
+      "src": "apps/still-in-your-hands/heart.jpg",
+      "title": "Without the lights",
+      "text": "You may know more than you think."
+    },
+    {
+      "src": "apps/still-in-your-hands/listen.jpg",
+      "title": "Listen first",
+      "text": "Every piece plays itself, as slowly as you like."
+    },
+    {
+      "src": "apps/still-in-your-hands/free.jpg",
+      "title": "Just play",
+      "text": "What you play goes up. The piano remembers it."
+    },
+    {
+      "src": "apps/still-in-your-hands/yours.jpg",
+      "title": "Yours",
+      "text": "Name what you found, and learn it like any other piece."
+    },
+    {
+      "src": "apps/still-in-your-hands/both.jpg",
+      "title": "Both hands",
+      "text": "Orange is the right hand, blue is the left."
+    },
+    {
+      "src": "apps/still-in-your-hands/pieces.jpg",
+      "title": "Twelve old pieces",
+      "text": "A gold dot is a part you know by heart."
+    }
+  ]
+}

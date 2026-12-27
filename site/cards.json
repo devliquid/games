@@ -292,5 +292,12 @@
   "shot": "apps/one-more-thread/wall.jpg",
   "landscape": false,
   "demo": true
+ },
+ "still-in-your-hands": {
+  "style": "--bg:#0d0a0c;--bg2:#4a1420;--surface:#1d181a;--ink:#f3ecdd;--mute:#b9ac98;--accent:#e2b45c;--accent2:#6fc3ff;--on:#1c1512;--font:\"Figtree\",Fredoka,system-ui,sans-serif;--r:10px;color-scheme:dark",
+  "font": "@font-face{font-family:\"Figtree\";src:url(\"open/still-in-your-hands/figtree.woff2\");font-display:swap}",
+  "shot": "apps/still-in-your-hands/piano.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

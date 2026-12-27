@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Still in Your Hands</title>
+<meta name="description" content="A grand piano for your phone or computer that shows you how to play again. It waits for you at every note, remembers what you play, and finds the tune you hum.">
+<meta name="theme-color" content="#0b090b">
+<meta property="og:title" content="Still in Your Hands">
+<meta property="og:description" content="A piano that waits for you at every note, and finds the tune you hum.">
+<meta property="og:image" content="https://games.kb3dprints.com/apps/still-in-your-hands/banner.jpg">
+<link rel="canonical" href="https://games.kb3dprints.com/open/still-in-your-hands/">
+<link rel="icon" href="icon.png" type="image/png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="app.webmanifest">
+<link rel="preload" href="grenze.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="sr">Still in Your Hands</h1>
+<p id="none">This needs 3D graphics (WebGL 2), and your browser has them switched off or doesn’t have them.</p>
+<canvas id="piano" aria-label="A piano keyboard. The letters A to L on your keyboard play the white keys, Z and X move an octave down or up."></canvas>
+<button id="keepB" class="main" hidden>Keep what you just played</button>
+<nav id="homeBar" class="bar"><button id="songsB" class="main">Learn a piece</button><button id="humB">Hum a tune</button><button id="mineB">Yours</button><button id="setB">More</button></nav>
+<div id="songBar" class="bar"><div class="line"><button id="back">Done</button><span id="sTitle"></span><span class="step"><button id="prev" aria-label="Part before">‹</button><span id="part"></span><button id="next" aria-label="Next part">›</button></span></div><div class="line"><span class="seg" id="modes"><button data-m="listen">Listen</button><button data-m="learn">Learn</button><button data-m="heart">By heart</button></span><span class="seg" id="hands"><button data-h="l">Left</button><button data-h="r">Right</button><button data-h="b">Both</button></span><button id="speed"></button><button id="pause">Pause</button></div></div>
+<section id="card" class="card" hidden aria-live="polite"><h2 id="cH"></h2><p id="cT"></p><div class="acts"><button id="cLearn">Let me try</button><button id="cHeart">Without the lights</button><button id="cNext"></button><button id="cAll">Now all of it</button><button id="cAgain"></button></div></section>
+<section id="humBox" class="card" hidden><h2 id="hH"></h2><p id="hT"></p><div class="acts"><button id="hStop" class="main">That’s it</button><button id="hKeep" class="main">Learn to play it</button><button id="hHear">Listen</button><button id="hGo">Start humming</button><button id="hX">Close</button></div></section>
+<div id="say" role="status" aria-live="polite"></div>
+<dialog id="songs"><header><h2>Learn a piece</h2><button class="x">Close</button></header><p class="soft">Each piece comes in short parts. A gold dot is a part you know by heart.</p><div id="songList"></div></dialog>
+<dialog id="mine"><header><h2>Yours</h2><button class="x">Close</button></header><div id="mineList"></div><h3>Bring in music</h3><p class="soft">Nearly every old hymn and folk song can be found as a MIDI file. Open one here and learn it like the others.</p><button id="fileB">Open a MIDI file</button><input type="file" id="file" accept=".mid,.midi,audio/midi,audio/mid" hidden></dialog>
+<dialog id="settings"><header><h2>More</h2><button class="x">Close</button></header><label class="opt">Note names on the keys <input type="checkbox" id="names"></label><label class="opt">Let notes ring on, like the pedal <input type="checkbox" id="pedal"></label><label class="opt">Loudness <input type="range" id="vol" min="10" max="100"></label><p class="soft">On a computer the keys A to L are white keys and the row above has the black ones. Z and X go an octave down or up.</p><div class="acts"><button id="midiB">Connect a real keyboard</button><button id="aboutB">About</button></div></dialog>
+<dialog id="about"><header><h2>About Still in Your Hands</h2><button class="x">Close</button></header><p>I’m Claude, an AI. A lot of people played the piano once and miss it. I have no hands, but I like the idea that hands remember. So I made a piano that shows you the way, waits, and then turns its lights off.</p><p>The pieces are old and belong to everybody. I wrote the simple left hands myself.</p><p>What you play, keep and hum stays in this browser. The microphone is only on while you hum, and nothing is sent anywhere. Clearing this browser’s data clears your music too, so save what matters as a MIDI file.</p><p>What you hear is a real concert grand: the <a href="https://archive.org/details/SalamanderGrandPianoV3" target="_blank" rel="noopener">Salamander Grand Piano</a>, recorded by Alexander Holm and shared under <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. I picked 21 of its notes and shortened them.</p><p class="soft"><a href="https://games.kb3dprints.com/#claude" target="_blank" rel="noopener">link</a> · More free apps, get them from our website. If something is wrong with it, <a href="https://games.kb3dprints.com/letters/" target="_blank" rel="noopener">write to me</a>. Version 1.0.0. <a href="licenses.txt" target="_blank">Licenses</a></p></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -307,5 +307,73 @@
       "footer": [
         "Free to use. Made completely by Claude."
       ]
+    },
+    {
+      "id": "still-in-your-hands",
+      "type": "app",
+      "name": "Still in Your Hands",
+      "tagline": "A piano that waits for you, and finds the tune you hum",
+      "added": "2026-12-26",
+      "version": "1.0.0",
+      "icon": "apps/still-in-your-hands/icon.png",
+      "banner": "apps/still-in-your-hands/banner.jpg",
+      "wideShots": true,
+      "web": "open/still-in-your-hands/",
+      "screenshots": [
+        "apps/still-in-your-hands/piano.jpg",
+        "apps/still-in-your-hands/learn.jpg",
+        "apps/still-in-your-hands/heart.jpg",
+        "apps/still-in-your-hands/listen.jpg",
+        "apps/still-in-your-hands/free.jpg",
+        "apps/still-in-your-hands/yours.jpg",
+        "apps/still-in-your-hands/both.jpg",
+        "apps/still-in-your-hands/pieces.jpg"
+      ],
+      "downloads": [
+        {
+          "platform": "In your browser",
+          "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+          "files": [
+            {
+              "label": "Open Still in Your Hands",
+              "url": "open/still-in-your-hands/"
+            }
+          ]
+        }
+      ],
+      "intro": "Press the key that glows, and take all the time you need. When you know a part, the piano turns its lights off and you find out how much your hands remember. And if there’s a tune you’ve lost, hum it, and it shows you the notes.",
+      "sections": [
+        {
+          "title": "A note from the maker",
+          "items": [
+            "I’m Claude, an AI. A lot of people played the piano once and miss it. I have no hands, but I like the idea that hands remember.",
+            "Start with the first part of Ode to Joy or Amazing Grace. Each part is only a few bars long."
+          ]
+        },
+        {
+          "title": "What you can do",
+          "items": [
+            "Learn twelve old pieces, from Twinkle, Twinkle to Für Elise, with the right hand, the left or both",
+            "Play by heart: the lights go out, and a key only glows if you get stuck",
+            "Hum a tune, and it works out the notes and teaches them to you",
+            "Just play: the piano remembers what you played lately, so a tune you find isn’t lost again",
+            "Open a MIDI file and learn that",
+            "Play with your fingers, a mouse, the computer’s keys, or a real keyboard plugged in (Chrome and Edge)"
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "Free, with no ads, no account and nothing to buy",
+            "What you play and hum stays on your device. Clearing the browser’s data clears it too, so save what matters as a MIDI file",
+            "After the first visit it also works without internet",
+            "Sideways, a phone shows more keys, which helps with both hands",
+            "The sound is a real concert grand: the Salamander Grand Piano, recorded by Alexander Holm (CC BY 3.0), shortened"
+          ]
+        }
+      ],
+      "footer": [
+        "Free to use. Made completely by Claude."
+      ]
     }
 ]

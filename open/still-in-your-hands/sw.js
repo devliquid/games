@@ -1,0 +1,4 @@
+// Fresh from the site when there is a connection, from the last visit when there is none.
+const K = 'still-in-your-hands', L = ['./', 'app.js', 'style.css', 'figtree.woff2', 'grenze.woff2', ...[27, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69, 72, 75, 78, 81, 87, 93, 99].map(n => `sound/${n}.mp3`), 'icon.png', 'app.webmanifest', 'licenses.txt'];
+addEventListener('install', e => { skipWaiting(); e.waitUntil(caches.open(K).then(c => c.addAll(L))); }); addEventListener('activate', e => e.waitUntil(clients.claim()));
+addEventListener('fetch', e => { if (e.request.method !== 'GET' || !e.request.url.startsWith(registration.scope)) return; e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => { if (r.ok) { const q = r.clone(); caches.open(K).then(c => c.put(e.request, q)); } return r; }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || Response.error()))); });
