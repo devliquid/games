@@ -1413,6 +1413,7 @@
             "apps/systemcore/slow.jpg",
             "apps/systemcore/history.jpg",
             "apps/systemcore/month.jpg",
+            "apps/systemcore/cost.jpg",
             "apps/systemcore/battery.jpg",
             "apps/systemcore/crashes.jpg",
             "apps/systemcore/diary.jpg",
@@ -1425,8 +1426,11 @@
             "apps/systemcore/heat.jpg",
             "apps/systemcore/startup.jpg",
             "apps/systemcore/fit.jpg",
+            "apps/systemcore/upgrade.jpg",
+            "apps/systemcore/moving.jpg",
             "apps/systemcore/family.jpg",
             "apps/systemcore/drivers.jpg",
+            "apps/systemcore/effect.jpg",
             "apps/systemcore/settings.jpg",
             "apps/systemcore/overlay.jpg",
             "apps/systemcore/reports.jpg"
@@ -1436,12 +1440,12 @@
                 "platform": "Windows",
                 "repo": "devliquid/systemcore-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.3.2",
+                "fallbackVersion": "0.4.0",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^SystemCore-setup-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.3.2/SystemCore-setup-x64.exe",
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.4.0/SystemCore-setup-x64.exe",
                         "note": "run it and follow the steps; for processor temperature and fans also install the free PawnIO driver from pawnio.eu"
                     }
                 ]
@@ -1450,18 +1454,18 @@
                 "platform": "Linux",
                 "repo": "devliquid/systemcore-releases",
                 "needs": "64-bit Linux",
-                "fallbackVersion": "0.3.2",
+                "fallbackVersion": "0.4.0",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^SystemCore-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.3.2/SystemCore-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.4.0/SystemCore-x86_64.AppImage",
                         "note": "AppImage for any distro, updates itself"
                     },
                     {
                         "label": ".deb for Ubuntu, Mint, Debian",
                         "asset": "^SystemCore-amd64\\.deb$",
-                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.3.2/SystemCore-amd64.deb"
+                        "fallback": "https://github.com/devliquid/systemcore-releases/releases/download/v0.4.0/SystemCore-amd64.deb"
                     }
                 ]
             }
@@ -1474,6 +1478,7 @@
                     "Processor, memory, motherboard, graphics, drives, monitors, sound, network, devices and laptop battery, each with its own page",
                     "The exact part number of each memory stick, and what that kit is really made for",
                     "Open memory, PCIe, M.2 and SATA slots, as far as your board reports them",
+                    "A drawing of your memory slots, for every processor, with the ones to fill next, and corrected errors on computers with ECC memory",
                     "Running programs, installed updates and system settings in one place"
                 ]
             },
@@ -1486,6 +1491,7 @@
                     "A small overlay on top of your game and live numbers next to the clock",
                     "Log every reading to a file that opens in Excel or LibreOffice",
                     "What fills a drive: the biggest folders and files, and what grew. It never deletes anything",
+                    "Safe to free up: what can go without losing anything of yours, with the tool that clears it",
                     "Are my files backed up? Shows which drives a backup program covers"
                 ]
             },
@@ -1497,7 +1503,9 @@
                     "Crashes and blue screens explained in plain words, with the drive's name and what changed in the week before",
                     "A report after each game: speed, heat, and what held it back (frames per second on Windows only). Put two side by side to see what a change did",
                     "A monthly summary on one page that you can save as a PDF",
-                    "Battery history for laptops, with about when a new one is due"
+                    "Battery history for laptops, with about when a new one is due",
+                    "Running costs: about what your computer costs in electricity a day, a month and a year, and which programs take the most",
+                    "After a new graphics driver or BIOS: did it help? The week before next to the week after"
                 ]
             },
             {
@@ -1507,7 +1515,8 @@
                     "A one-minute speed test to compare before and after a change",
                     "Memory and drive tests that find mistakes and files that can't be read",
                     "Start-up programs with a switch for each",
-                    "\"Will this part fit?\" checks a graphics card or processor before you buy it"
+                    "\"Will this part fit?\" checks a graphics card or processor before you buy it",
+                    "\"Check my upgrade\": put in a new part, and it checks that it is recognized, runs at full speed and sits in the right place"
                 ]
             },
             {
@@ -1515,7 +1524,8 @@
                 "items": [
                     "Finds memory running below its speed, a graphics card on a slow link, Resizable BAR that's off and a monitor stuck at 60 Hz, with how to fix each",
                     "Upgrades that fit: what kind of memory, SSD or processor your computer can take",
-                    "Compares your graphics and chipset drivers, and the BIOS on many boards, with the makers' own sites, and links to their pages only"
+                    "Compares your graphics and chipset drivers, and the BIOS on many boards, with the makers' own sites, and links to their pages only",
+                    "Moving to a new computer: one list of folders to copy, programs to install and what people forget"
                 ]
             },
             {
