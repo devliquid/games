@@ -29,27 +29,35 @@
           "label": "Northern lights"
         },
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
         }
       ]
@@ -60,28 +68,129 @@
       "text": "“Make it night. Show the northern lights. Add a dragon behind the cabin.”",
       "hotspots": [
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/motion.jpg",
+      "title": "Make it move",
+      "text": "“Make the dragon fly”, or pose your own motions in the Workshop.",
+      "hotspots": [
+        {
+          "x": 0.9,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 3,
+          "label": "Blocks"
+        },
+        {
+          "x": 16,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 4,
+          "label": "Game"
+        },
+        {
+          "x": 94.5,
+          "y": 2.2,
+          "w": 4.2,
+          "h": 5.3,
+          "to": 5,
+          "label": "Done"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/blocks.jpg",
+      "title": "Change it block by block",
+      "text": "Add, erase and paint in the Workshop, or build something new.",
+      "hotspots": [
+        {
+          "x": 11,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 2,
+          "label": "Motion"
+        },
+        {
+          "x": 16,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 4,
+          "label": "Game"
+        },
+        {
+          "x": 94.5,
+          "y": 2.2,
+          "w": 4.2,
+          "h": 5.3,
+          "to": 5,
+          "label": "Done"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/game.jpg",
+      "title": "Ready for a game",
+      "text": "Say what it is, how strong it is and where a rider sits.",
+      "hotspots": [
+        {
+          "x": 0.9,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 3,
+          "label": "Blocks"
+        },
+        {
+          "x": 11,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 2,
+          "label": "Motion"
+        },
+        {
+          "x": 94.5,
+          "y": 2.2,
+          "w": 4.2,
+          "h": 5.3,
+          "to": 5,
+          "label": "Done"
         }
       ]
     },
@@ -91,27 +200,35 @@
       "text": "With a river, a dragon and a flag in the wind.",
       "hotspots": [
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
         }
       ]
@@ -122,27 +239,35 @@
       "text": "Things that belong together come along, such as hay bales and a fence.",
       "hotspots": [
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
         }
       ]
@@ -153,27 +278,35 @@
       "text": "With a robot and a ringed planet.",
       "hotspots": [
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
         }
       ]
@@ -184,27 +317,35 @@
       "text": "The river runs through it and the balloon sways.",
       "hotspots": [
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
         }
       ]
@@ -215,27 +356,35 @@
       "text": "Its light turns when it gets dark.",
       "hotspots": [
         {
-          "x": 85,
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 3,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 7,
+          "to": 10,
           "label": "Export"
         },
         {
-          "x": 76.6,
+          "x": 67.5,
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 8,
+          "to": 11,
           "label": "Dioramas"
         },
         {
-          "x": 92.4,
+          "x": 92.6,
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 9,
+          "to": 12,
           "label": "What you can say"
         }
       ]
