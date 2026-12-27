@@ -1,0 +1,49 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#3d0f1c",
+    "bg2": "#210911",
+    "surface": "#521729",
+    "ink": "#fff6f2",
+    "mute": "#dcb9b3",
+    "accent": "#e0ab4a",
+    "accent2": "#f4f6ea",
+    "onAccent": "#17130f",
+    "font": "\"Segoe UI Semibold\", \"Ubuntu\", system-ui, sans-serif",
+    "radius": 6
+  },
+  "shots": [
+    {
+      "src": "apps/everyverse/home.jpg",
+      "title": "Quick picks",
+      "text": "Your favorites, your services and what you are still watching. The games and shows in these pictures are made up.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/everyverse/search.jpg",
+      "title": "One search box",
+      "text": "Type a name. It looks on your computer and says which service has the show.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/everyverse/picks.jpg",
+      "title": "Pick your favorites",
+      "text": "Click the ones you want in front of you. You can change them whenever you like.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/everyverse/services.jpg",
+      "title": "Your services",
+      "text": "Tick the ones you have, and it can tell you what you can already watch.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/everyverse/ask.jpg",
+      "title": "It asks first",
+      "text": "Nothing is looked at until you say yes.",
+      "hotspots": []
+    }
+  ]
+}
