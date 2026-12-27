@@ -32,9 +32,9 @@
       "text": "You may know more than you think."
     },
     {
-      "src": "apps/still-in-your-hands/listen.jpg",
-      "title": "Listen first",
-      "text": "Every piece plays itself, as slowly as you like."
+      "src": "apps/still-in-your-hands/names.jpg",
+      "title": "Which key is which",
+      "text": "Ten small steps, and then you play by the letters."
     },
     {
       "src": "apps/still-in-your-hands/free.jpg",
@@ -47,14 +47,14 @@
       "text": "Name what you found, and learn it like any other piece."
     },
     {
-      "src": "apps/still-in-your-hands/both.jpg",
-      "title": "Both hands",
-      "text": "Orange is the right hand, blue is the left."
+      "src": "apps/still-in-your-hands/evening.jpg",
+      "title": "Something for getting it right",
+      "text": "A quiz well done changes the evening outside. A finished piece brings a firefly."
     },
     {
       "src": "apps/still-in-your-hands/pieces.jpg",
-      "title": "Twelve old pieces",
-      "text": "A gold dot is a part you know by heart."
+      "title": "A little every day",
+      "text": "Three small goals, ten steps, sixteen old pieces."
     }
   ]
 }

@@ -314,7 +314,7 @@
       "name": "Still in Your Hands",
       "tagline": "A piano that waits for you, and finds the tune you hum",
       "added": "2026-12-26",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "icon": "apps/still-in-your-hands/icon.png",
       "banner": "apps/still-in-your-hands/banner.jpg",
       "wideShots": true,
@@ -323,10 +323,10 @@
         "apps/still-in-your-hands/piano.jpg",
         "apps/still-in-your-hands/learn.jpg",
         "apps/still-in-your-hands/heart.jpg",
-        "apps/still-in-your-hands/listen.jpg",
+        "apps/still-in-your-hands/names.jpg",
         "apps/still-in-your-hands/free.jpg",
         "apps/still-in-your-hands/yours.jpg",
-        "apps/still-in-your-hands/both.jpg",
+        "apps/still-in-your-hands/evening.jpg",
         "apps/still-in-your-hands/pieces.jpg"
       ],
       "downloads": [
@@ -353,7 +353,9 @@
         {
           "title": "What you can do",
           "items": [
-            "Learn twelve old pieces, from Twinkle, Twinkle to Für Elise, with the right hand, the left or both",
+            "Learn sixteen old pieces, from Twinkle, Twinkle to the beginnings of Für Elise and the Moonlight Sonata, with the right hand, the left or both",
+            "Learn which key is which in ten small steps",
+            "Three small goals a day, and quizzes you can turn down. Get 8 of 10 right, and the evening outside the window changes",
             "Play by heart: the lights go out, and a key only glows if you get stuck",
             "Hum a tune, and it works out the notes and teaches them to you",
             "Just play: the piano remembers what you played lately, so a tune you find isn’t lost again",
