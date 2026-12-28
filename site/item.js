@@ -235,9 +235,9 @@ function appPage(a, data, apps) {
     <div>
       ${a.banner ? `<img src="${esc(a.banner)}" alt="" style="display:block;width:100%;aspect-ratio:1024/380;object-fit:cover;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);margin-bottom:26px;box-shadow:0 20px 50px #0006">` : ''}
       <div class="idrow"><img src="${esc(a.icon)}" alt=""><div><h1>${esc(a.name)}${verOf(a) ? `<span class="ver" data-ver="${esc(a.id)}">v${esc(verOf(a))}</span>` : ''}</h1><p class="tag">${esc(a.tagline)}</p>
-        <div class="chips">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}<span>No ads</span><span>${a.account ? 'Free account' : 'No account'}</span></div></div></div>
+        <div class="chips">${(a.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}${a.online ? '<span>Online</span>' : ''}<span>No ads</span><span>${a.account ? 'Free account' : 'No account'}</span></div></div></div>
       <p class="lead">${esc(a.intro)}</p>
-      <div class="actions">${a.web ? `<a class="btn" href="${esc(a.web)}" target="_blank" rel="noopener">▶ Open ${esc(a.name)}</a>` : ''}${shots.length ? `<a class="btn${a.web ? ' ghost' : ''}" href="javascript:void 0" data-go="demo">${a.web ? 'Look around first' : '▶ Try the demo'}</a>` : ''}${a.web ? '' : '<a class="btn ghost" href="javascript:void 0" data-go="get">⬇ Get it free</a>'}</div>
+      <div class="actions">${a.web ? `<a class="btn" href="${esc(a.web)}" target="_blank" rel="noopener">▶ Open ${esc(a.name)}</a>` : ''}${a.online ? `<a class="btn" href="${esc(a.online.url)}" target="_blank" rel="noopener">🌐 Use it online</a>` : ''}${shots.length ? `<a class="btn${a.web || a.online ? ' ghost' : ''}" href="javascript:void 0" data-go="demo">${a.web ? 'Look around first' : '▶ Try the demo'}</a>` : ''}${a.web ? '' : '<a class="btn ghost" href="javascript:void 0" data-go="get">⬇ Get it free</a>'}</div>
     </div>
   </div>
 
@@ -257,7 +257,7 @@ function appPage(a, data, apps) {
   ${shots.length ? `<section class="block"><h2>Pictures</h2><p class="sub">Every screen, with what it’s for. Tap one to see it bigger.</p>${gallery(data, data.device === 'desktop')}</section>` : ''}
 
   <section class="block" id="get"><h2>${a.web ? 'Open' : 'Get'} ${esc(a.name)}</h2><p class="sub">${a.web ? 'Free, with no ads and no account. Nothing to install: it runs in your browser.' : 'Free, with no ads and no account. It keeps itself up to date.'}</p>
-    <div class="dl">${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}</div>
+    <div class="dl">${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}${a.online ? `<div><h3>Online</h3><a class="btn" href="${esc(a.online.url)}" target="_blank" rel="noopener">🌐 Open it online</a><p>${esc(a.online.note)}</p></div>` : ''}</div>
     ${helpBoxes(a)}
     ${a.changes ? '<details class="fold" id="changes" hidden></details>' : ''}
     ${(a.footer || []).map(f => `<p class="fine">${esc(f)}</p>`).join('')}

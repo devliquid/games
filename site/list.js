@@ -26,7 +26,7 @@ function card(t) {
     <a class="card app" href="${pageOf(kind, x.id)}"${style}>
       ${x.banner ? `<img class="ban" src="${esc(x.banner)}" alt="" loading="lazy">` : ''}
       <div class="txt"><img class="ic" src="${esc(x.icon)}" alt=""><h3>${esc(x.name)}</h3><p class="tl">${esc(x.tagline)}</p>
-        <div class="plats">${(x.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}</div>
+        <div class="plats">${(x.downloads || []).map(d => `<span>${esc(d.platform)}</span>`).join('')}${x.online ? '<span>Online</span>' : ''}</div>
         <span class="go">${c.demo ? '▶ Try the demo' : 'Take a look'}</span></div>
     </a>`;
 }

@@ -2735,6 +2735,10 @@
       "apps/whisk-and-tell/desktop-home.jpg",
       "apps/whisk-and-tell/desktop-recipe.jpg"
     ],
+    "online": {
+      "url": "https://whisk-and-tell.games-scores.workers.dev",
+      "note": "Any phone or computer, nothing to install: more than 650 recipes, shared by everybody. Add your own with pictures, and rate the others."
+    },
     "downloads": [
       {
         "platform": "Android",
