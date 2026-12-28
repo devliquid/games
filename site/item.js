@@ -20,7 +20,7 @@
 })();
 
 const gallery = (data, land) => data.shots.length ? `<div class="gallery${land ? ' land' : ''}">${data.shots.map((s, i) => `<figure>
-  <button data-shot="${i}" aria-label="Bigger picture: ${esc(s.title)}"><img src="${esc(s.src)}" alt="${esc(s.title)}" loading="lazy"></button>
+  <button data-shot="${i}" aria-label="Bigger picture: ${esc(s.title)}"><img src="${esc(s.src)}" alt="${esc(s.title)}" loading="lazy" onload="const r=this.naturalWidth/this.naturalHeight;this.closest('figure').classList.add(r>1.2?'wide':r<.8?'tall':'square')"></button>
   <figcaption><b>${esc(s.title)}</b><span>${esc(s.text)}</span></figcaption></figure>`).join('')}</div>` : '';
 // "models" in site/data/<id>.json: a row of big pictures to swipe or step through
 const modelRow = list => `<section class="block" id="models"><div class="sechead"><div><h2>Models</h2><p>Swipe or use the arrows to look through them. Tap one to see it bigger.</p></div>

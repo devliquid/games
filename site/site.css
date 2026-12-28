@@ -76,8 +76,10 @@ section.block>p.sub,.sechead p{margin:0 0 20px;color:var(--mute)}
 .gallery.land{grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr))}
 .gallery figure{margin:0;background:var(--soft);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .gallery button{padding:0;border:0;background:#000;cursor:zoom-in;display:block}
-.gallery img{display:block;width:100%;aspect-ratio:390/844;object-fit:cover}
-.gallery.land img{aspect-ratio:844/390}
+/* always the whole picture, in its own shape: nothing is cut off */
+.gallery img{display:block;width:100%;height:auto}
+.gallery figure{align-self:start}
+@media (min-width:700px){.gallery:not(.land) figure.wide{grid-column:span 2}.gallery.land figure.tall{max-width:300px}}
 .gallery figcaption{padding:12px 14px 14px}
 .gallery figcaption b{display:block;margin-bottom:2px}
 .gallery figcaption span{color:var(--mute);font-size:14px}
@@ -86,7 +88,7 @@ section.block>p.sub,.sechead p{margin:0 0 20px;color:var(--mute)}
 .modelrow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;overscroll-behavior-x:contain;scrollbar-color:var(--accent) transparent}
 .modelrow figure{flex:0 0 min(82%,860px);scroll-snap-align:start;margin:0;background:var(--soft);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .modelrow figure button{display:block;width:100%;padding:0;border:0;background:#000;cursor:zoom-in}
-.modelrow img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.modelrow img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
 .modelrow figcaption{padding:12px 16px 16px}
 .modelrow figcaption b{display:block;margin-bottom:2px}
 .modelrow figcaption span{color:var(--mute);font-size:14px}
