@@ -2617,6 +2617,7 @@
       "apps/voice-to-voxel/picture.jpg",
       "apps/voice-to-voxel/house.jpg",
       "apps/voice-to-voxel/inside.jpg",
+      "apps/voice-to-voxel/glass.jpg",
       "apps/voice-to-voxel/motion.jpg",
       "apps/voice-to-voxel/blocks.jpg",
       "apps/voice-to-voxel/game.jpg",
@@ -2634,12 +2635,12 @@
         "platform": "Windows",
         "repo": "devliquid/voice-to-voxel-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.3.0",
+        "fallbackVersion": "0.3.1",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Voice-to-Voxel-Setup-.*\\.exe$",
-            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.0/Voice-to-Voxel-Setup-0.3.0.exe",
+            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.1/Voice-to-Voxel-Setup-0.3.1.exe",
             "note": "the speech model comes with it"
           }
         ]
@@ -2685,7 +2686,7 @@
         "title": "The Workshop",
         "items": [
           "Change anything block by block, or build something new",
-          "Build houses: a big table, a Room tool, a look inside and doors with one click",
+          "Build houses: a big table, a Room tool, a look inside, clear glass windows and doors with one click",
           "Give it parts and joints, or let the app find them",
           "Keep what you make and use it in every diorama"
         ]
