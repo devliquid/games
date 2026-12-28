@@ -21,6 +21,11 @@
       "text": "It follows your eyes. The wheel sets how fast it flies, and you can step out anywhere."
     },
     {
+      "src": "site/shots/blockyonder/11.jpg",
+      "title": "Living villages",
+      "text": "Settlers gather every block themselves. They build streets, houses and gardens, remember you, and answer when you type to them."
+    },
+    {
       "src": "site/shots/blockyonder/2.jpg",
       "title": "Five characters",
       "text": "Titan, Knight, Healer, Mage and Rogue. Choose hair, face, colors and more, and grow to level 300."
@@ -28,12 +33,22 @@
     {
       "src": "site/shots/blockyonder/3.jpg",
       "title": "Build your own fortress",
-      "text": "Thirteen shapes, from single blocks to whole towers, in wood, stone and more."
+      "text": "Thirty-five shapes, from single blocks and slopes to arches, smooth roofs and whole towers, in wood, stone and more."
     },
     {
       "src": "site/shots/blockyonder/4.jpg",
       "title": "A kilometer down",
       "text": "Five layers of caverns, each with its own rock, light and creatures."
+    },
+    {
+      "src": "site/shots/blockyonder/12.jpg",
+      "title": "A home of your own",
+      "text": "Doors, windows, beds, chests and furniture, and a garden outside."
+    },
+    {
+      "src": "site/shots/blockyonder/13.jpg",
+      "title": "Shapes to build with",
+      "text": "Pick a piece from the pictures, turn it, and set it down."
     },
     {
       "src": "site/shots/blockyonder/5.jpg",

@@ -100,7 +100,7 @@
  "blockyonder": {
   "style": "--bg:#1b1836;--bg2:#4a7fb5;--surface:#2a2650;--ink:#f6f3ff;--mute:#bdb6de;--accent:#ffcb3d;--accent2:#8fd15c;--on:#2b1d02;--font:\"Segoe UI\", system-ui, sans-serif;--r:4px;color-scheme:dark",
   "font": "",
-  "shot": "site/shots/blockyonder/3.jpg",
+  "shot": "site/shots/blockyonder/2.jpg",
   "landscape": true,
   "demo": true
  },
