@@ -33,7 +33,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -41,7 +41,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -49,7 +49,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -57,7 +57,7 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
         }
       ]
@@ -72,7 +72,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -80,7 +80,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -88,7 +88,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -96,8 +96,132 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/monsters.jpg",
+      "title": "Monsters too",
+      "text": "A swamp with a monster, a troll, a cyclops, a crab and a slime.",
+      "hotspots": [
+        {
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 7,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 14,
+          "label": "Export"
+        },
+        {
+          "x": 67.5,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 15,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.6,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 16,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/picture.jpg",
+      "title": "Build from a picture",
+      "text": "Drop in a drawing or a photo. The depth and the back are a guess.",
+      "hotspots": [
+        {
+          "x": 76.7,
+          "y": 19.3,
+          "w": 2.5,
+          "h": 4.6,
+          "to": 4,
+          "label": "Close"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/house.jpg",
+      "title": "A walk-in house",
+      "text": "Two floors, stairs, furniture and doors.",
+      "hotspots": [
+        {
+          "x": 83.5,
+          "y": 2.2,
+          "w": 8.1,
+          "h": 5.3,
+          "to": 5,
+          "label": "Workshop"
+        },
+        {
+          "x": 75.9,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 5.3,
+          "to": 14,
+          "label": "Export"
+        },
+        {
+          "x": 67.5,
+          "y": 2.2,
+          "w": 8,
+          "h": 5.3,
+          "to": 15,
+          "label": "Dioramas"
+        },
+        {
+          "x": 92.6,
+          "y": 2.2,
+          "w": 2.9,
+          "h": 5.3,
+          "to": 16,
+          "label": "What you can say"
+        }
+      ]
+    },
+    {
+      "src": "apps/voice-to-voxel/inside.jpg",
+      "title": "Look inside",
+      "text": "Take off the roof and the upper floor, and change the rooms.",
+      "hotspots": [
+        {
+          "x": 11,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 6,
+          "label": "Motion"
+        },
+        {
+          "x": 16,
+          "y": 1.7,
+          "w": 4.8,
+          "h": 4.9,
+          "to": 8,
+          "label": "Game"
+        },
+        {
+          "x": 94.5,
+          "y": 2.2,
+          "w": 4.2,
+          "h": 5.3,
+          "to": 4,
+          "label": "Done"
         }
       ]
     },
@@ -111,7 +235,7 @@
           "y": 1.7,
           "w": 4.8,
           "h": 4.9,
-          "to": 3,
+          "to": 7,
           "label": "Blocks"
         },
         {
@@ -119,7 +243,7 @@
           "y": 1.7,
           "w": 4.8,
           "h": 4.9,
-          "to": 4,
+          "to": 8,
           "label": "Game"
         },
         {
@@ -127,7 +251,7 @@
           "y": 2.2,
           "w": 4.2,
           "h": 5.3,
-          "to": 5,
+          "to": 9,
           "label": "Done"
         }
       ]
@@ -142,7 +266,7 @@
           "y": 1.7,
           "w": 4.8,
           "h": 4.9,
-          "to": 2,
+          "to": 6,
           "label": "Motion"
         },
         {
@@ -150,7 +274,7 @@
           "y": 1.7,
           "w": 4.8,
           "h": 4.9,
-          "to": 4,
+          "to": 8,
           "label": "Game"
         },
         {
@@ -158,7 +282,7 @@
           "y": 2.2,
           "w": 4.2,
           "h": 5.3,
-          "to": 5,
+          "to": 9,
           "label": "Done"
         }
       ]
@@ -173,7 +297,7 @@
           "y": 1.7,
           "w": 4.8,
           "h": 4.9,
-          "to": 3,
+          "to": 7,
           "label": "Blocks"
         },
         {
@@ -181,7 +305,7 @@
           "y": 1.7,
           "w": 4.8,
           "h": 4.9,
-          "to": 2,
+          "to": 6,
           "label": "Motion"
         },
         {
@@ -189,7 +313,7 @@
           "y": 2.2,
           "w": 4.2,
           "h": 5.3,
-          "to": 5,
+          "to": 9,
           "label": "Done"
         }
       ]
@@ -204,7 +328,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -212,7 +336,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -220,7 +344,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -228,7 +352,7 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
         }
       ]
@@ -243,7 +367,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -251,7 +375,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -259,7 +383,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -267,7 +391,7 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
         }
       ]
@@ -282,7 +406,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -290,7 +414,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -298,7 +422,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -306,7 +430,7 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
         }
       ]
@@ -321,7 +445,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -329,7 +453,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -337,7 +461,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -345,7 +469,7 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
         }
       ]
@@ -360,7 +484,7 @@
           "y": 2.2,
           "w": 8.1,
           "h": 5.3,
-          "to": 3,
+          "to": 7,
           "label": "Workshop"
         },
         {
@@ -368,7 +492,7 @@
           "y": 2.2,
           "w": 6.6,
           "h": 5.3,
-          "to": 10,
+          "to": 14,
           "label": "Export"
         },
         {
@@ -376,7 +500,7 @@
           "y": 2.2,
           "w": 8,
           "h": 5.3,
-          "to": 11,
+          "to": 15,
           "label": "Dioramas"
         },
         {
@@ -384,7 +508,7 @@
           "y": 2.2,
           "w": 2.9,
           "h": 5.3,
-          "to": 12,
+          "to": 16,
           "label": "What you can say"
         }
       ]

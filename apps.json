@@ -2613,6 +2613,10 @@
     "screenshots": [
       "apps/voice-to-voxel/building.jpg",
       "apps/voice-to-voxel/night.jpg",
+      "apps/voice-to-voxel/monsters.jpg",
+      "apps/voice-to-voxel/picture.jpg",
+      "apps/voice-to-voxel/house.jpg",
+      "apps/voice-to-voxel/inside.jpg",
       "apps/voice-to-voxel/motion.jpg",
       "apps/voice-to-voxel/blocks.jpg",
       "apps/voice-to-voxel/game.jpg",
@@ -2630,12 +2634,12 @@
         "platform": "Windows",
         "repo": "devliquid/voice-to-voxel-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.2.0",
+        "fallbackVersion": "0.3.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Voice-to-Voxel-Setup-.*\\.exe$",
-            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.2.0/Voice-to-Voxel-Setup-0.2.0.exe",
+            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.0/Voice-to-Voxel-Setup-0.3.0.exe",
             "note": "the speech model comes with it"
           }
         ]
@@ -2647,8 +2651,9 @@
         "title": "Talk or type",
         "items": [
           "Press the microphone and talk, hold the space bar, or just type",
-          "About 110 things and 15 kinds of landscape, from castles and dragons to a rocket on the moon",
-          "It tells you which words it doesn't know"
+          "About 200 things and 15 kinds of landscape, from castles, dragons and monsters to a rocket on the moon",
+          "A name it doesn't know becomes a made-up creature, always the same one for that name",
+          "Change that creature in the Workshop and press Keep, and it knows the name"
         ]
       },
       {
@@ -2658,6 +2663,15 @@
           "“Make it night”, “let it snow”, “show the northern lights”",
           "“Zoom in on the campfire”, “look from above”, “spin around”",
           "Or use the buttons and the mouse"
+        ]
+      },
+      {
+        "title": "Build from a picture",
+        "items": [
+          "Choose, drop or paste a drawing or a photo, and it becomes blocks",
+          "Best is one thing in front of a plain background",
+          "A picture shows only the front: the depth and the back are a guess that you can change",
+          "The picture stays on your computer"
         ]
       },
       {
@@ -2671,6 +2685,7 @@
         "title": "The Workshop",
         "items": [
           "Change anything block by block, or build something new",
+          "Build houses: a big table, a Room tool, a look inside and doors with one click",
           "Give it parts and joints, or let the app find them",
           "Keep what you make and use it in every diorama"
         ]
