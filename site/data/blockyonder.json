@@ -1,0 +1,69 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#1b1836",
+    "bg2": "#4a7fb5",
+    "surface": "#2a2650",
+    "ink": "#f6f3ff",
+    "mute": "#bdb6de",
+    "accent": "#ffcb3d",
+    "accent2": "#8fd15c",
+    "onAccent": "#2b1d02",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 4
+  },
+  "shots": [
+    {
+      "src": "site/shots/blockyonder/1.jpg",
+      "title": "Your airship",
+      "text": "It follows your eyes. The wheel sets how fast it flies, and you can step out anywhere."
+    },
+    {
+      "src": "site/shots/blockyonder/2.jpg",
+      "title": "Five characters",
+      "text": "Titan, Knight, Healer, Mage and Rogue. Choose hair, face, colors and more, and grow to level 300."
+    },
+    {
+      "src": "site/shots/blockyonder/3.jpg",
+      "title": "Build your own fortress",
+      "text": "Thirteen shapes, from single blocks to whole towers, in wood, stone and more."
+    },
+    {
+      "src": "site/shots/blockyonder/4.jpg",
+      "title": "A kilometer down",
+      "text": "Five layers of caverns, each with its own rock, light and creatures."
+    },
+    {
+      "src": "site/shots/blockyonder/5.jpg",
+      "title": "Hold your ground",
+      "text": "Swords, hammers, daggers, bows and magic. Bigger creatures take more blows."
+    },
+    {
+      "src": "site/shots/blockyonder/6.jpg",
+      "title": "Folk on the road",
+      "text": "They trade, ask for help and remember you. Their quests grow out of the land around you."
+    },
+    {
+      "src": "site/shots/blockyonder/7.jpg",
+      "title": "Great creatures",
+      "text": "They leap, charge and call for help. Glowing rings show where the next blow lands."
+    },
+    {
+      "src": "site/shots/blockyonder/8.jpg",
+      "title": "Companions",
+      "text": "Find out what a creature likes to eat, and it may come with you. The large ones carry you."
+    },
+    {
+      "src": "site/shots/blockyonder/9.jpg",
+      "title": "Texture packs",
+      "text": "The same world with another look. Three come with the game, and you can paint your own."
+    },
+    {
+      "src": "site/shots/blockyonder/10.jpg",
+      "title": "Very far away",
+      "text": "About every 900 kilometers the land becomes something completely different."
+    }
+  ]
+}
