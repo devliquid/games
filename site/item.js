@@ -51,7 +51,7 @@ const others = (list, kind, id) => `<div class="others">${list.filter(x => x.id 
 // "video" in site/data/<id>.json: a silent gameplay film that plays while it is on screen
 // a tall film of a wide game gets the "Watch it played" part, not the big place on top
 const tall = data => !!data.video && !!data.landscape && data.video.h > data.video.w;
-const clip = (g, data) => `<video class="clip${data.landscape && !tall(data) ? ' land' : ''}" id="clip" src="${esc(data.video.src)}" poster="${esc(data.video.poster)}" width="${data.video.w}" height="${data.video.h}" controls muted loop playsinline preload="none" aria-label="Gameplay video of ${esc(g.name)}"></video>`;
+const clip = (g, data) => `<video class="clip${data.landscape && !tall(data) ? ' land' : ''}" id="clip" src="${esc(data.video.src)}" poster="${esc(data.video.poster)}" width="${data.video.w}" height="${data.video.h}" controls muted loop playsinline preload="none" aria-label="${window.ITEM.kind === 'app' ? 'Video' : 'Gameplay video'} of ${esc(g.name)}"></video>`;
 function wireClip() {
   const v = $('clip');
   if (!v || !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection || {}).saveData) return;   // these press play themselves
@@ -243,6 +243,8 @@ function appPage(a, data, apps) {
 
   ${(data.models || []).length ? modelRow(data.models) : ''}
 
+  ${data.video ? `<section class="block watch" id="video"><div><h2>Watch it</h2><p class="sub">Filmed from the real app. It starts without sound: press the speaker to hear it.</p></div>${clip(a, data)}</section>` : ''}
+
   ${shots.length ? `<section class="block" id="demo"><div class="sechead"><div><h2>Try the demo</h2>
     <p>Click around ${esc(a.name)} right here. The glowing spots work like the real buttons; Next and Back walk you through everything.</p></div></div>
     <div class="demo" id="demoBox"></div><div class="thumbs" id="thumbs"></div></section>` : ''}
@@ -267,6 +269,7 @@ function appPage(a, data, apps) {
 }
 
 function wireApp(a, data) {
+  wireClip();
   wireDownloads(a);
   for (const b of document.querySelectorAll('[data-go]')) b.addEventListener('click', () => $(b.dataset.go).scrollIntoView());
   if (a.changes) (Array.isArray(a.changes) ? Promise.resolve(a.changes) : getJSON(a.changes)).then(list => {

@@ -279,6 +279,13 @@
   "landscape": false,
   "demo": true
  },
+ "whisk-and-tell": {
+  "style": "--bg:#142a72;--bg2:#0f1f57;--surface:#1d3789;--ink:#f5f8ff;--mute:#c3d0f5;--accent:#ffc93c;--accent2:#7ed69a;--on:#17223b;--font:\"Figtree\", \"Segoe UI\", system-ui, sans-serif;--r:20px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/whisk-and-tell/home.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

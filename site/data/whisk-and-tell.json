@@ -1,0 +1,305 @@
+{
+  "kind": "app",
+  "device": "phone",
+  "theme": {
+    "mode": "dark",
+    "bg": "#142a72",
+    "bg2": "#0f1f57",
+    "surface": "#1d3789",
+    "ink": "#f5f8ff",
+    "mute": "#c3d0f5",
+    "accent": "#ffc93c",
+    "accent2": "#7ed69a",
+    "onAccent": "#17223b",
+    "font": "\"Figtree\", \"Segoe UI\", system-ui, sans-serif",
+    "radius": 20
+  },
+  "video": {
+    "src": "site/video/whisk-and-tell.mp4",
+    "poster": "site/video/whisk-and-tell.jpg",
+    "w": 720,
+    "h": 1280
+  },
+  "shots": [
+    {
+      "src": "apps/whisk-and-tell/home.jpg",
+      "title": "Who's eating?",
+      "text": "Tap the people at the table. Every recipe sorts itself into what fits, what to check and what is not for this table.",
+      "hotspots": [
+        {
+          "x": 25.9,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 4,
+          "label": "Add"
+        },
+        {
+          "x": 50.5,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/people.jpg",
+      "title": "Your people",
+      "text": "Add everyone once, with what they can't or won't eat. Names and needs stay on your device.",
+      "hotspots": [
+        {
+          "x": 1.4,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 0,
+          "label": "Recipes"
+        },
+        {
+          "x": 25.9,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 4,
+          "label": "Add"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/check.jpg",
+      "title": "Check first",
+      "text": "Some brands of oats have gluten, so the app says so instead of guessing.",
+      "hotspots": [
+        {
+          "x": 4,
+          "y": 18.1,
+          "w": 92.1,
+          "h": 16.2,
+          "to": 3,
+          "label": "Berry Overnight Oats"
+        },
+        {
+          "x": 4,
+          "y": 60.4,
+          "w": 92.1,
+          "h": 14.1,
+          "to": 6,
+          "label": "Banana pancakes"
+        },
+        {
+          "x": 25.9,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 4,
+          "label": "Add"
+        },
+        {
+          "x": 50.5,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/oats.jpg",
+      "title": "And why",
+      "text": "Every recipe tells you who it works for, and which ingredient is the reason.",
+      "hotspots": [
+        {
+          "x": 1.4,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 0,
+          "label": "Recipes"
+        },
+        {
+          "x": 25.9,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 4,
+          "label": "Add"
+        },
+        {
+          "x": 50.5,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/say.jpg",
+      "title": "Just say it",
+      "text": "Talk like you would to a friend. This was typed by the app, word for word.",
+      "hotspots": [
+        {
+          "x": 8.9,
+          "y": 63.4,
+          "w": 37.6,
+          "h": 6.1,
+          "to": 5,
+          "label": "Make the recipe"
+        },
+        {
+          "x": 1.4,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 0,
+          "label": "Recipes"
+        },
+        {
+          "x": 50.5,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/draft.jpg",
+      "title": "Written down",
+      "text": "Ingredients, amounts and steps land in the right place. Check them, then save.",
+      "hotspots": [
+        {
+          "x": 78.6,
+          "y": 83.6,
+          "w": 17.4,
+          "h": 6.1,
+          "to": 6,
+          "label": "Save"
+        },
+        {
+          "x": 1.4,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 0,
+          "label": "Recipes"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/recipe.jpg",
+      "title": "With your photo",
+      "text": "A large picture on top. Press it to see it full screen. Sam still can’t have the flour.",
+      "hotspots": [
+        {
+          "x": 4,
+          "y": 68.9,
+          "w": 33.1,
+          "h": 6.1,
+          "to": 7,
+          "label": "Start cooking"
+        },
+        {
+          "x": 1.4,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 0,
+          "label": "Recipes"
+        },
+        {
+          "x": 25.9,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 4,
+          "label": "Add"
+        },
+        {
+          "x": 50.5,
+          "y": 92.6,
+          "w": 23.6,
+          "h": 6.7,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/cook.jpg",
+      "title": "Hands full of flour?",
+      "text": "Large steps and timers. Say “next”, “repeat” or “start timer”, or let it read aloud.",
+      "hotspots": [
+        {
+          "x": 75.6,
+          "y": 2.7,
+          "w": 19.4,
+          "h": 6.4,
+          "to": 6,
+          "label": "Close"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/desktop-home.jpg",
+      "device": "desktop",
+      "title": "On a computer",
+      "text": "The same book on Windows and Linux.",
+      "hotspots": [
+        {
+          "x": 0.9,
+          "y": 16,
+          "w": 14.5,
+          "h": 5.5,
+          "to": 4,
+          "label": "Add"
+        },
+        {
+          "x": 0.9,
+          "y": 22,
+          "w": 14.5,
+          "h": 5.5,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    },
+    {
+      "src": "apps/whisk-and-tell/desktop-recipe.jpg",
+      "device": "desktop",
+      "title": "Room for the picture",
+      "text": "Photo, people, ingredients and steps on one page.",
+      "hotspots": [
+        {
+          "x": 0.9,
+          "y": 10,
+          "w": 14.5,
+          "h": 5.5,
+          "to": 8,
+          "label": "Recipes"
+        },
+        {
+          "x": 0.9,
+          "y": 16,
+          "w": 14.5,
+          "h": 5.5,
+          "to": 4,
+          "label": "Add"
+        },
+        {
+          "x": 0.9,
+          "y": 22,
+          "w": 14.5,
+          "h": 5.5,
+          "to": 1,
+          "label": "People"
+        }
+      ]
+    }
+  ]
+}
