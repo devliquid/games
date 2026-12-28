@@ -49,7 +49,9 @@ const others = (list, kind, id) => `<div class="others">${list.filter(x => x.id 
   `<a href="${pageOf(kind, x.id)}" title="${esc(x.tagline)}"><img src="${esc(x.icon)}" alt="" loading="lazy">${esc(x.name)}</a>`).join('')}</div>`;
 
 // "video" in site/data/<id>.json: a silent gameplay film that plays while it is on screen
-const clip = (g, data) => `<video class="clip${data.landscape ? ' land' : ''}" id="clip" src="${esc(data.video.src)}" poster="${esc(data.video.poster)}" width="${data.video.w}" height="${data.video.h}" controls muted loop playsinline preload="none" aria-label="Gameplay video of ${esc(g.name)}"></video>`;
+// a tall film of a wide game gets the "Watch it played" part, not the big place on top
+const tall = data => !!data.video && !!data.landscape && data.video.h > data.video.w;
+const clip = (g, data) => `<video class="clip${data.landscape && !tall(data) ? ' land' : ''}" id="clip" src="${esc(data.video.src)}" poster="${esc(data.video.poster)}" width="${data.video.w}" height="${data.video.h}" controls muted loop playsinline preload="none" aria-label="Gameplay video of ${esc(g.name)}"></video>`;
 function wireClip() {
   const v = $('clip');
   if (!v || !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection || {}).saveData) return;   // these press play themselves
@@ -85,7 +87,7 @@ function gamePage(g, data, games) {
         <p><b>On a computer?</b><br>Scan this with your Android phone’s camera to put the game straight on the phone.</p></div>` : ''}
       <div class="chips">${pc ? g.downloads.map(d => `<span>${esc(d.platform)}</span>`).join('') : ''}<span>No ads</span><span>No purchases</span>${scores ? '<span>Online scoreboard</span>' : ''}<span>Works offline</span><span>Updates itself</span></div>
     </div>
-    ${!g.play && data.video ? `<div class="stage">${clip(g, data)}</div>` : !g.play && big ? `<div class="stage"><button class="shotbig" data-shot="${Math.max(0, data.shots.findIndex(s => s.src === big))}" aria-label="Bigger picture" style="padding:0;border:0;background:none;cursor:zoom-in;width:100%"><img src="${esc(big)}" alt="${esc(g.name)}" style="display:block;width:100%;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);box-shadow:0 20px 50px #0006"></button></div>` : ''}
+    ${!g.play && data.video && !tall(data) ? `<div class="stage">${clip(g, data)}</div>` : !g.play && big ? `<div class="stage"><button class="shotbig" data-shot="${Math.max(0, data.shots.findIndex(s => s.src === big))}" aria-label="Bigger picture" style="padding:0;border:0;background:none;cursor:zoom-in;width:100%"><img src="${esc(big)}" alt="${esc(g.name)}" style="display:block;width:100%;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);box-shadow:0 20px 50px #0006"></button></div>` : ''}
     ${g.play ? `<div class="stage" id="stage">
       <div class="phone-box" id="phoneBox"></div>
       <div class="ph-ctrl">
@@ -97,7 +99,7 @@ function gamePage(g, data, games) {
     </div>` : ''}
   </div>
 
-  ${g.play && data.video ? `<section class="block watch${data.landscape ? ' land' : ''}" id="video"><div><h2>Watch it played</h2><p class="sub">Real gameplay, recorded straight from the game.</p></div>${clip(g, data)}</section>` : ''}
+  ${(g.play || tall(data)) && data.video ? `<section class="block watch${data.landscape && !tall(data) ? ' land' : ''}" id="video"><div><h2>Watch it played</h2><p class="sub">Real gameplay, recorded straight from the game.${tall(data) ? ' It has a voice: turn the sound on.' : ''}</p></div>${clip(g, data)}</section>` : ''}
 
   ${data.shots.length ? `<section class="block" id="shots"><h2>See it in action</h2><p class="sub">What every part of ${esc(g.name)} does. Tap a picture to see it bigger.</p>${gallery(data, data.landscape)}</section>` : ''}
 

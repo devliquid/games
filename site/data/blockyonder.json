@@ -14,6 +14,7 @@
     "font": "\"Segoe UI\", system-ui, sans-serif",
     "radius": 4
   },
+  "video": { "src": "site/video/blockyonder.mp4", "poster": "site/video/blockyonder.jpg", "w": 540, "h": 960 },
   "shots": [
     {
       "src": "site/shots/blockyonder/1.jpg",
@@ -29,6 +30,31 @@
       "src": "site/shots/blockyonder/11.jpg",
       "title": "Living villages",
       "text": "Settlers gather every block themselves. They build streets, houses and gardens, remember you, and answer when you type to them."
+    },
+    {
+      "src": "site/shots/blockyonder/14.jpg",
+      "title": "Castles, laws and families",
+      "text": "People marry, have children and grow old. Large villages choose a leader, make laws and build a castle."
+    },
+    {
+      "src": "site/shots/blockyonder/16.jpg",
+      "title": "Villages that did not make it",
+      "text": "Each fell for a reason of its own. Old pages tell what happened, and lead you to the next place."
+    },
+    {
+      "src": "site/shots/blockyonder/17.jpg",
+      "title": "Towers in the water",
+      "text": "Drowned houses lie around them, and a chest at the bottom."
+    },
+    {
+      "src": "site/shots/blockyonder/18.jpg",
+      "title": "Vaults in the deep",
+      "text": "No tool breaks their walls. Beat the keeper, take the key, open the door."
+    },
+    {
+      "src": "site/shots/blockyonder/15.jpg",
+      "title": "See it all from above",
+      "text": "Hold one key and turn the wheel, until a whole village and its land are in the picture."
     },
     {
       "src": "site/shots/blockyonder/3.jpg",
