@@ -1,0 +1,53 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#121a33",
+    "bg2": "#5b3f78",
+    "surface": "#232a4d",
+    "ink": "#f5e8cc",
+    "mute": "#c9c3d6",
+    "accent": "#ffb45e",
+    "accent2": "#ef8f8a",
+    "onAccent": "#2b1a10",
+    "radius": 14
+  },
+  "shots": [
+    {
+      "src": "apps/what-the-stranger-said/screenshot-1.jpg",
+      "title": "The first evening",
+      "text": "They say four things. This is the last of them."
+    },
+    {
+      "src": "apps/what-the-stranger-said/screenshot-2.jpg",
+      "title": "A mistake",
+      "text": "That was the wrong one. Now you know what the wrong one is called."
+    },
+    {
+      "src": "apps/what-the-stranger-said/screenshot-3.jpg",
+      "title": "Big and small",
+      "text": "The orange words are yours. You can write whatever you like."
+    },
+    {
+      "src": "apps/what-the-stranger-said/screenshot-4.jpg",
+      "title": "A drawing",
+      "text": "Some things can’t be held up, so they take a stick."
+    },
+    {
+      "src": "apps/what-the-stranger-said/screenshot-5.jpg",
+      "title": "Your turn",
+      "text": "You say it in their language. They take it as you meant it."
+    },
+    {
+      "src": "apps/what-the-stranger-said/screenshot-6.jpg",
+      "title": "The notebook",
+      "text": "The first thing they said is on top, and it slowly fills in."
+    },
+    {
+      "src": "apps/what-the-stranger-said/screenshot-7.jpg",
+      "title": "The last evening",
+      "text": "The sea has washed some lamps ashore."
+    }
+  ]
+}

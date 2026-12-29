@@ -334,5 +334,12 @@
   "shot": "apps/everyverse/home.jpg",
   "landscape": false,
   "demo": true
+ },
+ "what-the-stranger-said": {
+  "style": "--bg:#121a33;--bg2:#5b3f78;--surface:#232a4d;--ink:#f5e8cc;--mute:#c9c3d6;--accent:#ffb45e;--accent2:#ef8f8a;--on:#2b1a10;--font:Fredoka,system-ui,sans-serif;--r:14px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/what-the-stranger-said/screenshot-1.jpg",
+  "landscape": false,
+  "demo": true
  }
 }

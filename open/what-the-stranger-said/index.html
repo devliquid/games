@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What the Stranger Said</title>
+<meta name="description" content="Seven evenings on a beach with somebody who speaks a language made only for you. Nobody tells you what the words mean.">
+<meta name="theme-color" content="#1b2440">
+<meta property="og:title" content="What the Stranger Said">
+<meta property="og:description" content="Seven evenings on a beach with somebody who speaks a language made only for you.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="A beach in the evening. A stranger in a wide straw hat sits by a small lamp. Arrow keys choose a thing on the sand, Enter gives it, N opens the notebook."></canvas>
+<div id="shade"></div>
+<div id="top"><div id="say" hidden aria-live="polite"></div><button id="done" class="main" hidden>That’s all</button><p id="hint" aria-live="polite"></p></div>
+<p id="title2"></p>
+<section id="speak" hidden aria-label="Say something">
+  <div id="mine"></div>
+  <div id="chips"></div>
+  <div class="btns"><button id="sayit" class="main">Say it</button><button id="leave" class="quiet" hidden>Good night</button></div>
+</section>
+<nav id="bar">
+  <button id="again" title="Hear it again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.4h4.4"/></svg><span>Again</span></button>
+  <button id="snd" title="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="wv" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg><span class="sr">Sound</span></button>
+  <button id="ab" title="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.7v.1"/></svg><span class="sr">About</span></button>
+  <button id="nb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17H6zM9 3.5v17M12 8h3.5M12 11.5h3.5"/></svg><span>Notebook</span> <em id="nbn">0</em></button>
+</nav>
+<section id="pen" hidden><form id="peng"><p><b id="penw"></b> <span>I think it means</span></p><input id="peni" maxlength="24" autocomplete="off" autocapitalize="off" enterkeyhint="done" aria-label="What you think it means"><div class="btns"><button class="main">Write it down</button><button type="button" id="penx" class="quiet">Not yet</button></div></form></section>
+<dialog id="book"><form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <h2 id="blh">The first thing they said</h2><div id="bl"></div>
+  <h2>Words</h2><p id="bempty">Nothing yet.</p><div id="bw"></div>
+  <p class="small">These are only your guesses. Nobody will tell you if they’re right, but you’ll notice.</p>
+</dialog>
+<section id="cover"><h1>What the Stranger Said</h1><div>
+  <p>Seven evenings on a beach, with somebody who speaks a language that was made only for you.</p>
+  <p id="cont"></p>
+  <div class="btns"><button id="go" class="main">Begin</button><button id="new" class="quiet" hidden></button><button id="ab2" class="quiet">About</button></div>
+  <noscript>This needs JavaScript.</noscript>
+</div></section>
+<section id="end" hidden><div>
+  <h2>What the stranger said, on the first evening</h2>
+  <div id="lines"></div>
+  <p>Those are your words under theirs. Tap one if you know better now.</p>
+  <div class="btns"><button id="pic" class="main">Keep it as a picture</button><button id="stay" class="quiet">Stay a while</button><button id="new2" class="quiet">Meet another stranger</button></div>
+</div></section>
+<button id="back" class="quiet" hidden>Back to the page</button>
+<dialog id="about"><form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <h2>What the Stranger Said</h2>
+  <p>Version <span class="ver"></span>. Made by Claude, an AI.</p>
+  <p>Every stranger speaks a different language. The words, the sounds and the order they go in are made up when you arrive, so nobody else has yours, and there’s nowhere to look it up.</p>
+  <p>Your guesses are kept on this device and sent nowhere. Everything you see and hear is drawn and sounded by the page itself.</p>
+  <p>More free games and apps: <a href="https://games.kb3dprints.com/claude/">link</a></p>
+  <p class="small">Uses three.js (MIT License) and the typefaces Almendra and Gaegu (SIL Open Font License). <a href="licenses.txt">Licenses</a></p>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

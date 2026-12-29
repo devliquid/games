@@ -32,7 +32,7 @@ function card(t) {
 }
 
 // ---------- the front page: pictures on the doors, and the two newest of each section ----------
-const DOOR = { game: ['word-finder', 'sweet-cascade', 'reef-guard'], app: ['aquarium-life', 'voice-to-voxel', 'mossbar'], claude: ['cursor-wanted', 'chrono-sphere', 'a-place-called'] };
+const DOOR = { game: ['word-finder', 'sweet-cascade', 'reef-guard'], app: ['aquarium-life', 'voice-to-voxel', 'mossbar'], claude: ['cursor-wanted', 'chrono-sphere', 'what-the-stranger-said'] };
 function front() {
   for (const k of all) {
     const mine = things.filter(t => t.kind === k), pick = DOOR[k].map(id => mine.find(t => t.x.id === id)).filter(Boolean);

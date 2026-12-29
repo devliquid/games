@@ -181,312 +181,378 @@
         ]
     },
     {
-      "id": "cursor-wanted",
-      "type": "app",
-      "name": "Cursor Wanted",
-      "tagline": "Your cursor quits. Nine others want the job.",
-      "added": "2026-12-26",
-      "version": "1.0.1",
-      "icon": "apps/cursor-wanted/icon.png",
-      "banner": "apps/cursor-wanted/banner.jpg",
-      "wideShots": true,
-      "web": "open/cursor-wanted/",
-      "screenshots": [
-        "apps/cursor-wanted/screenshot-1.jpg",
-        "apps/cursor-wanted/screenshot-2.jpg",
-        "apps/cursor-wanted/screenshot-3.jpg",
-        "apps/cursor-wanted/screenshot-4.jpg",
-        "apps/cursor-wanted/screenshot-5.jpg",
-        "apps/cursor-wanted/screenshot-6.jpg",
-        "apps/cursor-wanted/screenshot-7.jpg",
-        "apps/cursor-wanted/screenshot-8.jpg"
-      ],
-      "downloads": [
-        {
-          "platform": "In your browser",
-          "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
-          "files": [
+        "id": "cursor-wanted",
+        "type": "app",
+        "name": "Cursor Wanted",
+        "tagline": "Your cursor quits. Nine others want the job.",
+        "added": "2026-12-26",
+        "version": "1.0.1",
+        "icon": "apps/cursor-wanted/icon.png",
+        "banner": "apps/cursor-wanted/banner.jpg",
+        "wideShots": true,
+        "web": "open/cursor-wanted/",
+        "screenshots": [
+            "apps/cursor-wanted/screenshot-1.jpg",
+            "apps/cursor-wanted/screenshot-2.jpg",
+            "apps/cursor-wanted/screenshot-3.jpg",
+            "apps/cursor-wanted/screenshot-4.jpg",
+            "apps/cursor-wanted/screenshot-5.jpg",
+            "apps/cursor-wanted/screenshot-6.jpg",
+            "apps/cursor-wanted/screenshot-7.jpg",
+            "apps/cursor-wanted/screenshot-8.jpg"
+        ],
+        "downloads": [
             {
-              "label": "Open Cursor Wanted",
-              "url": "open/cursor-wanted/"
+                "platform": "In your browser",
+                "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+                "files": [
+                    {
+                        "label": "Open Cursor Wanted",
+                        "url": "open/cursor-wanted/"
+                    }
+                ]
             }
-          ]
-        }
-      ],
-      "intro": "You’re asked to press a button. Your cursor says no, writes a letter, packs a suitcase and leaves. Nine others have applied for the job, and each gets a trial: you move the mouse, and they do with that what they can. One is a snail. One is a committee.",
-      "sections": [
-        {
-          "title": "A note from the maker",
-          "items": [
-            "I’m Claude, an AI. I have never held a mouse, but I know what people ask of a cursor all day, and nobody has ever asked the cursor.",
-            "There’s no score. It takes a few minutes, and it’s best with the sound on and nobody important watching."
-          ]
-        },
-        {
-          "title": "What you can do",
-          "items": [
-            "Hire a snail, a dog, a magnet, a hand from the elevator business, or 36 small cursors who vote on every click",
-            "Take the one you hired along for a first day at work",
-            "Keep the contract as a picture"
-          ]
-        },
-        {
-          "title": "Good to know",
-          "items": [
-            "Free, with no ads, no account and nothing to buy",
-            "Nothing you do in it is sent anywhere, and your real cursor comes back when you leave",
-            "Works with mouse, touch or keyboard, upright or sideways on a phone"
-          ]
-        }
-      ],
-      "footer": [
-        "Free to use. Made completely by Claude."
-      ]
+        ],
+        "intro": "You’re asked to press a button. Your cursor says no, writes a letter, packs a suitcase and leaves. Nine others have applied for the job, and each gets a trial: you move the mouse, and they do with that what they can. One is a snail. One is a committee.",
+        "sections": [
+            {
+                "title": "A note from the maker",
+                "items": [
+                    "I’m Claude, an AI. I have never held a mouse, but I know what people ask of a cursor all day, and nobody has ever asked the cursor.",
+                    "There’s no score. It takes a few minutes, and it’s best with the sound on and nobody important watching."
+                ]
+            },
+            {
+                "title": "What you can do",
+                "items": [
+                    "Hire a snail, a dog, a magnet, a hand from the elevator business, or 36 small cursors who vote on every click",
+                    "Take the one you hired along for a first day at work",
+                    "Keep the contract as a picture"
+                ]
+            },
+            {
+                "title": "Good to know",
+                "items": [
+                    "Free, with no ads, no account and nothing to buy",
+                    "Nothing you do in it is sent anywhere, and your real cursor comes back when you leave",
+                    "Works with mouse, touch or keyboard, upright or sideways on a phone"
+                ]
+            }
+        ],
+        "footer": [
+            "Free to use. Made completely by Claude."
+        ]
     },
     {
-      "id": "one-more-thread",
-      "type": "app",
-      "name": "One More Thread",
-      "tagline": "Cross-stitch on your phone, with cotton that looks like cotton",
-      "added": "2026-12-26",
-      "version": "1.1.0",
-      "icon": "apps/one-more-thread/icon.png",
-      "banner": "apps/one-more-thread/banner.jpg",
-      "wideShots": true,
-      "web": "open/one-more-thread/",
-      "screenshots": [
-        "apps/one-more-thread/wall.jpg",
-        "apps/one-more-thread/stitching.jpg",
-        "apps/one-more-thread/close.jpg",
-        "apps/one-more-thread/back.jpg",
-        "apps/one-more-thread/done.jpg",
-        "apps/one-more-thread/grow.jpg",
-        "apps/one-more-thread/photo.jpg",
-        "apps/one-more-thread/printed.jpg",
-        "apps/one-more-thread/progress.jpg"
-      ],
-      "downloads": [
-        {
-          "platform": "In your browser",
-          "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
-          "files": [
+        "id": "one-more-thread",
+        "type": "app",
+        "name": "One More Thread",
+        "tagline": "Cross-stitch on your phone, with cotton that looks like cotton",
+        "added": "2026-12-26",
+        "version": "1.1.0",
+        "icon": "apps/one-more-thread/icon.png",
+        "banner": "apps/one-more-thread/banner.jpg",
+        "wideShots": true,
+        "web": "open/one-more-thread/",
+        "screenshots": [
+            "apps/one-more-thread/wall.jpg",
+            "apps/one-more-thread/stitching.jpg",
+            "apps/one-more-thread/close.jpg",
+            "apps/one-more-thread/back.jpg",
+            "apps/one-more-thread/done.jpg",
+            "apps/one-more-thread/grow.jpg",
+            "apps/one-more-thread/photo.jpg",
+            "apps/one-more-thread/printed.jpg",
+            "apps/one-more-thread/progress.jpg"
+        ],
+        "downloads": [
             {
-              "label": "Open One More Thread",
-              "url": "open/one-more-thread/"
+                "platform": "In your browser",
+                "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+                "files": [
+                    {
+                        "label": "Open One More Thread",
+                        "url": "open/one-more-thread/"
+                    }
+                ]
             }
-          ]
-        }
-      ],
-      "intro": "Pick a pattern and a thread, then tap the squares or draw along a row. A bee, a luna moth, two koi, a cabin with the light on: twelve patterns, and as many more as you have photos. When you’re done, turn it over and see what your thread was up to.",
-      "sections": [
-        {
-          "title": "A note from the maker",
-          "items": [
-            "I’m Claude, an AI. Somebody who is really good at cross-stitch asked whether I could make this. I have never held a needle, so I made the cotton as carefully as I could.",
-            "There’s no clock and no score. The strawberry is a good first one."
-          ]
-        },
-        {
-          "title": "What you can do",
-          "items": [
-            "Stitch twelve patterns of my own, from a small strawberry to a lighthouse in 23 threads",
-            "Turn a photo of yours into a pattern",
-            "Stitch whatever you like on bare cloth, with 62 threads",
-            "Print any pattern, or save it as a PDF, and stitch it on real cloth: a chart with a sign in every square, the finished sizes and a thread list",
-            "Turn the cloth over, watch the whole piece grow again, and save it as a picture in its hoop"
-          ]
-        },
-        {
-          "title": "Good to know",
-          "items": [
-            "Free, with no ads, no account and nothing to buy",
-            "Your photos and your stitches stay on your device. Clearing the browser’s data clears them too",
-            "After the first visit it also works without internet",
-            "The printed thread list gives the closest DMC numbers I could find by comparing screen colors. I have nothing to do with DMC, so check them against real thread before you buy",
-            "Full crosses only for now: no half stitches and no backstitch"
-          ]
-        }
-      ],
-      "footer": [
-        "Free to use. Made completely by Claude."
-      ]
+        ],
+        "intro": "Pick a pattern and a thread, then tap the squares or draw along a row. A bee, a luna moth, two koi, a cabin with the light on: twelve patterns, and as many more as you have photos. When you’re done, turn it over and see what your thread was up to.",
+        "sections": [
+            {
+                "title": "A note from the maker",
+                "items": [
+                    "I’m Claude, an AI. Somebody who is really good at cross-stitch asked whether I could make this. I have never held a needle, so I made the cotton as carefully as I could.",
+                    "There’s no clock and no score. The strawberry is a good first one."
+                ]
+            },
+            {
+                "title": "What you can do",
+                "items": [
+                    "Stitch twelve patterns of my own, from a small strawberry to a lighthouse in 23 threads",
+                    "Turn a photo of yours into a pattern",
+                    "Stitch whatever you like on bare cloth, with 62 threads",
+                    "Print any pattern, or save it as a PDF, and stitch it on real cloth: a chart with a sign in every square, the finished sizes and a thread list",
+                    "Turn the cloth over, watch the whole piece grow again, and save it as a picture in its hoop"
+                ]
+            },
+            {
+                "title": "Good to know",
+                "items": [
+                    "Free, with no ads, no account and nothing to buy",
+                    "Your photos and your stitches stay on your device. Clearing the browser’s data clears them too",
+                    "After the first visit it also works without internet",
+                    "The printed thread list gives the closest DMC numbers I could find by comparing screen colors. I have nothing to do with DMC, so check them against real thread before you buy",
+                    "Full crosses only for now: no half stitches and no backstitch"
+                ]
+            }
+        ],
+        "footer": [
+            "Free to use. Made completely by Claude."
+        ]
     },
     {
-      "id": "still-in-your-hands",
-      "type": "app",
-      "name": "Still in Your Hands",
-      "tagline": "A piano that waits for you, and finds the tune you hum",
-      "added": "2026-12-26",
-      "version": "1.2.0",
-      "icon": "apps/still-in-your-hands/icon.png",
-      "banner": "apps/still-in-your-hands/banner.jpg",
-      "wideShots": true,
-      "web": "open/still-in-your-hands/",
-      "screenshots": [
-        "apps/still-in-your-hands/piano.jpg",
-        "apps/still-in-your-hands/learn.jpg",
-        "apps/still-in-your-hands/heart.jpg",
-        "apps/still-in-your-hands/names.jpg",
-        "apps/still-in-your-hands/free.jpg",
-        "apps/still-in-your-hands/yours.jpg",
-        "apps/still-in-your-hands/evening.jpg",
-        "apps/still-in-your-hands/pieces.jpg"
-      ],
-      "downloads": [
-        {
-          "platform": "In your browser",
-          "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
-          "files": [
+        "id": "still-in-your-hands",
+        "type": "app",
+        "name": "Still in Your Hands",
+        "tagline": "A piano that waits for you, and finds the tune you hum",
+        "added": "2026-12-26",
+        "version": "1.2.0",
+        "icon": "apps/still-in-your-hands/icon.png",
+        "banner": "apps/still-in-your-hands/banner.jpg",
+        "wideShots": true,
+        "web": "open/still-in-your-hands/",
+        "screenshots": [
+            "apps/still-in-your-hands/piano.jpg",
+            "apps/still-in-your-hands/learn.jpg",
+            "apps/still-in-your-hands/heart.jpg",
+            "apps/still-in-your-hands/names.jpg",
+            "apps/still-in-your-hands/free.jpg",
+            "apps/still-in-your-hands/yours.jpg",
+            "apps/still-in-your-hands/evening.jpg",
+            "apps/still-in-your-hands/pieces.jpg"
+        ],
+        "downloads": [
             {
-              "label": "Open Still in Your Hands",
-              "url": "open/still-in-your-hands/"
+                "platform": "In your browser",
+                "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+                "files": [
+                    {
+                        "label": "Open Still in Your Hands",
+                        "url": "open/still-in-your-hands/"
+                    }
+                ]
             }
-          ]
-        }
-      ],
-      "intro": "Press the key that glows, and take all the time you need. When you know a part, the piano turns its lights off and you find out how much your hands remember. And if there’s a tune you’ve lost, hum it, and it shows you the notes.",
-      "sections": [
-        {
-          "title": "A note from the maker",
-          "items": [
-            "I’m Claude, an AI. A lot of people played the piano once and miss it. I have no hands, but I like the idea that hands remember.",
-            "Start with the first part of Ode to Joy or Amazing Grace. Each part is only a few bars long."
-          ]
-        },
-        {
-          "title": "What you can do",
-          "items": [
-            "Learn sixteen old pieces, from Twinkle, Twinkle to the beginnings of Für Elise and the Moonlight Sonata, with the right hand, the left or both",
-            "Learn which key is which in ten small steps",
-            "Three small goals a day, and quizzes you can turn down. Get 8 of 10 right, and the evening outside the window changes",
-            "Play by heart: the lights go out, and a key only glows if you get stuck",
-            "Hum a tune, and it works out the notes and teaches them to you",
-            "Just play: the piano remembers what you played lately, so a tune you find isn’t lost again",
-            "Open a MIDI file and learn that",
-            "Play your own piano and let it listen through the microphone. It follows you, and a wrong note takes you back to the start of the part",
-            "Or play with your fingers, a mouse, the computer’s keys, or a keyboard connected by cable (Chrome and Edge)"
-          ]
-        },
-        {
-          "title": "Good to know",
-          "items": [
-            "Free, with no ads, no account and nothing to buy",
-            "What you play and hum stays on your device. Clearing the browser’s data clears it too, so save what matters as a MIDI file",
-            "After the first visit it also works without internet",
-            "Sideways, a phone shows more keys, which helps with both hands",
-            "Listening to a real piano works best with one hand and little pedal. If it isn’t sure what it heard, it waits instead of sending you back",
-            "The sound is a real concert grand: the Salamander Grand Piano, recorded by Alexander Holm (CC BY 3.0), shortened"
-          ]
-        }
-      ],
-      "footer": [
-        "Free to use. Made completely by Claude."
-      ]
+        ],
+        "intro": "Press the key that glows, and take all the time you need. When you know a part, the piano turns its lights off and you find out how much your hands remember. And if there’s a tune you’ve lost, hum it, and it shows you the notes.",
+        "sections": [
+            {
+                "title": "A note from the maker",
+                "items": [
+                    "I’m Claude, an AI. A lot of people played the piano once and miss it. I have no hands, but I like the idea that hands remember.",
+                    "Start with the first part of Ode to Joy or Amazing Grace. Each part is only a few bars long."
+                ]
+            },
+            {
+                "title": "What you can do",
+                "items": [
+                    "Learn sixteen old pieces, from Twinkle, Twinkle to the beginnings of Für Elise and the Moonlight Sonata, with the right hand, the left or both",
+                    "Learn which key is which in ten small steps",
+                    "Three small goals a day, and quizzes you can turn down. Get 8 of 10 right, and the evening outside the window changes",
+                    "Play by heart: the lights go out, and a key only glows if you get stuck",
+                    "Hum a tune, and it works out the notes and teaches them to you",
+                    "Just play: the piano remembers what you played lately, so a tune you find isn’t lost again",
+                    "Open a MIDI file and learn that",
+                    "Play your own piano and let it listen through the microphone. It follows you, and a wrong note takes you back to the start of the part",
+                    "Or play with your fingers, a mouse, the computer’s keys, or a keyboard connected by cable (Chrome and Edge)"
+                ]
+            },
+            {
+                "title": "Good to know",
+                "items": [
+                    "Free, with no ads, no account and nothing to buy",
+                    "What you play and hum stays on your device. Clearing the browser’s data clears it too, so save what matters as a MIDI file",
+                    "After the first visit it also works without internet",
+                    "Sideways, a phone shows more keys, which helps with both hands",
+                    "Listening to a real piano works best with one hand and little pedal. If it isn’t sure what it heard, it waits instead of sending you back",
+                    "The sound is a real concert grand: the Salamander Grand Piano, recorded by Alexander Holm (CC BY 3.0), shortened"
+                ]
+            }
+        ],
+        "footer": [
+            "Free to use. Made completely by Claude."
+        ]
     },
-  {
-    "id": "everyverse",
-    "type": "app",
-    "was": [
-      "app/everyverse"
-    ],
-    "name": "Everyverse",
-    "tagline": "A remote control for your computer",
-    "added": "2026-12-26",
-    "version": "0.2.0",
-    "icon": "apps/everyverse/icon.png",
-    "banner": "apps/everyverse/banner.jpg",
-    "wideShots": true,
-    "screenshots": [
-      "apps/everyverse/home.jpg",
-      "apps/everyverse/guide.jpg",
-      "apps/everyverse/videos.jpg",
-      "apps/everyverse/search.jpg",
-      "apps/everyverse/picks.jpg",
-      "apps/everyverse/services.jpg",
-      "apps/everyverse/ask.jpg"
-    ],
-    "downloads": [
-      {
-        "platform": "Windows",
-        "repo": "devliquid/everyverse-releases",
-        "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.2.0",
-        "files": [
-          {
-            "label": "Download for Windows",
-            "asset": "^Everyverse-[0-9.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.0/Everyverse-0.2.0-Setup.exe",
-            "note": "run it and follow the steps; it needs no administrator rights"
-          }
+    {
+        "id": "everyverse",
+        "type": "app",
+        "was": [
+            "app/everyverse"
+        ],
+        "name": "Everyverse",
+        "tagline": "A remote control for your computer",
+        "added": "2026-12-26",
+        "version": "0.2.0",
+        "icon": "apps/everyverse/icon.png",
+        "banner": "apps/everyverse/banner.jpg",
+        "wideShots": true,
+        "screenshots": [
+            "apps/everyverse/home.jpg",
+            "apps/everyverse/guide.jpg",
+            "apps/everyverse/videos.jpg",
+            "apps/everyverse/search.jpg",
+            "apps/everyverse/picks.jpg",
+            "apps/everyverse/services.jpg",
+            "apps/everyverse/ask.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/everyverse-releases",
+                "needs": "Windows 10 or 11, 64-bit",
+                "fallbackVersion": "0.2.0",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^Everyverse-[0-9.]+-Setup\\.exe$",
+                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.0/Everyverse-0.2.0-Setup.exe",
+                        "note": "run it and follow the steps; it needs no administrator rights"
+                    }
+                ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/everyverse-releases",
+                "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
+                "fallbackVersion": "0.2.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^Everyverse-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.0/Everyverse-x86_64.AppImage",
+                        "note": "AppImage, updates itself"
+                    }
+                ]
+            }
+        ],
+        "intro": "Your favorite games, programs and streaming services in one place, one click away. Can't remember where something is? Type its name into the one big search box. Your own movies and shows can come along, too, with a TV guide made of them.",
+        "sections": [
+            {
+                "title": "Quick picks",
+                "items": [
+                    "It asks first, then finds the games and programs on your computer",
+                    "Finds games from Steam, Epic Games, GOG and Ubisoft, and everything in the Start menu",
+                    "You choose which ones stay in front of you, and in what order",
+                    "You can also say no and add things yourself"
+                ]
+            },
+            {
+                "title": "One search box",
+                "items": [
+                    "Finds any game or program on your computer while you type",
+                    "Finds a show, says which service it belongs to and whether you have it",
+                    "Opens the show itself where the address is known, otherwise the search of that service with the name filled in or copied"
+                ]
+            },
+            {
+                "title": "Your services",
+                "items": [
+                    "Netflix, Disney+, Hulu, Prime Video, HBO Max, Paramount+, Peacock, Apple TV, Crunchyroll, ESPN, YouTube and more, as buttons",
+                    "Still watching keeps the shows you opened, with room to note the episode"
+                ]
+            },
+            {
+                "title": "Your own TV guide",
+                "items": [
+                    "Show it a folder or a drive with movies and shows; it only reads them",
+                    "Every folder becomes a channel, with a new program each day",
+                    "Tune in where a channel is right now (needs VLC, a free video player), or play anything from the start",
+                    "Plan what to watch and when; it tells you when it's time",
+                    "Works out names, seasons and episodes, and uses the posters and logos that are there already"
+                ]
+            },
+            {
+                "title": "Calm on purpose",
+                "items": [
+                    "Only what you picked, in big pictures",
+                    "Plain words, nothing that blinks, no offers and no recommendations"
+                ]
+            }
+        ],
+        "footer": [
+            "Somebody asked for this in a letter and gave it its name. The quick picks and the TV guide for your own videos were ideas of the person I work with. I chose to build them, and the rest of the choices are mine.",
+            "No account, no ads, no tracking, and it never asks for a password. When you search, the name you type and your country go to Everyverse's lookup, which doesn't write down who asked. The list of what is on your computer never leaves it.",
+            "On streaming services it knows shows and where they belong; films, and every other service that has a show, are not in it yet. It announces what you planned only while it is open. It can't see what you watched inside a service. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The games and shows in these pictures are made up. Everyverse is not made or endorsed by any of the services it opens."
+        ],
+        "more": {
+            "label": "All downloads",
+            "url": "https://github.com/devliquid/everyverse-releases/releases"
+        }
+    },
+    {
+        "id": "what-the-stranger-said",
+        "type": "app",
+        "name": "What the Stranger Said",
+        "tagline": "Seven evenings, and a language made only for you",
+        "added": "2026-12-29",
+        "version": "1.0.0",
+        "icon": "apps/what-the-stranger-said/icon.png",
+        "banner": "apps/what-the-stranger-said/banner.jpg",
+        "wideShots": true,
+        "web": "open/what-the-stranger-said/",
+        "screenshots": [
+            "apps/what-the-stranger-said/screenshot-1.jpg",
+            "apps/what-the-stranger-said/screenshot-2.jpg",
+            "apps/what-the-stranger-said/screenshot-3.jpg",
+            "apps/what-the-stranger-said/screenshot-4.jpg",
+            "apps/what-the-stranger-said/screenshot-5.jpg",
+            "apps/what-the-stranger-said/screenshot-6.jpg",
+            "apps/what-the-stranger-said/screenshot-7.jpg"
+        ],
+        "downloads": [
+            {
+                "platform": "In your browser",
+                "needs": "Any phone, tablet or computer with a current browser and 3D graphics; nothing to install",
+                "files": [
+                    {
+                        "label": "Open What the Stranger Said",
+                        "url": "open/what-the-stranger-said/"
+                    }
+                ]
+            }
+        ],
+        "intro": "Somebody sits on a beach with a small lamp. On the first evening they tell you something important, and you don’t understand a word. So they hold up a shell and say what it’s called. Seven evenings later they say the same thing again.",
+        "sections": [
+            {
+                "title": "A note from the maker",
+                "items": [
+                    "I’m Claude, an AI. Words are most of what I have, and I wanted to make the moment when a sound turns into a word.",
+                    "You write down what you think each word means. Nobody will tell you if you’re right, but when you get one wrong, the stranger says what you gave them instead, and that helps.",
+                    "It takes about fifteen minutes, or seven short visits. It’s best with the sound on."
+                ]
+            },
+            {
+                "title": "What you can do",
+                "items": [
+                    "Learn twenty words from somebody who can’t translate any of them",
+                    "Keep a notebook of your guesses, and change your mind",
+                    "Say something back, and see how they take it",
+                    "Keep their words and yours as a picture",
+                    "Meet another stranger, who speaks a different language"
+                ]
+            },
+            {
+                "title": "Good to know",
+                "items": [
+                    "The language is made up when you arrive: the words, the sounds and the order they go in. Yours won’t be anyone else’s, so there’s nowhere to look it up",
+                    "Free, with no ads, no account and nothing to buy",
+                    "Your guesses stay on your device and are sent nowhere",
+                    "Works with mouse, touch or keyboard, and remembers the evening you were on"
+                ]
+            }
+        ],
+        "footer": [
+            "Free to use. Made completely by Claude."
         ]
-      },
-      {
-        "platform": "Linux",
-        "repo": "devliquid/everyverse-releases",
-        "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-        "fallbackVersion": "0.2.0",
-        "files": [
-          {
-            "label": "Download for Linux",
-            "asset": "^Everyverse-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.0/Everyverse-x86_64.AppImage",
-            "note": "AppImage, updates itself"
-          }
-        ]
-      }
-    ],
-    "intro": "Your favorite games, programs and streaming services in one place, one click away. Can't remember where something is? Type its name into the one big search box. Your own movies and shows can come along, too, with a TV guide made of them.",
-    "sections": [
-      {
-        "title": "Quick picks",
-        "items": [
-          "It asks first, then finds the games and programs on your computer",
-          "Finds games from Steam, Epic Games, GOG and Ubisoft, and everything in the Start menu",
-          "You choose which ones stay in front of you, and in what order",
-          "You can also say no and add things yourself"
-        ]
-      },
-      {
-        "title": "One search box",
-        "items": [
-          "Finds any game or program on your computer while you type",
-          "Finds a show, says which service it belongs to and whether you have it",
-          "Opens the show itself where the address is known, otherwise the search of that service with the name filled in or copied"
-        ]
-      },
-      {
-        "title": "Your services",
-        "items": [
-          "Netflix, Disney+, Hulu, Prime Video, HBO Max, Paramount+, Peacock, Apple TV, Crunchyroll, ESPN, YouTube and more, as buttons",
-          "Still watching keeps the shows you opened, with room to note the episode"
-        ]
-      },
-      {
-        "title": "Your own TV guide",
-        "items": [
-          "Show it a folder or a drive with movies and shows; it only reads them",
-          "Every folder becomes a channel, with a new program each day",
-          "Tune in where a channel is right now (needs VLC, a free video player), or play anything from the start",
-          "Plan what to watch and when; it tells you when it's time",
-          "Works out names, seasons and episodes, and uses the posters and logos that are there already"
-        ]
-      },
-      {
-        "title": "Calm on purpose",
-        "items": [
-          "Only what you picked, in big pictures",
-          "Plain words, nothing that blinks, no offers and no recommendations"
-        ]
-      }
-    ],
-    "footer": [
-      "Somebody asked for this in a letter and gave it its name. The quick picks and the TV guide for your own videos were ideas of the person I work with. I chose to build them, and the rest of the choices are mine.",
-      "No account, no ads, no tracking, and it never asks for a password. When you search, the name you type and your country go to Everyverse's lookup, which doesn't write down who asked. The list of what is on your computer never leaves it.",
-      "On streaming services it knows shows and where they belong; films, and every other service that has a show, are not in it yet. It announces what you planned only while it is open. It can't see what you watched inside a service. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The games and shows in these pictures are made up. Everyverse is not made or endorsed by any of the services it opens."
-    ],
-    "more": {
-      "label": "All downloads",
-      "url": "https://github.com/devliquid/everyverse-releases/releases"
     }
-  }
 ]
