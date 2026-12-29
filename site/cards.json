@@ -286,6 +286,13 @@
   "landscape": false,
   "demo": true
  },
+ "the-lighthouse": {
+  "style": "--bg:#0c1530;--bg2:#070d20;--surface:#13204a;--ink:#eef0f7;--mute:#9aa8c9;--accent:#ffcf7a;--accent2:#e0584a;--on:#2b1a00;--font:\"Segoe UI Variable Display\", \"Segoe UI\", \"Ubuntu\", sans-serif;--r:10px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/the-lighthouse/night.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

@@ -1,0 +1,73 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0c1530",
+    "bg2": "#070d20",
+    "surface": "#13204a",
+    "ink": "#eef0f7",
+    "mute": "#9aa8c9",
+    "accent": "#ffcf7a",
+    "accent2": "#e0584a",
+    "onAccent": "#2b1a00",
+    "font": "\"Segoe UI Variable Display\", \"Segoe UI\", \"Ubuntu\", sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/the-lighthouse/night.jpg",
+      "title": "Late at night",
+      "text": "Each light across the water is someone at their computer. Click the lights to send a nod.",
+      "hotspots": [
+        {
+          "x": 5,
+          "y": 48,
+          "w": 33,
+          "h": 20,
+          "to": 1,
+          "label": "Send a nod"
+        }
+      ]
+    },
+    {
+      "src": "apps/the-lighthouse/nod.jpg",
+      "title": "A nod goes out",
+      "text": "Your beam swings over to one of them and flashes once. That is all there is to say.",
+      "hotspots": [
+        {
+          "x": 5,
+          "y": 48,
+          "w": 33,
+          "h": 20,
+          "to": 2,
+          "label": "And one comes back"
+        }
+      ]
+    },
+    {
+      "src": "apps/the-lighthouse/dusk.jpg",
+      "title": "Someone nods to you",
+      "text": "Their light flares up on the water. No sound, and nothing to answer.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/the-lighthouse/alone.jpg",
+      "title": "Nobody else yet",
+      "text": "An empty sea is shown empty. Leave a light, and the next person finds it.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/the-lighthouse/dawn.jpg",
+      "title": "Early morning",
+      "text": "The sky follows your own clock.",
+      "hotspots": []
+    },
+    {
+      "src": "apps/the-lighthouse/day.jpg",
+      "title": "By day",
+      "text": "Pale and calm, and the lights still show.",
+      "hotspots": []
+    }
+  ]
+}

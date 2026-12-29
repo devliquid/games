@@ -2845,5 +2845,83 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/whisk-and-tell-releases/releases"
     }
+  },
+  {
+    "id": "the-lighthouse",
+    "name": "The Lighthouse",
+    "tagline": "A quiet coast where every light is someone at work",
+    "added": "2026-12-29",
+    "icon": "apps/the-lighthouse/icon.png",
+    "banner": "apps/the-lighthouse/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/the-lighthouse/night.jpg",
+      "apps/the-lighthouse/nod.jpg",
+      "apps/the-lighthouse/dusk.jpg",
+      "apps/the-lighthouse/alone.jpg",
+      "apps/the-lighthouse/dawn.jpg",
+      "apps/the-lighthouse/day.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/the-lighthouse-releases",
+        "needs": "Windows 10 or 11, 64-bit, and an internet connection",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^The-Lighthouse-[0-9.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/the-lighthouse-releases/releases/download/v0.1.0/The-Lighthouse-0.1.0-Setup.exe",
+            "note": "run it and follow the steps; it needs no administrator rights"
+          }
+        ]
+      }
+    ],
+    "intro": "Working late, and it feels like you're the only one? The Lighthouse puts a small 3D coast on your desktop. Every lit window and every boat is a real person who is at their computer right now. No names, no chat, nothing to answer: just company.",
+    "sections": [
+      {
+        "title": "Every light is a person",
+        "items": [
+          "A light comes on when someone uses their keyboard or mouse, and goes out after three quiet minutes",
+          "It never invents people: when nobody else is there, the sea is empty",
+          "Rest the mouse on the picture to see how many are at work"
+        ]
+      },
+      {
+        "title": "Send a silent nod",
+        "items": [
+          "Click the picture, or one light, and your beam swings over and flashes at that person",
+          "They see your light flare. No sound, no pop-up, no reply needed",
+          "If they are busy, it waits until they look",
+          "If nobody is there, your nod waits up to 12 hours for the next person"
+        ]
+      },
+      {
+        "title": "A picture that lives",
+        "items": [
+          "Night, dawn, day and dusk follow your clock",
+          "The moon shows tonight's real phase",
+          "Move the mouse over it to look around a little"
+        ]
+      },
+      {
+        "title": "Stays out of the way",
+        "items": [
+          "Sits on the desktop behind your windows, or always in front: you choose",
+          "Four sizes, and you can drag it anywhere",
+          "Stops drawing while it is covered or a game fills the screen",
+          "Keep your own light off and only watch, if you like"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. It sends only: light on, light off, your nods, and that it is still connected. Never your name, what you type or where you are. As with every website, the server sees your internet address while you are connected; it is not kept.",
+      "It is brand new, so the sea may be quiet at first. The people in these pictures are made up; the coast is drawn by the program. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/the-lighthouse-releases/releases"
+    }
   }
 ]
