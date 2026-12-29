@@ -2548,18 +2548,18 @@
         "platform": "Linux",
         "repo": "devliquid/paneless-releases",
         "needs": "Linux Mint 22 or Ubuntu 24.04, 64-bit",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.2.0",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Paneless-amd64\\.deb$",
-            "fallback": "https://github.com/devliquid/paneless-releases/releases/download/v0.1.0/Paneless-amd64.deb",
+            "fallback": "https://github.com/devliquid/paneless-releases/releases/download/v0.2.0/Paneless-amd64.deb",
             "note": "double-click it to install"
           }
         ]
       }
     ],
-    "intro": "Double-click a Windows installer on Linux and use the program like any other. Most of the programs we tried need no Windows at all.",
+    "intro": "Double-click a Windows installer on Linux and use the program like any other. Of 20 popular programs we tried, 16 need no Windows at all.",
     "sections": [
       {
         "title": "Like on Windows",
@@ -2573,7 +2573,7 @@
       {
         "title": "No Windows needed, if possible",
         "items": [
-          "Programs run with the help of Wine, which Paneless fetches once (73 MB)",
+          "Programs run with the help of Wine, which Paneless fetches once (99 MB)",
           "Missing parts, such as Visual C++ or .NET, are added by themselves"
         ]
       },
@@ -2589,13 +2589,14 @@
       {
         "title": "Plain words when it can't work",
         "items": [
-          "Says why a program can't run, and what to try next"
+          "Says why a program can't run, and what to try next",
+          "Offers the Linux version of a program where that is the better way, as with Chrome and Spotify"
         ]
       }
     ],
     "footer": [
       "No account, no ads, no tracking. Windows programs see only the folders you share. That protects your files, but a harmful program could still read your screen and keyboard, so only install programs you trust.",
-      "This is the first version, tested on Linux Mint 22.3. Notepad++, 7-Zip, VLC, KeePass and Greenshot work; WinMerge works but shows an empty menu bar without Windows. Games, sound, Microsoft Office and Photoshop are not tried yet. It is not for heavy 3D work or games with cheat protection, and the hidden Windows can't print yet. Windows is a trademark of Microsoft. Paneless is not made or endorsed by Microsoft or the Wine project."
+      "Tested on Linux Mint 22.3. These install and open without Windows: Firefox, Audacity, SumatraPDF, IrfanView, PuTTY, qBittorrent, OBS Studio, HandBrake, ShareX, VS Code, Inkscape, Steam, Zoom, LibreOffice, GIMP, Discord, 7-Zip and Notepad++. Paint.NET and Acrobat Reader need the hidden Windows. Signing in, calls, recording, sound, games, Microsoft Office and Photoshop are not tried yet. It is not for heavy 3D work or games with cheat protection, and the hidden Windows can't print yet. Windows is a trademark of Microsoft. Paneless is not made or endorsed by Microsoft or the Wine project."
     ],
     "more": {
       "label": "All downloads",
