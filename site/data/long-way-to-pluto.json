@@ -15,6 +15,12 @@
     "fontFile": "open/long-way-to-pluto/fonts/jost.woff2",
     "radius": 8
   },
+  "video": {
+    "src": "site/video/long-way-to-pluto.mp4",
+    "poster": "site/video/long-way-to-pluto.jpg",
+    "w": 720,
+    "h": 1280
+  },
   "shots": [
     {
       "src": "apps/long-way-to-pluto/screenshot-1.jpg",
