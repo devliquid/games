@@ -2923,5 +2923,96 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/the-lighthouse-releases/releases"
     }
+  },
+  {
+    "id": "snapwick",
+    "name": "Snapwick",
+    "tagline": "Pick a part of your screen, draw on it, share it",
+    "added": "2026-12-29",
+    "icon": "apps/snapwick/icon.png",
+    "banner": "apps/snapwick/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/snapwick/pick.jpg",
+      "apps/snapwick/draw.jpg",
+      "apps/snapwick/blur.jpg",
+      "apps/snapwick/link.jpg",
+      "apps/snapwick/history.jpg",
+      "apps/snapwick/settings.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/snapwick-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.1",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Snapwick-Setup-x64\\.exe$",
+            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.1/Snapwick-Setup-x64.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/snapwick-releases",
+        "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
+        "fallbackVersion": "0.1.1",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^Snapwick-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.1/Snapwick-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      }
+    ],
+    "intro": "Press Print Screen and drag over what you want to show. Draw an arrow, blur what is private, then copy it, save it or send a link.",
+    "sections": [
+      {
+        "title": "Pick",
+        "items": [
+          "Print Screen opens it, or choose another key",
+          "Drag over any part of the screen, then move it or change its size",
+          "Hold Ctrl while you drag, and it is copied at once"
+        ]
+      },
+      {
+        "title": "Draw on it",
+        "items": [
+          "Pen, line, arrow, rectangle, highlighter and text, in any color",
+          "Blur what nobody should read",
+          "Undo and redo, right on the screen or later in the editor"
+        ]
+      },
+      {
+        "title": "Use it",
+        "items": [
+          "Copy it, print it, or save it as PNG, JPG or BMP",
+          "Upload it and get a link that is copied for you",
+          "Share the link on X, Facebook, Reddit or Pinterest, or by email",
+          "Look for similar pictures with Google"
+        ]
+      },
+      {
+        "title": "Find it again",
+        "items": [
+          "Past screenshots stay on your computer, as many as you choose, or none",
+          "Give them a name, open them in the editor, copy the link again",
+          "Take an uploaded picture off the web whenever you like"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. A screenshot leaves your computer only when you upload or share it, or look for similar pictures. Anyone who has the link can see an uploaded picture. Snapwick looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. Tested on Linux Mint with Xfce; on Wayland, the desktop may ask you before each screenshot. The desktop in these pictures is made up."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/snapwick-releases/releases"
+    }
   }
 ]

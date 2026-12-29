@@ -1,0 +1,100 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#171a20",
+    "bg2": "#0f1115",
+    "surface": "#20242c",
+    "ink": "#eef1f6",
+    "mute": "#a2abb9",
+    "accent": "#ff8a3d",
+    "accent2": "#ffdf8a",
+    "onAccent": "#2a1200",
+    "font": "\"Segoe UI Variable Display\", \"Segoe UI\", \"Ubuntu\", sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/snapwick/pick.jpg",
+      "title": "Drag over what you want",
+      "text": "The rest of the screen goes dark. The tools appear next to your pick.",
+      "hotspots": [
+        {
+          "x": 66.8,
+          "y": 49,
+          "w": 3.2,
+          "h": 5,
+          "to": 1,
+          "label": "Draw on it"
+        }
+      ]
+    },
+    {
+      "src": "apps/snapwick/draw.jpg",
+      "title": "Draw on it",
+      "text": "A box, an arrow, a few words, a highlighter. Undo takes back the last one.",
+      "hotspots": [
+        {
+          "x": 66.8,
+          "y": 62,
+          "w": 3.2,
+          "h": 5,
+          "to": 2,
+          "label": "Blur something"
+        }
+      ]
+    },
+    {
+      "src": "apps/snapwick/blur.jpg",
+      "title": "Blur what is private",
+      "text": "The card number is gone from the picture, not just covered.",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 83,
+          "w": 3,
+          "h": 5,
+          "to": 3,
+          "label": "Upload it"
+        }
+      ]
+    },
+    {
+      "src": "apps/snapwick/link.jpg",
+      "title": "The link is copied",
+      "text": "Paste it anywhere. It opens for anyone you give it to.",
+      "hotspots": [
+        {
+          "x": 71,
+          "y": 88.5,
+          "w": 28,
+          "h": 8,
+          "to": 4,
+          "label": "See it later"
+        }
+      ]
+    },
+    {
+      "src": "apps/snapwick/history.jpg",
+      "title": "Past screenshots",
+      "text": "They stay on your computer. Name them, open them again, or take one off the web.",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 79,
+          "w": 8.2,
+          "h": 3.4,
+          "to": 5,
+          "label": "And the settings"
+        }
+      ]
+    },
+    {
+      "src": "apps/snapwick/settings.jpg",
+      "title": "Your choice",
+      "text": "Start it with the computer or not, and how many past screenshots to keep.",
+      "hotspots": []
+    }
+  ]
+}

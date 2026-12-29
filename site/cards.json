@@ -293,6 +293,13 @@
   "landscape": false,
   "demo": true
  },
+ "snapwick": {
+  "style": "--bg:#171a20;--bg2:#0f1115;--surface:#20242c;--ink:#eef1f6;--mute:#a2abb9;--accent:#ff8a3d;--accent2:#ffdf8a;--on:#2a1200;--font:\"Segoe UI Variable Display\", \"Segoe UI\", \"Ubuntu\", sans-serif;--r:10px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/snapwick/pick.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",
