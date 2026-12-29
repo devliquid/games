@@ -298,6 +298,20 @@
                         "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.3.0/Blockyonder-0.3.0-win-x64.zip"
                     }
                 ]
+            },
+            {
+                "platform": "Linux",
+                "repo": "devliquid/blockyonder-releases",
+                "needs": "64-bit Linux with a graphics card, Vulkan or OpenGL 4.5",
+                "fallbackVersion": "0.3.0",
+                "files": [
+                    {
+                        "label": "Download for Linux",
+                        "asset": "^Blockyonder-[0-9.]+-x86_64\\.AppImage$",
+                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.3.0/Blockyonder-0.3.0-x86_64.AppImage",
+                        "note": "AppImage for any distro: make it runnable, then double-click it"
+                    }
+                ]
             }
         ]
     }
