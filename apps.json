@@ -2725,31 +2725,35 @@
     "banner": "apps/whisk-and-tell/banner.jpg",
     "screenshots": [
       "apps/whisk-and-tell/home.jpg",
-      "apps/whisk-and-tell/people.jpg",
-      "apps/whisk-and-tell/check.jpg",
-      "apps/whisk-and-tell/oats.jpg",
-      "apps/whisk-and-tell/say.jpg",
-      "apps/whisk-and-tell/draft.jpg",
+      "apps/whisk-and-tell/all.jpg",
+      "apps/whisk-and-tell/table.jpg",
       "apps/whisk-and-tell/recipe.jpg",
+      "apps/whisk-and-tell/ingredients.jpg",
+      "apps/whisk-and-tell/kitchen.jpg",
+      "apps/whisk-and-tell/week.jpg",
+      "apps/whisk-and-tell/list.jpg",
+      "apps/whisk-and-tell/draft.jpg",
+      "apps/whisk-and-tell/private.jpg",
+      "apps/whisk-and-tell/people.jpg",
       "apps/whisk-and-tell/cook.jpg",
       "apps/whisk-and-tell/desktop-home.jpg",
-      "apps/whisk-and-tell/desktop-recipe.jpg"
+      "apps/whisk-and-tell/desktop-week.jpg"
     ],
     "online": {
       "url": "https://whisk-and-tell.games-scores.workers.dev",
-      "note": "Any phone or computer, nothing to install: more than 650 recipes, shared by everybody. Add your own with pictures, and rate the others."
+      "note": "Any phone or computer, nothing to install: more than 3,000 recipes, shared by everybody. Add your own with pictures, and rate the others."
     },
     "downloads": [
       {
         "platform": "Android",
         "repo": "devliquid/whisk-and-tell-releases",
         "needs": "Android 8 or newer",
-        "fallbackVersion": "0.2.0",
+        "fallbackVersion": "0.3.0",
         "files": [
           {
             "label": "Download for Android",
             "asset": "^Whisk-and-Tell-[0-9.]+\\.apk$",
-            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.2.0/Whisk-and-Tell-0.2.0.apk",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.0/Whisk-and-Tell-0.3.0.apk",
             "note": "APK: open it on your phone and allow the install"
           }
         ]
@@ -2758,12 +2762,12 @@
         "platform": "Windows",
         "repo": "devliquid/whisk-and-tell-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.2.0",
+        "fallbackVersion": "0.3.0",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Whisk-and-Tell-Setup-.*\\.exe$",
-            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.2.0/Whisk-and-Tell-Setup-0.2.0.exe",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.0/Whisk-and-Tell-Setup-0.3.0.exe",
             "note": "the speech model comes with it"
           }
         ]
@@ -2772,69 +2776,69 @@
         "platform": "Linux",
         "repo": "devliquid/whisk-and-tell-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.2.0",
+        "fallbackVersion": "0.3.0",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Whisk-and-Tell-.*x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.2.0/Whisk-and-Tell-0.2.0-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.0/Whisk-and-Tell-0.3.0-x86_64.AppImage",
             "note": "AppImage for any distro: make it executable and open it"
           }
         ]
       }
     ],
-    "intro": "Sam can't have gluten and Ana doesn't eat meat. So what's for dinner? Tap who is eating, and every recipe sorts itself: what fits, what to check first, and what is not for this table.",
+    "intro": "Sam can't have gluten and Ana doesn't eat meat. So what's for dinner? Tap who is eating, and every recipe sorts itself. Say what is in your kitchen, plan the week, and take one shopping list to the store.",
     "sections": [
       {
-        "title": "For everyone at the table",
+        "title": "Your book, and everybody's",
         "items": [
-          "Add your people once, with their allergies and what they won’t eat",
-          "Every recipe tells you who it works for, and names the ingredient that is the reason",
-          "When a brand or an unknown word could matter, it says “Check first” instead of guessing",
-          "Teach it a word once and it remembers"
+          "Your own recipes are private and stay on your device",
+          "Look around in everybody's book: more than 3,000 recipes to browse, search and rate",
+          "Keep the ones you like in your own book, where they also work without internet",
+          "Share one of yours only if you want to, and take it back whenever you like"
         ]
       },
       {
-        "title": "Shelves that fill themselves",
+        "title": "From “what sounds good?” to the store",
         "items": [
-          "Delicious, not healthy",
-          "Eat healthy",
-          "Lactose intolerant and food allergies",
-          "Vegetarian and vegan",
-          "Favorites and your own recipes"
+          "Browse by breakfast, lunch, dinner, soups, breads, desserts and more, or press “Surprise me”",
+          "My kitchen: say what you have and see what you can cook with it",
+          "My week: pick a few dinners and get one shopping list, sorted by the aisles of a store",
+          "Never heard of an ingredient? Tap it to learn what it is and where to find it"
+        ]
+      },
+      {
+        "title": "For everyone at the table",
+        "items": [
+          "Add your people once, with their allergies and what they won’t eat, even a single food like raw onions",
+          "Every recipe tells you who it works for, and names the ingredient that is the reason",
+          "It suggests swaps, and says when to set a portion apart",
+          "When a brand or an unknown word could matter, it says “Check first” instead of guessing"
         ]
       },
       {
         "title": "Add a recipe your way",
         "items": [
           "Say it, and it writes down the ingredients, amounts and steps",
-          "Give it the address of a web page; its photo comes along for your own book",
-          "Paste it or type it",
+          "Give it a web page or a cooking video",
+          "Paste it or type it, and add your own picture",
           "22 recipes to start with, all written for this app"
-        ]
-      },
-      {
-        "title": "Photos",
-        "items": [
-          "A large photo on top of the recipe, full screen with one press",
-          "Take it with the phone’s camera, or choose one you have"
         ]
       },
       {
         "title": "In the kitchen",
         "items": [
           "One large step at a time, and the screen stays on",
-          "Timers from the times in the recipe",
-          "Voice commands: “next”, “back”, “repeat”, “ingredients”, “start timer”",
-          "Reads the steps aloud",
-          "More or fewer servings, and the amounts change along"
+          "Cups or grams, and more or fewer servings",
+          "Timers, reading aloud, and voice commands like “next” and “start timer”",
+          "How long the leftovers keep"
         ]
       }
     ],
     "footer": [
       "The app reads the words in a recipe. It cannot know your brands, traces from a factory or a shared cutting board. “Nothing found” never means “safe”: with an allergy, always read the labels yourself.",
-      "No account, no ads, no tracking. Your recipes and names stay on your device. On a computer, your voice is turned into words without internet; on a phone, the phone’s own speech recognition does it.",
-      "It is a young app and works in English only. Phones and computers don’t share a book by themselves yet: save it to a file and open that on the other one. The Windows installer is not signed, so Windows may show a notice the first time."
+      "No account, no ads, no tracking. Your recipes, names, kitchen and lists stay on your device; a recipe only goes to everybody's book when you press the button for it. Everybody's book needs the internet. On a computer, your voice is turned into words without internet; on a phone, the phone’s own speech recognition does it.",
+      "It is a young app and works in English only. Phones and computers don’t share your own book by themselves yet: save it to a file and open that on the other one. The Windows installer is not signed, so Windows may show a notice the first time."
     ],
     "more": {
       "label": "All downloads",
