@@ -31,10 +31,18 @@ function dlCard(a, d, di) {
     <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
     ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}${d.guide ? `<p class="more"><a href="${esc(d.guide.url)}">${esc(d.guide.label)}</a></p>` : ''}</div>`;
 }
-// Cubby installs everything that has a Windows or Linux version. Only shown on those computers.
+// Cubby installs everything that has a version for this computer. The button opens the program's page in Cubby;
+// a page can't know whether Cubby is there, so a hint comes up when nothing took the visitor away.
 const onPC = /Windows NT|Linux/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent);
-const cubbyLine = a => onPC && a.id !== 'cubby' && (a.downloads || []).some(d => /^(Windows|Linux)/.test(d.platform))
-  ? `<p class="viacubby"><img src="apps/cubby/icon.png" alt="" width="30" height="30"><span>Or get it with <a href="app/cubby/">Cubby</a>, our free program that installs and updates all our games and apps.</span></p>` : '';
+const cubbyLine = a => onPC && a.id !== 'cubby' && (a.downloads || []).some(d => d.platform.startsWith(/Windows/.test(navigator.userAgent) ? 'Windows' : 'Linux'))
+  ? `<div class="viacubby"><a class="btn" href="cubby://open/${esc(a.id)}" data-cubby><img src="apps/cubby/icon.png" alt="" width="26" height="26">Open in Cubby</a><p>New here? <a href="app/cubby/">Get Cubby</a>, our free program that installs and updates all our games and apps.</p><p class="nocubby" role="status"></p></div>` : '';
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-cubby]'); if (!b) return;
+  const p = b.parentNode.querySelector('.nocubby'); p.textContent = '';
+  let left = false; const gone = () => { left = true; };
+  addEventListener('blur', gone, { once: true });
+  setTimeout(() => { removeEventListener('blur', gone); if (!left) p.innerHTML = 'Did nothing open? <a href="app/cubby/">Get Cubby</a> first. If you have it already, open it and update it: this button needs version 0.1.2 or newer.'; }, 2500);
+});
 function wireDownloads(a) {
   for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {
     releaseOf(d.repo).then(rel => d.files.forEach((f, fi) => {

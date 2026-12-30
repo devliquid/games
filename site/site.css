@@ -111,7 +111,8 @@ section.block>p.sub,.sechead p{margin:0 0 20px;color:var(--mute)}
 .dl>div{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px}
 .dl h3{margin:0;font-size:16px}
 .dl p{margin:0;font-size:13px;color:var(--mute)}
-.viacubby{display:flex;align-items:center;gap:12px;margin:-6px 0 22px;font-size:16px}.viacubby img{flex:none;border-radius:7px}
+.viacubby{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:-6px 0 22px;font-size:16px}.viacubby p{flex:1 1 260px;margin:0}.viacubby .nocubby{flex-basis:100%}.viacubby .nocubby:empty{display:none}
+.viacubby .btn{display:inline-flex;align-items:center;gap:10px;flex:none;border-radius:10px;background:#ffcf5c;color:#2a2105;box-shadow:none}.viacubby .btn:hover{filter:brightness(1.08)}.viacubby .btn img{border-radius:6px}
 .dl p.more{display:flex;flex-direction:column;gap:3px;font-size:14px}
 
 /* "works with" table */
