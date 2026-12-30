@@ -3047,20 +3047,6 @@
         ]
       },
       {
-        "platform": "Mac",
-        "repo": "devliquid/whittlecut-releases",
-        "needs": "a Mac with M1 or newer and macOS 11 or newer. The version for Intel Macs follows soon",
-        "fallbackVersion": "0.3.2",
-        "files": [
-          {
-            "label": "Download for Apple chips",
-            "asset": "^Whittlecut-[\\d.]+-mac-apple\\.dmg$",
-            "fallback": "https://github.com/devliquid/whittlecut-releases/releases/download/v0.3.2/Whittlecut-0.3.2-mac-apple.dmg",
-            "note": "M1 and newer"
-          }
-        ]
-      },
-      {
         "platform": "Linux",
         "repo": "devliquid/whittlecut-releases",
         "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
@@ -3075,6 +3061,10 @@
         ]
       }
     ],
+    "soon": {
+      "platform": "Mac",
+      "note": "Mac version coming soon."
+    },
     "intro": "Cut away what you don’t want and keep the rest in its original quality, in seconds. Or turn a big video into a small one that plays anywhere.",
     "sections": [
       {
@@ -3119,7 +3109,7 @@
     ],
     "footer": [
       "No account, no ads, no tracking. Everything happens on your computer, and your original files are never changed. Whittlecut looks for a new version by itself (you can turn that off), and every update is checked before it is installed. If you want the x264 and x265 encoders as well, Settings shows how to add them.",
-      "The files are not signed, so Windows and Mac show a notice the first time. This is a young program. The Mac versions passed their tests on rented Macs, but nobody has used them for real yet. Please say so through Requests if something does not work with one of your videos."
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. This is a young program. Please say so through Requests if something does not work with one of your videos."
     ],
     "more": {
       "label": "All downloads",
