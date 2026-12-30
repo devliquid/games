@@ -105,6 +105,7 @@ function gamePage(g, data, games) {
 
   ${pc ? `<section class="block" id="get"><h2>Get ${esc(g.name)}</h2><p class="sub">Free, with no ads and nothing to buy. It keeps itself up to date.</p>
     <div class="dl">${g.downloads.map((d, di) => dlCard(g, d, di)).join('')}</div>
+    ${cubbyLine(g)}
     ${helpBoxes(g)}</section>` : ''}
 
   ${scores ? `<section class="block" id="scores"><h2>🏆 Scoreboard</h2>
@@ -263,6 +264,7 @@ function appPage(a, data, apps) {
 
   <section class="block" id="get"><h2>${a.web ? 'Open' : 'Get'} ${esc(a.name)}</h2><p class="sub">${a.web ? 'Free, with no ads and no account. Nothing to install: it runs in your browser.' : 'Free, with no ads and no account. It keeps itself up to date.'}</p>
     <div class="dl">${(a.downloads || []).map((d, di) => dlCard(a, d, di)).join('')}${a.soon ? `<div><h3>${esc(a.soon.platform)}</h3><p>${esc(a.soon.note)}</p></div>` : ''}${a.online ? `<div><h3>Online</h3><a class="btn" href="${esc(a.online.url)}" target="_blank" rel="noopener">🌐 Open it online</a><p>${esc(a.online.note)}</p></div>` : ''}</div>
+    ${cubbyLine(a)}
     ${helpBoxes(a)}
     ${a.changes ? '<details class="fold" id="changes" hidden></details>' : ''}
     ${(a.footer || []).map(f => `<p class="fine">${esc(f)}</p>`).join('')}

@@ -50,7 +50,7 @@ function search() {
   const q = box.value.trim().toLowerCase(), words = q.split(/\s+/), found = $('found'), url = new URL(location.href);
   if (q) url.searchParams.set('q', box.value.trim()); else url.searchParams.delete('q');
   history.replaceState(null, '', url);
-  $('page').hidden = !!q; if ($('doors')) $('doors').hidden = !!q; found.hidden = !q; if (!q) return;
+  $('page').hidden = !!q; if ($('doors')) $('doors').hidden = !!q; if ($('cubby')) $('cubby').hidden = !!q; found.hidden = !q; if (!q) return;
   const name = t => words.every(w => t.x.name.toLowerCase().includes(w)) ? 0 : 1, order = [...all].sort((a, b) => (b === HERE) - (a === HERE));
   found.innerHTML = order.map(k => {
     const l = things.filter(t => t.kind === k && words.every(w => t.words.includes(w))).sort((a, b) => name(a) - name(b));

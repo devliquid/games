@@ -31,6 +31,10 @@ function dlCard(a, d, di) {
     <p data-dl-meta="${esc(a.id)}|${di}">${meta}</p>
     ${rest.length ? `<p class="more">${rest.map((f, i) => `<a data-dl="${id(i + 1)}" href="${href(f)}">${esc(f.label)}</a>`).join('')}</p>` : ''}${d.guide ? `<p class="more"><a href="${esc(d.guide.url)}">${esc(d.guide.label)}</a></p>` : ''}</div>`;
 }
+// Cubby installs everything that has a Windows or Linux version. Only shown on those computers.
+const onPC = /Windows NT|Linux/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent);
+const cubbyLine = a => onPC && a.id !== 'cubby' && (a.downloads || []).some(d => /^(Windows|Linux)/.test(d.platform))
+  ? `<p class="viacubby"><img src="apps/cubby/icon.png" alt="" width="30" height="30"><span>Or get it with <a href="app/cubby/">Cubby</a>, our free program that installs and updates all our games and apps.</span></p>` : '';
 function wireDownloads(a) {
   for (const [di, d] of (a.downloads || []).entries()) if (d.repo) {
     releaseOf(d.repo).then(rel => d.files.forEach((f, fi) => {

@@ -17,6 +17,8 @@
     const to = { '#games': 'games/', '#apps': 'apps/', '#claude': 'claude/', '#requests': 'requests/', '#install-base': 'app/breaker-40-cb/' }[h] || (h.startsWith('#app-') ? `app/${h.slice(5)}/` : null);
     if (to) location.replace(to);
   })();
+  // Cubby is for Windows and Linux computers: other visitors don't see its banner
+  if (/Windows NT|Linux/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent)) document.documentElement.classList.add('pc');
 </script>
 <link rel="stylesheet" href="site/site.css">
 <style id="cardfonts"></style>
@@ -29,6 +31,10 @@
     <p>Little games and handy apps, made for friends and family. Play right on the page, or try an app before you download it.</p>
     <div class="badges"><span>No ads</span><span>No purchases</span><span>No sign-up</span></div>
   </section>
+  <a class="cubby" id="cubby" href="app/cubby/">
+    <span class="say"><b>Get everything in one place</b><span>Cubby puts our games and apps on your computer with one click, and shows you when there’s a new version. Free, with no account.</span><span class="btn">Get Cubby</span></span>
+    <span class="shelf6" aria-hidden="true"><img src="apps/the-lighthouse/banner.jpg" alt="" loading="lazy"><img src="apps/snapwick/banner.jpg" alt="" loading="lazy"><img src="apps/whisk-and-tell/banner.jpg" alt="" loading="lazy"><img src="apps/aquarium-life/banner.jpg" alt="" loading="lazy"><img src="apps/whittlecut/banner.jpg" alt="" loading="lazy"><img src="apps/lights-out/banner.jpg" alt="" loading="lazy"></span>
+  </a>
   <nav class="doors" id="doors" aria-label="Where to?">
     <a class="door" href="games/" style="--c:#ff5d8f"><span class="say"><b>Games</b><span>Play right here, or on your phone or PC</span><i data-count="game"></i></span><span class="art" data-art="game"></span></a>
     <a class="door" href="apps/" style="--c:#3ec5e0"><span class="say"><b>Apps</b><span>For Android, Windows and Linux</span><i data-count="app"></i></span><span class="art" data-art="app"></span></a>
