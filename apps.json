@@ -3014,5 +3014,116 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/snapwick-releases/releases"
     }
+  },
+  {
+    "id": "whittlecut",
+    "name": "Whittlecut",
+    "tagline": "Cut, join and shrink video in one program",
+    "added": "2026-12-29",
+    "icon": "apps/whittlecut/icon.png",
+    "banner": "apps/whittlecut/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/whittlecut/cut.jpg",
+      "apps/whittlecut/find.jpg",
+      "apps/whittlecut/convert.jpg",
+      "apps/whittlecut/queue.jpg",
+      "apps/whittlecut/more.jpg",
+      "apps/whittlecut/tracks.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/whittlecut-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.3.2",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Whittlecut-[\\d.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/whittlecut-releases/releases/download/v0.3.2/Whittlecut-0.3.2-Setup.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/whittlecut-releases",
+        "needs": "a Mac with M1 or newer and macOS 11 or newer. The version for Intel Macs follows soon",
+        "fallbackVersion": "0.3.2",
+        "files": [
+          {
+            "label": "Download for Apple chips",
+            "asset": "^Whittlecut-[\\d.]+-mac-apple\\.dmg$",
+            "fallback": "https://github.com/devliquid/whittlecut-releases/releases/download/v0.3.2/Whittlecut-0.3.2-mac-apple.dmg",
+            "note": "M1 and newer"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/whittlecut-releases",
+        "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
+        "fallbackVersion": "0.3.2",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^Whittlecut-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/whittlecut-releases/releases/download/v0.3.2/Whittlecut-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      }
+    ],
+    "intro": "Cut away what you don’t want and keep the rest in its original quality, in seconds. Or turn a big video into a small one that plays anywhere.",
+    "sections": [
+      {
+        "title": "Cut without losing quality",
+        "items": [
+          "Keep as many parts as you like, exact to the picture",
+          "Join them into one video or save each one",
+          "Join several files, divide a long one, or cut away the black borders"
+        ]
+      },
+      {
+        "title": "Convert and shrink",
+        "items": [
+          "H.264, H.265, AV1, VP9, ProRes and FFV1",
+          "Uses your graphics card when it can, or the processor",
+          "Ready-made presets, or choose the size the file should have",
+          "See the new quality next to the old one before you start"
+        ]
+      },
+      {
+        "title": "Let it look for you",
+        "items": [
+          "Finds quiet places, black pictures and scene changes",
+          "Shows what it found before anything is cut"
+        ]
+      },
+      {
+        "title": "Sound, subtitles and discs",
+        "items": [
+          "Add, drop and name sound and subtitles, or draw subtitles into the picture",
+          "Copy DVDs and Blu-rays that have no copy protection",
+          "Save pictures, covers, chapters and streams"
+        ]
+      },
+      {
+        "title": "Do a lot at once",
+        "items": [
+          "A queue, whole folders, and shutting the computer down when all is done",
+          "A command line, and control by your own scripts"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Everything happens on your computer, and your original files are never changed. Whittlecut looks for a new version by itself (you can turn that off), and every update is checked before it is installed. If you want the x264 and x265 encoders as well, Settings shows how to add them.",
+      "The files are not signed, so Windows and Mac show a notice the first time. This is a young program. The Mac versions passed their tests on rented Macs, but nobody has used them for real yet. Please say so through Requests if something does not work with one of your videos."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/whittlecut-releases/releases"
+    }
   }
 ]

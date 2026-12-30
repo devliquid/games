@@ -187,6 +187,11 @@ const HELP = [
     <li>Click <b>Download for Windows</b> and open the file when it has downloaded. If it’s a <b>.zip</b>, open it, click <b>Extract all</b>, then open the app inside.</li>
     <li>If Windows says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Windows says this about apps from small makers that haven’t bought a code-signing certificate.</li>
     <li>Follow the installer, or for a .zip, run the program inside the folder you extracted. It keeps itself up to date after that.</li></ol>` },
+  { plat: 'Mac', title: 'Help installing on a Mac', html: `<ol>
+    <li>Not sure which one you need? Open the <b>Apple menu &gt; About This Mac</b>. If it says <b>Intel</b>, take the Intel one. If it says <b>M1</b> or newer, take the one for Apple chips.</li>
+    <li>Open the downloaded file and drag the app into <b>Applications</b>.</li>
+    <li>Open it from there. The Mac says it can’t check the app, because it isn’t signed with a paid Apple account. Close that message.</li>
+    <li>Open <b>System Settings &gt; Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. On older Macs it is <b>System Preferences &gt; Security &amp; Privacy &gt; General</b>. You only do this once.</li></ol>` },
   { plat: 'Linux', title: 'Help installing on Linux', linux: true },
   { plat: 'Android', title: 'Help installing on Android', html: `<ol>
     <li>Tap the Android download button on your phone or tablet.</li>
