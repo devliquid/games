@@ -1896,19 +1896,20 @@
     "screenshots": [
       "apps/kvmglide/glide.jpg",
       "apps/kvmglide/connect.jpg",
-      "apps/kvmglide/desk.jpg"
+      "apps/kvmglide/desk.jpg",
+      "apps/kvmglide/mac.jpg"
     ],
     "downloads": [
       {
         "platform": "Windows",
         "repo": "devliquid/kvmglide-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.1",
+        "fallbackVersion": "0.1.2",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^KVMGlide-[0-9.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.1/KVMGlide-0.1.1-Setup.exe",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.2/KVMGlide-0.1.2-Setup.exe",
             "note": "run it and follow the steps; Windows asks for permission once"
           }
         ]
@@ -1917,18 +1918,32 @@
         "platform": "Linux",
         "repo": "devliquid/kvmglide-releases",
         "needs": "64-bit Linux with an X11 desktop, such as Linux Mint; Wayland is not supported yet",
-        "fallbackVersion": "0.1.1",
+        "fallbackVersion": "0.1.2",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^KVMGlide-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.1/KVMGlide-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.2/KVMGlide-x86_64.AppImage",
             "note": "AppImage, updates itself"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/kvmglide-releases",
+        "needs": "macOS 11 (Big Sur) or newer, on an Intel Mac or one with an Apple chip",
+        "fallbackVersion": "0.1.2",
+        "files": [
+          {
+            "label": "Download for Mac",
+            "asset": "^KVMGlide\\.dmg$",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.2/KVMGlide.dmg",
+            "note": "one file for every Mac; the first time, the Mac asks you to allow it twice, see the help below"
           }
         ]
       }
     ],
-    "intro": "Got more than one computer on your desk? Install KVMGlide on each of them and use the same mouse and keyboard on all. Push the pointer past the edge of one screen and it glides onto the next one. What you copy on one computer, you can paste on the other. No cables to swap, no account, nothing to pay.",
+    "intro": "Got more than one computer on your desk? Install KVMGlide on each of them, Windows, Linux or Mac, and use the same mouse and keyboard on all. Push the pointer past the edge of one screen and it glides onto the next one. What you copy on one computer, you can paste on the other. No cables to swap, no account, nothing to pay.",
     "sections": [
       {
         "title": "Just glide over",
@@ -1960,7 +1975,7 @@
     ],
     "footer": [
       "No account, no ads, no tracking. Everything between your computers is encrypted and stays on your own network. KVMGlide looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
-      "This is the first version. After a restart, sign in once with the computer's own keyboard; KVMGlide starts after that. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time."
+      "The Mac version is new and was tried on an Intel Mac, not yet on one with an Apple chip. After a restart, sign in once with the computer's own keyboard; KVMGlide starts after that. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time, and a Mac says it can't check the app."
     ],
     "more": {
       "label": "All downloads",

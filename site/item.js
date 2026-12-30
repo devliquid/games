@@ -189,7 +189,7 @@ const HELP = [
     <li>If Windows says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Windows says this about apps from small makers that haven’t bought a code-signing certificate.</li>
     <li>Follow the installer, or for a .zip, run the program inside the folder you extracted. It keeps itself up to date after that.</li></ol>` },
   { plat: 'Mac', title: 'Help installing on a Mac', html: `<ol>
-    <li>Not sure which one you need? Open the <b>Apple menu &gt; About This Mac</b>. If it says <b>Intel</b>, take the Intel one. If it says <b>M1</b> or newer, take the one for Apple chips.</li>
+    <li>If there is more than one file for the Mac: open the <b>Apple menu &gt; About This Mac</b>. If it says <b>Intel</b>, take the Intel one. If it says <b>M1</b> or newer, take the one for Apple chips.</li>
     <li>Open the downloaded file and drag the app into <b>Applications</b>.</li>
     <li>Open it from there. The Mac says it can’t check the app, because it isn’t signed with a paid Apple account. Close that message.</li>
     <li>Open <b>System Settings &gt; Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. On older Macs it is <b>System Preferences &gt; Security &amp; Privacy &gt; General</b>. You only do this once.</li></ol>` },
@@ -198,6 +198,10 @@ const HELP = [
     <li>Tap the Android download button on your phone or tablet.</li>
     <li>If your browser warns that the file might be harmful, tap <b>Download anyway</b>. Browsers say this about every app that doesn’t come from the Play Store.</li>
     <li>Open the downloaded file. The first time, Android asks to allow your browser to <b>install unknown apps</b>: turn it on, go back, and tap <b>Install</b>.</li></ol>` },
+  { app: 'kvmglide', title: 'KVMGlide on a Mac: let it use the mouse and keyboard', html: `<ol>
+    <li>A Mac lets no app move the pointer or type until you say so. The first time KVMGlide opens, the Mac asks about <b>Accessibility</b>: click <b>Open System Settings</b> and switch on <b>KVMGlide</b> in the list.</li>
+    <li>If you closed that message, open <b>System Settings &gt; Privacy &amp; Security &gt; Accessibility</b>. On older Macs it is <b>System Preferences &gt; Security &amp; Privacy &gt; Privacy &gt; Accessibility</b>.</li>
+    <li>You do this once. KVMGlide starts working as soon as it is switched on.</li></ol>` },
   { app: 'aquarium-life', title: 'Help installing on a Roku', html: `<ol>
     <li>On the Roku remote, press <b>Home</b> 3 times, <b>Up</b> 2 times, then <b>Right, Left, Right, Left, Right</b>.</li>
     <li>Turn on the developer mode, choose a password, and write down the address it shows. The Roku restarts.</li>

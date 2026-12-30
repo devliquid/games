@@ -67,6 +67,11 @@
           "label": "Back to gliding"
         }
       ]
+    },
+    {
+      "src": "apps/kvmglide/mac.jpg",
+      "title": "Windows, Linux and Mac together",
+      "text": "Any mix works. Here the pointer has gone down from the Windows computer to the Mac below it."
     }
   ]
 }
