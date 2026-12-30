@@ -314,5 +314,36 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "farglow",
+        "name": "Farglow",
+        "tagline": "From open space down to the ground",
+        "description": "A space battle you fly yourself, from orbit through the clouds and down between the mountains, without a loading screen. Destroyed enemies leave glowing orbs. Fly through them and your guns, shield, hull, missiles and engine grow, as far as you can keep it going. In the Story you free three worlds, defend them when the enemy comes back, and take on a mothership more than three kilometers long. The Endless Battle sends wave after wave, and up to three friends can fly it with you: start a flight and tell them the code. Choose from four ships in the hangar, with different guns, missiles, paint and glow. Away from the fighting there are wrecks, caves full of crystals and the eyes of great storms to find, by day and by night. For Windows, with a mouse and keyboard or a gamepad. This is an early version. No ads, no accounts, no purchases.",
+        "version": "0.5.1",
+        "icon": "icons/farglow.svg",
+        "added": "2026-12-30",
+        "scores": false,
+        "downloads": [
+            {
+                "platform": "Windows",
+                "repo": "devliquid/farglow-releases",
+                "needs": "Windows 10 or 11, 64-bit, with a graphics card that has DirectX 12",
+                "fallbackVersion": "0.5.1",
+                "files": [
+                    {
+                        "label": "Download for Windows",
+                        "asset": "^Farglow-Setup-[0-9.]+\\.exe$",
+                        "fallback": "https://github.com/devliquid/farglow-releases/releases/download/v0.5.1/Farglow-Setup-0.5.1.exe",
+                        "note": "installer: run it and follow the steps, no administrator needed"
+                    },
+                    {
+                        "label": ".zip to unzip and play without installing",
+                        "asset": "^Farglow-[0-9.]+-win-x64\\.zip$",
+                        "fallback": "https://github.com/devliquid/farglow-releases/releases/download/v0.5.1/Farglow-0.5.1-win-x64.zip"
+                    }
+                ]
+            }
+        ]
     }
 ]

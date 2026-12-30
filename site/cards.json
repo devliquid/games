@@ -104,6 +104,13 @@
   "landscape": true,
   "demo": true
  },
+ "farglow": {
+  "style": "--bg:#050a16;--bg2:#17395a;--surface:#0e1a2e;--ink:#eef6ff;--mute:#a9bdd4;--accent:#ff9a3c;--accent2:#6fd8ff;--on:#241000;--font:\"Segoe UI\", system-ui, sans-serif;--r:8px;color-scheme:dark",
+  "font": "",
+  "shot": "site/shots/farglow/3.jpg",
+  "landscape": true,
+  "demo": true
+ },
  "breaker-40-cb": {
   "style": "--bg:#17110c;--bg2:#2a2019;--surface:#22242a;--ink:#f4f5f7;--mute:#a9adb3;--accent:#b8291a;--accent2:#ffb347;--on:#ffffff;--font:\"Segoe UI\", Roboto, Arial, system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

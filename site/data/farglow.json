@@ -1,0 +1,33 @@
+{
+  "kind": "game",
+  "landscape": true,
+  "theme": {
+    "mode": "dark",
+    "bg": "#050a16",
+    "bg2": "#17395a",
+    "surface": "#0e1a2e",
+    "ink": "#eef6ff",
+    "mute": "#a9bdd4",
+    "accent": "#ff9a3c",
+    "accent2": "#6fd8ff",
+    "onAccent": "#241000",
+    "font": "\"Segoe UI\", system-ui, sans-serif",
+    "radius": 8
+  },
+  "shots": [
+    { "src": "site/shots/farglow/1.jpg", "title": "Lantern Station", "text": "Your home in orbit. Play the Story, or go straight into the Endless Battle." },
+    { "src": "site/shots/farglow/2.jpg", "title": "Orbs", "text": "Destroyed enemies leave them behind. Each color makes something else stronger: guns, shield, hull, missiles or engine." },
+    { "src": "site/shots/farglow/3.jpg", "title": "All the way down", "text": "The fight goes on over forests and mountains. There is no loading screen between space and the ground." },
+    { "src": "site/shots/farglow/4.jpg", "title": "Verdance", "text": "Whole worlds to fly around. The strip at the top shows the way to everything." },
+    { "src": "site/shots/farglow/5.jpg", "title": "The canyons of Cinder", "text": "Fly low between the walls, over rivers of lava." },
+    { "src": "site/shots/farglow/6.jpg", "title": "Night falls", "text": "Day and night pass. The base on the ground lights up, and the sky glows above it." },
+    { "src": "site/shots/farglow/7.jpg", "title": "Fly with friends", "text": "Up to four pilots in one battle. Start a flight and tell your friends the code." },
+    { "src": "site/shots/farglow/8.jpg", "title": "Break the shield", "text": "In the Story, each world has a fortress. Destroy the four spires, and it lies open." },
+    { "src": "site/shots/farglow/9.jpg", "title": "The mothership", "text": "More than three kilometers long, and it does not go down easily." },
+    { "src": "site/shots/farglow/10.jpg", "title": "The hangar", "text": "Four ships, with different guns and missiles, in the colors you like." },
+    { "src": "site/shots/farglow/11.jpg", "title": "Deep in a cave", "text": "Sixteen hidden places wait to be found, each with an orb of its own." },
+    { "src": "site/shots/farglow/12.jpg", "title": "The eye of the storm", "text": "Some storms can be seen from space. Something is waiting in the middle." },
+    { "src": "site/shots/farglow/13.jpg", "title": "Rime", "text": "An ice world with rings, a long way from home." },
+    { "src": "site/shots/farglow/14.jpg", "title": "Evening", "text": "Sometimes it is worth just flying for a while." }
+  ]
+}
