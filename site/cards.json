@@ -307,6 +307,13 @@
   "landscape": false,
   "demo": true
  },
+ "cubby": {
+  "style": "--bg:#1d3b37;--bg2:#142c29;--surface:#2a524c;--ink:#f4f2e6;--mute:#b0cac1;--accent:#ffcf5c;--accent2:#ee7a63;--on:#2a2105;--font:Bahnschrift, \"DIN Alternate\", \"Segoe UI\", \"Ubuntu\", sans-serif;--r:8px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/cubby/store.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

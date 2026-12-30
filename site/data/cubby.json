@@ -1,0 +1,100 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#1d3b37",
+    "bg2": "#142c29",
+    "surface": "#2a524c",
+    "ink": "#f4f2e6",
+    "mute": "#b0cac1",
+    "accent": "#ffcf5c",
+    "accent2": "#ee7a63",
+    "onAccent": "#2a2105",
+    "font": "Bahnschrift, \"DIN Alternate\", \"Segoe UI\", \"Ubuntu\", sans-serif",
+    "radius": 8
+  },
+  "shots": [
+    {
+      "src": "apps/cubby/store.jpg",
+      "title": "The store",
+      "text": "Everything we make, with the newest first.",
+      "hotspots": [
+        {
+          "x": 3,
+          "y": 81,
+          "w": 26,
+          "h": 11,
+          "to": 1,
+          "label": "Look around"
+        }
+      ]
+    },
+    {
+      "src": "apps/cubby/wall.jpg",
+      "title": "Something for everyone",
+      "text": "What you have already is marked, and so is what has an update.",
+      "hotspots": [
+        {
+          "x": 3,
+          "y": 17,
+          "w": 26,
+          "h": 32,
+          "to": 2,
+          "label": "See The Lighthouse"
+        }
+      ]
+    },
+    {
+      "src": "apps/cubby/item.jpg",
+      "title": "See it before you install it",
+      "text": "Pictures, what it does, how big it is and what it needs.",
+      "hotspots": [
+        {
+          "x": 15.8,
+          "y": 1,
+          "w": 7.5,
+          "h": 7,
+          "to": 3,
+          "label": "Open the library"
+        }
+      ]
+    },
+    {
+      "src": "apps/cubby/library.jpg",
+      "title": "Your library",
+      "text": "Everything you have, one click away.",
+      "hotspots": [
+        {
+          "x": 23,
+          "y": 1,
+          "w": 9,
+          "h": 7,
+          "to": 4,
+          "label": "See the updates"
+        }
+      ]
+    },
+    {
+      "src": "apps/cubby/updates.jpg",
+      "title": "Updates",
+      "text": "One at a time, or all at once.",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 1,
+          "w": 7,
+          "h": 7,
+          "to": 5,
+          "label": "And the settings"
+        }
+      ]
+    },
+    {
+      "src": "apps/cubby/settings.jpg",
+      "title": "Your choice",
+      "text": "Pick the folder, and what Cubby does by itself.",
+      "hotspots": []
+    }
+  ]
+}

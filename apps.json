@@ -3114,5 +3114,95 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/whittlecut-releases/releases"
     }
+  },
+  {
+    "id": "cubby",
+    "name": "Cubby",
+    "tagline": "All our free games and apps in one place",
+    "added": "2026-12-30",
+    "icon": "apps/cubby/icon.png",
+    "banner": "apps/cubby/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/cubby/store.jpg",
+      "apps/cubby/wall.jpg",
+      "apps/cubby/item.jpg",
+      "apps/cubby/library.jpg",
+      "apps/cubby/updates.jpg",
+      "apps/cubby/settings.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/cubby-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Cubby-[\\d.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.0/Cubby-0.1.0-Setup.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/cubby-releases",
+        "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^Cubby-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.0/Cubby-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      }
+    ],
+    "intro": "Look around, press Install, and play. Cubby gets our games and apps for you, keeps them up to date, and removes the ones you no longer want.",
+    "sections": [
+      {
+        "title": "Store",
+        "items": [
+          "Every game and app we make, with pictures",
+          "Search, or look at only games or only apps",
+          "Web games open in a window of their own"
+        ]
+      },
+      {
+        "title": "Library",
+        "items": [
+          "Open anything you have with one click",
+          "Games and apps you already installed show up too",
+          "Open its folder, put it on the desktop, or uninstall it"
+        ]
+      },
+      {
+        "title": "Updates",
+        "items": [
+          "See what has a new version, and update one or all",
+          "Your saves stay when a program is updated",
+          "Nothing is installed until you say so"
+        ]
+      },
+      {
+        "title": "No strings",
+        "items": [
+          "Choose the folder and the drive",
+          "No account, and nothing depends on Cubby: uninstall it, and your games and apps stay",
+          "Every download is checked before it is opened"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Cubby fetches the list of programs, their pictures and the files you choose, and does not report what you install or play. Web games open our website, which has its own scoreboards and counts visits.",
+      "The files are not signed for Windows, so it may show a \"Windows protected your PC\" notice when you first run the Cubby installer. A few programs ask for permission when they install. Android versions are not installed by Cubby; their pages show a code to scan with your phone."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/cubby-releases/releases"
+    }
   }
 ]
