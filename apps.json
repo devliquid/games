@@ -3136,12 +3136,12 @@
         "platform": "Windows",
         "repo": "devliquid/cubby-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.1.1",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Cubby-[\\d.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.0/Cubby-0.1.0-Setup.exe",
+            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.1/Cubby-0.1.1-Setup.exe",
             "note": "run it and follow the steps"
           }
         ]
@@ -3150,12 +3150,12 @@
         "platform": "Linux",
         "repo": "devliquid/cubby-releases",
         "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-        "fallbackVersion": "0.1.0",
+        "fallbackVersion": "0.1.1",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Cubby-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.0/Cubby-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.1/Cubby-x86_64.AppImage",
             "note": "AppImage, updates itself"
           }
         ]
