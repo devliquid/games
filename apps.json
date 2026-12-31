@@ -3333,5 +3333,109 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/tuckaway-releases/releases"
     }
+  },
+  {
+    "id": "playanyway",
+    "name": "PlayAnyway",
+    "tagline": "The video player that doesn't give up on a file",
+    "added": "2026-12-30",
+    "icon": "apps/playanyway/icon.png",
+    "banner": "apps/playanyway/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/playanyway/home.jpg",
+      "apps/playanyway/play.jpg",
+      "apps/playanyway/subtitles.jpg",
+      "apps/playanyway/repaired.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/playanyway-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^PlayAnyway-Setup-x64\\.exe$",
+            "fallback": "https://github.com/devliquid/playanyway-releases/releases/download/v0.1.0/PlayAnyway-Setup-x64.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/playanyway-releases",
+        "needs": "64-bit Linux, such as Linux Mint or Ubuntu 22.04 and newer",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^PlayAnyway-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/playanyway-releases/releases/download/v0.1.0/PlayAnyway-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/playanyway-releases",
+        "needs": "macOS 12 (Monterey) or newer; made for Intel Macs, and a Mac with an Apple chip runs it through Rosetta",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Mac",
+            "asset": "^PlayAnyway\\.dmg$",
+            "fallback": "https://github.com/devliquid/playanyway-releases/releases/download/v0.1.0/PlayAnyway.dmg",
+            "note": "the first time, the Mac asks you to allow it, see the help below"
+          }
+        ]
+      }
+    ],
+    "intro": "Open a video and it plays, old or new. PlayAnyway remembers where you stopped, finds the subtitles by itself, and when a file is damaged it tries to repair it instead of just showing an error.",
+    "sections": [
+      {
+        "title": "Plays nearly everything",
+        "items": [
+          "MP4, MKV, AVI, MOV, WMV, WebM, MPEG, FLV and many more, new and very old",
+          "Sound files too, such as MP3, FLAC and M4A",
+          "4K at 60 pictures per second, with help from your graphics card",
+          "Nothing extra to install"
+        ]
+      },
+      {
+        "title": "Goes on where you left off",
+        "items": [
+          "The opening screen shows what you haven't finished, with a picture and the time left",
+          "It remembers the language, the subtitles and the speed of each video",
+          "It only remembers this on your own computer, and you can turn it off"
+        ]
+      },
+      {
+        "title": "Easy subtitles",
+        "items": [
+          "Finds the subtitle file next to the video by itself",
+          "Out of step? Click the line you hear, and they line up",
+          "Old files with strange letters come out right"
+        ]
+      },
+      {
+        "title": "Just make it play",
+        "items": [
+          "One button for a video that won't play: careful playing, then repair, then converting",
+          "Half a download, scratches in the file or a wrong name are often no problem",
+          "Your own file is never changed. You get a new copy.",
+          "When a file can't be saved, it says so and why"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. PlayAnyway looks for a new version by itself (you can turn that off), and every update is checked before it is installed. It can't play copy-protected films from a store.",
+      "The playing is done by the free projects mpv and FFmpeg; PlayAnyway is not made or supported by them. PlayAnyway is new, and its Mac version was tried on an Intel Mac, not yet on one with an Apple chip. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time, and a Mac says it can't check the app."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/playanyway-releases/releases"
+    }
   }
 ]

@@ -1,0 +1,103 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#0e1418",
+    "bg2": "#10302f",
+    "surface": "#18222a",
+    "ink": "#eef3f5",
+    "mute": "#a4b1ba",
+    "accent": "#4adeb9",
+    "accent2": "#f7b27f",
+    "onAccent": "#06241c",
+    "font": "\"Segoe UI\", system-ui, \"Noto Sans\", sans-serif",
+    "radius": 10
+  },
+  "shots": [
+    {
+      "src": "apps/playanyway/home.jpg",
+      "title": "Keep watching",
+      "text": "Everything you haven't finished, with the time left. Try it: click To the Island.",
+      "hotspots": [
+        {
+          "x": 2.9,
+          "y": 28,
+          "w": 22.4,
+          "h": 27.5,
+          "to": 1,
+          "label": "To the Island"
+        }
+      ]
+    },
+    {
+      "src": "apps/playanyway/play.jpg",
+      "title": "Right where you stopped",
+      "text": "It goes on at the same spot, with the subtitles it found next to the video. The small buttons at the bottom right open the subtitles and the repair.",
+      "hotspots": [
+        {
+          "x": 1,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "to": 0,
+          "label": "Back"
+        },
+        {
+          "x": 80.4,
+          "y": 92.3,
+          "w": 3.6,
+          "h": 6,
+          "to": 2,
+          "label": "Subtitles"
+        },
+        {
+          "x": 76.7,
+          "y": 92.3,
+          "w": 3.4,
+          "h": 6,
+          "to": 3,
+          "label": "Just make it play"
+        }
+      ]
+    },
+    {
+      "src": "apps/playanyway/subtitles.jpg",
+      "title": "Subtitles that fit",
+      "text": "Out of step? Wait until somebody speaks, and click the line you hear.",
+      "hotspots": [
+        {
+          "x": 94.2,
+          "y": 7,
+          "w": 4,
+          "h": 6,
+          "to": 1,
+          "label": "Close"
+        }
+      ]
+    },
+    {
+      "src": "apps/playanyway/repaired.jpg",
+      "title": "Just make it play",
+      "text": "This recording was damaged. PlayAnyway made a repaired copy and left the original alone.",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 51.5,
+          "w": 7.6,
+          "h": 6,
+          "to": 0,
+          "label": "It's good"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "to": 0,
+          "label": "Back"
+        }
+      ]
+    }
+  ]
+}
