@@ -2650,13 +2650,33 @@
         "platform": "Windows",
         "repo": "devliquid/voice-to-voxel-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.3.1",
+        "fallbackVersion": "0.3.2",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Voice-to-Voxel-Setup-.*\\.exe$",
-            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.1/Voice-to-Voxel-Setup-0.3.1.exe",
+            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.2/Voice-to-Voxel-Setup-0.3.2.exe",
             "note": "the speech model comes with it"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/voice-to-voxel-releases",
+        "needs": "macOS 12 (Monterey) or newer",
+        "fallbackVersion": "0.3.2",
+        "files": [
+          {
+            "label": "Download for Intel Macs",
+            "asset": "^Voice-to-Voxel-[\\d.]+-mac-intel\\.dmg$",
+            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.2/Voice-to-Voxel-0.3.2-mac-intel.dmg",
+            "note": "most Macs from before 2021"
+          },
+          {
+            "label": "Download for Apple chips",
+            "asset": "^Voice-to-Voxel-[\\d.]+-mac-apple-chip\\.dmg$",
+            "fallback": "https://github.com/devliquid/voice-to-voxel-releases/releases/download/v0.3.2/Voice-to-Voxel-0.3.2-mac-apple-chip.dmg",
+            "note": "M1 and newer"
           }
         ]
       }
@@ -2724,7 +2744,7 @@
     ],
     "footer": [
       "No account, no ads, no tracking. Your voice is turned into words on your own computer, without internet, and nothing you say is recorded.",
-      "It is a young app. It understands English only, and it will mishear you now and then. The files were checked in Blender and OrcaSlicer; Unity, Unreal and Godot are not tried yet. The installer is not signed, so Windows may show a notice the first time."
+      "It is a young app. It understands English only, and it will mishear you now and then. The files were checked in Blender and OrcaSlicer; Unity, Unreal and Godot are not tried yet. The version for Apple chips has not been tried on a real Mac yet; please say so through Requests if something does not work. The files are not signed, so Windows and Mac show a notice the first time."
     ],
     "more": {
       "label": "All downloads",
