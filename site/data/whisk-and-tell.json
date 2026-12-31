@@ -525,7 +525,7 @@
       "src": "apps/whisk-and-tell/desktop-home.jpg",
       "device": "desktop",
       "title": "On a computer",
-      "text": "The same book on Windows and Linux.",
+      "text": "The same book on Windows, Mac and Linux.",
       "hotspots": [
         {
           "x": 0.9,

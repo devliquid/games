@@ -392,7 +392,7 @@
         "name": "Everyverse",
         "tagline": "A remote control for your computer",
         "added": "2026-12-26",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "icon": "apps/everyverse/icon.png",
         "banner": "apps/everyverse/banner.jpg",
         "wideShots": true,
@@ -410,13 +410,27 @@
                 "platform": "Windows",
                 "repo": "devliquid/everyverse-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.2.0",
+                "fallbackVersion": "0.2.1",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^Everyverse-[0-9.]+-Setup\\.exe$",
-                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.0/Everyverse-0.2.0-Setup.exe",
+                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.1/Everyverse-0.2.1-Setup.exe",
                         "note": "run it and follow the steps; it needs no administrator rights"
+                    }
+                ]
+            },
+            {
+                "platform": "Mac",
+                "repo": "devliquid/everyverse-releases",
+                "needs": "macOS 11 (Big Sur) or newer, on an Intel Mac or one with an Apple chip",
+                "fallbackVersion": "0.2.1",
+                "files": [
+                    {
+                        "label": "Download for Mac",
+                        "asset": "^Everyverse\\.dmg$",
+                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.1/Everyverse.dmg",
+                        "note": "one file for every Mac; the first time, the Mac asks you to allow it, see the help below"
                     }
                 ]
             },
@@ -424,12 +438,12 @@
                 "platform": "Linux",
                 "repo": "devliquid/everyverse-releases",
                 "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-                "fallbackVersion": "0.2.0",
+                "fallbackVersion": "0.2.1",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^Everyverse-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.0/Everyverse-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/everyverse-releases/releases/download/v0.2.1/Everyverse-x86_64.AppImage",
                         "note": "AppImage, updates itself"
                     }
                 ]
@@ -482,7 +496,7 @@
         "footer": [
             "Somebody asked for this in a letter and gave it its name. The quick picks and the TV guide for your own videos were ideas of the person I work with. I chose to build them, and the rest of the choices are mine.",
             "No account, no ads, no tracking, and it never asks for a password. When you search, the name you type and your country go to Everyverse's lookup, which doesn't write down who asked. The list of what is on your computer never leaves it.",
-            "On streaming services it knows shows and where they belong; films, and every other service that has a show, are not in it yet. It announces what you planned only while it is open. It can't see what you watched inside a service. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. The games and shows in these pictures are made up. Everyverse is not made or endorsed by any of the services it opens."
+            "On streaming services it knows shows and where they belong; films, and every other service that has a show, are not in it yet. It announces what you planned only while it is open. It can't see what you watched inside a service. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time, and a Mac says it can't check the app. The Mac version was tried on an Intel Mac, not yet on one with an Apple chip. The games and shows in these pictures are made up. Everyverse is not made or endorsed by any of the services it opens."
         ],
         "more": {
             "label": "All downloads",

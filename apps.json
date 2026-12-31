@@ -804,7 +804,7 @@
         "account": true,
         "name": "comms",
         "tagline": "Chat, voice calls and screen sharing with your people, private by default",
-    "added": "2026-12-12",
+        "added": "2026-12-12",
         "icon": "apps/comms/icon.png",
         "banner": "apps/comms/banner.jpg",
         "manual": "https://github.com/devliquid/comms-releases/releases/latest/download/comms-manual.pdf",
@@ -823,13 +823,27 @@
                 "platform": "Windows",
                 "repo": "devliquid/comms-releases",
                 "needs": "Windows 10 or 11, 64-bit",
-                "fallbackVersion": "0.1.23",
+                "fallbackVersion": "0.1.24",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^comms-windows-x64\\.exe$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.23/comms-windows-x64.exe",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-windows-x64.exe",
                         "note": "open it, nothing to install"
+                    }
+                ]
+            },
+            {
+                "platform": "Mac",
+                "repo": "devliquid/comms-releases",
+                "needs": "macOS 11.3 (Big Sur) or newer, on an Intel Mac or one with an Apple chip",
+                "fallbackVersion": "0.1.24",
+                "files": [
+                    {
+                        "label": "Download for Mac",
+                        "asset": "^comms-mac\\.dmg$",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-mac.dmg",
+                        "note": "one file for every Mac; the first time, the Mac asks you to allow it, see the help below"
                     }
                 ]
             },
@@ -837,18 +851,18 @@
                 "platform": "Linux",
                 "repo": "devliquid/comms-releases",
                 "needs": "64-bit Linux with Chrome, Chromium, Edge, Brave or Firefox",
-                "fallbackVersion": "0.1.23",
+                "fallbackVersion": "0.1.24",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^comms-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.23/comms-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-x86_64.AppImage",
                         "note": "AppImage for any distro: make it executable and open it"
                     },
                     {
                         "label": "AppImage for 64-bit ARM",
                         "asset": "^comms-aarch64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.23/comms-aarch64.AppImage"
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-aarch64.AppImage"
                     }
                 ]
             },
@@ -856,12 +870,12 @@
                 "platform": "Android",
                 "repo": "devliquid/comms-releases",
                 "needs": "Android 8 or newer",
-                "fallbackVersion": "0.1.23",
+                "fallbackVersion": "0.1.24",
                 "files": [
                     {
                         "label": "Download for Android",
                         "asset": "^comms-android\\.apk$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.23/comms-android.apk",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-android.apk",
                         "note": "APK: open it on your phone and allow the install"
                     }
                 ]
@@ -870,18 +884,18 @@
                 "platform": "Your own server",
                 "repo": "devliquid/comms-releases",
                 "needs": "A Linux server or a spare PC; free cloud servers work too",
-                "fallbackVersion": "0.1.23",
+                "fallbackVersion": "0.1.24",
                 "files": [
                     {
                         "label": "Server program (x64)",
                         "asset": "^comms-linux-x64$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.23/comms-linux-x64",
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-linux-x64",
                         "note": "run comms serve; the Windows app can also host from its Settings"
                     },
                     {
                         "label": "Server program (ARM)",
                         "asset": "^comms-linux-arm64$",
-                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.23/comms-linux-arm64"
+                        "fallback": "https://github.com/devliquid/comms-releases/releases/download/v0.1.24/comms-linux-arm64"
                     }
                 ]
             }
@@ -918,14 +932,14 @@
             }
         ],
         "footer": [
-            "No ads, no tracking. comms updates itself on Windows, Linux and Android, and every update is checked before it is installed.",
-            "To start, make an account in the app, or open a friend's invite link. You can also run your own server from the app's Settings."
+            "No ads, no tracking. comms updates itself on Windows, Mac, Linux and Android, and every update is checked before it is installed.",
+            "To start, make an account in the app, or open a friend's invite link. You can also run your own server from the app's Settings. The Mac asks you to allow comms the first time. The Mac version was tried on an Intel Mac, not yet on one with an Apple chip."
         ],
         "more": {
             "label": "All downloads",
             "url": "https://github.com/devliquid/comms-releases/releases/latest"
         },
-  "changes": "apps/comms/changes.json"
+        "changes": "apps/comms/changes.json"
     },
     {
         "id": "shareyard",
@@ -1218,6 +1232,20 @@
         ]
       },
       {
+        "platform": "Mac",
+        "repo": "devliquid/deskforge-releases",
+        "needs": "macOS 12 (Monterey) or newer, on an Intel Mac or one with an Apple chip",
+        "fallbackVersion": "0.12.0",
+        "files": [
+          {
+            "label": "Download for Mac",
+            "asset": "^DeskForge\\.dmg$",
+            "fallback": "https://github.com/devliquid/deskforge-releases/releases/download/v0.12.0/DeskForge.dmg",
+            "note": "one file for every Mac; the first time, the Mac asks you to allow it, see the help below"
+          }
+        ]
+      },
+      {
         "platform": "Linux",
         "repo": "devliquid/deskforge-releases",
         "needs": "64-bit Linux",
@@ -1328,7 +1356,7 @@
           "Put windows, programs and folders to the left, right, top, bottom or back of your screen",
           "Turn them all like a cube with the mouse, and click a side to go there",
           "Lost a window outside the screen? One click brings every window back",
-          "Works with every program, and also as a small download of its own"
+          "Works with every program on Windows and Linux, and also as a small download of its own"
         ]
       },
       {
@@ -1341,7 +1369,7 @@
       }
     ],
     "footer": [
-      "No account, no ads, no tracking. DeskForge updates itself, and every update is checked before it is installed.",
+      "No account, no ads, no tracking. DeskForge updates itself, and every update is checked before it is installed. The Mac asks you to allow DeskForge the first time. The Mac version was tried on an Intel Mac, not yet on one with an Apple chip.",
       "DeskForge is not made by or connected to Microsoft. Word, Excel and PowerPoint are its trademarks."
     ],
     "more": {
@@ -2813,12 +2841,12 @@
         "platform": "Android",
         "repo": "devliquid/whisk-and-tell-releases",
         "needs": "Android 8 or newer",
-        "fallbackVersion": "0.3.0",
+        "fallbackVersion": "0.3.1",
         "files": [
           {
             "label": "Download for Android",
             "asset": "^Whisk-and-Tell-[0-9.]+\\.apk$",
-            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.0/Whisk-and-Tell-0.3.0.apk",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.1/Whisk-and-Tell-0.3.1.apk",
             "note": "APK: open it on your phone and allow the install"
           }
         ]
@@ -2827,13 +2855,33 @@
         "platform": "Windows",
         "repo": "devliquid/whisk-and-tell-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.3.0",
+        "fallbackVersion": "0.3.1",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Whisk-and-Tell-Setup-.*\\.exe$",
-            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.0/Whisk-and-Tell-Setup-0.3.0.exe",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.1/Whisk-and-Tell-Setup-0.3.1.exe",
             "note": "the speech model comes with it"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/whisk-and-tell-releases",
+        "needs": "macOS 12 (Monterey) or newer",
+        "fallbackVersion": "0.3.1",
+        "files": [
+          {
+            "label": "Download for Intel Macs",
+            "asset": "^Whisk-and-Tell-[\\d.]+-mac-intel\\.dmg$",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.1/Whisk-and-Tell-0.3.1-mac-intel.dmg",
+            "note": "most Macs from before 2021"
+          },
+          {
+            "label": "Download for Apple chips",
+            "asset": "^Whisk-and-Tell-[\\d.]+-mac-apple-chip\\.dmg$",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.1/Whisk-and-Tell-0.3.1-mac-apple-chip.dmg",
+            "note": "M1 and newer"
           }
         ]
       },
@@ -2841,12 +2889,12 @@
         "platform": "Linux",
         "repo": "devliquid/whisk-and-tell-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.3.0",
+        "fallbackVersion": "0.3.1",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Whisk-and-Tell-.*x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.0/Whisk-and-Tell-0.3.0-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/whisk-and-tell-releases/releases/download/v0.3.1/Whisk-and-Tell-0.3.1-x86_64.AppImage",
             "note": "AppImage for any distro: make it executable and open it"
           }
         ]
@@ -2903,7 +2951,7 @@
     "footer": [
       "The app reads the words in a recipe. It cannot know your brands, traces from a factory or a shared cutting board. “Nothing found” never means “safe”: with an allergy, always read the labels yourself.",
       "No account, no ads, no tracking. Your recipes, names, kitchen and lists stay on your device; a recipe only goes to everybody's book when you press the button for it. Everybody's book needs the internet. On a computer, your voice is turned into words without internet; on a phone, the phone’s own speech recognition does it.",
-      "It is a young app and works in English only. Phones and computers don’t share your own book by themselves yet: save it to a file and open that on the other one. The Windows installer is not signed, so Windows may show a notice the first time."
+      "It is a young app and works in English only. Phones and computers don’t share your own book by themselves yet: save it to a file and open that on the other one. The files are not signed, so Windows may show a notice the first time, and a Mac says it can't check the app. The Mac version was tried on an Intel Mac, not yet on one with an Apple chip."
     ],
     "more": {
       "label": "All downloads",
@@ -3009,13 +3057,27 @@
         "platform": "Windows",
         "repo": "devliquid/snapwick-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.1",
+        "fallbackVersion": "0.1.2",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Snapwick-Setup-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.1/Snapwick-Setup-x64.exe",
+            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.2/Snapwick-Setup-x64.exe",
             "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/snapwick-releases",
+        "needs": "macOS 12 (Monterey) or newer, on an Intel Mac or one with an Apple chip",
+        "fallbackVersion": "0.1.2",
+        "files": [
+          {
+            "label": "Download for Mac",
+            "asset": "^Snapwick\\.dmg$",
+            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.2/Snapwick.dmg",
+            "note": "one file for every Mac; the first time, the Mac asks you to allow it, see the help below"
           }
         ]
       },
@@ -3023,12 +3085,12 @@
         "platform": "Linux",
         "repo": "devliquid/snapwick-releases",
         "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-        "fallbackVersion": "0.1.1",
+        "fallbackVersion": "0.1.2",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Snapwick-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.1/Snapwick-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/snapwick-releases/releases/download/v0.1.2/Snapwick-x86_64.AppImage",
             "note": "AppImage, updates itself"
           }
         ]
@@ -3039,7 +3101,7 @@
       {
         "title": "Pick",
         "items": [
-          "Print Screen opens it, or choose another key",
+          "Print Screen opens it (Shift+Command+2 on a Mac), or choose another key",
           "Drag over any part of the screen, then move it or change its size",
           "Hold Ctrl while you drag, and it is copied at once"
         ]
@@ -3072,7 +3134,7 @@
     ],
     "footer": [
       "No account, no ads, no tracking. A screenshot leaves your computer only when you upload or share it, or look for similar pictures. Anyone who has the link can see an uploaded picture. Snapwick looks for a new version once a day (you can turn that off), and every update is checked before it is installed.",
-      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time. Tested on Linux Mint with Xfce; on Wayland, the desktop may ask you before each screenshot. The desktop in these pictures is made up."
+      "The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time, and a Mac says it can't check the app. The Mac version was tried on an Intel Mac, not yet on one with an Apple chip. Tested on Linux Mint with Xfce; on Wayland, the desktop may ask you before each screenshot. The desktop in these pictures is made up."
     ],
     "more": {
       "label": "All downloads",
