@@ -321,6 +321,13 @@
   "landscape": false,
   "demo": true
  },
+ "tuckaway": {
+  "style": "--bg:#e9edf2;--bg2:#d9dfe8;--surface:#ffffff;--ink:#1b2430;--mute:#566374;--accent:#a62a5b;--accent2:#1f7a50;--on:#ffffff;--font:\"Segoe UI\", system-ui, \"Noto Sans\", sans-serif;--r:8px;color-scheme:light",
+  "font": "",
+  "shot": "apps/tuckaway/open.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

@@ -1,0 +1,132 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "light",
+    "bg": "#e9edf2",
+    "bg2": "#d9dfe8",
+    "surface": "#ffffff",
+    "ink": "#1b2430",
+    "mute": "#566374",
+    "accent": "#a62a5b",
+    "accent2": "#1f7a50",
+    "onAccent": "#ffffff",
+    "font": "\"Segoe UI\", system-ui, \"Noto Sans\", sans-serif",
+    "radius": 8
+  },
+  "shots": [
+    {
+      "src": "apps/tuckaway/open.jpg",
+      "title": "What is inside",
+      "text": "Open an archive and see its files like in a folder. Click one to read it on the right, without unpacking. Try it: open Photos, or press Pack or Extract.",
+      "hotspots": [
+        {
+          "x": 1.4,
+          "y": 39.8,
+          "w": 69,
+          "h": 4.6,
+          "to": 1,
+          "label": "Open Photos"
+        },
+        {
+          "x": 8,
+          "y": 1.5,
+          "w": 6,
+          "h": 8.5,
+          "to": 2,
+          "label": "Pack"
+        },
+        {
+          "x": 16,
+          "y": 1.5,
+          "w": 6.5,
+          "h": 8.5,
+          "to": 3,
+          "label": "Extract"
+        }
+      ]
+    },
+    {
+      "src": "apps/tuckaway/preview.jpg",
+      "title": "Pictures too",
+      "text": "The colored line shows how small everything got: this one saved 94%.",
+      "hotspots": [
+        {
+          "x": 20.8,
+          "y": 23.3,
+          "w": 11,
+          "h": 4.6,
+          "to": 0,
+          "label": "Back to Trip to the coast"
+        },
+        {
+          "x": 8,
+          "y": 1.5,
+          "w": 6,
+          "h": 8.5,
+          "to": 2,
+          "label": "Pack"
+        },
+        {
+          "x": 16,
+          "y": 1.5,
+          "w": 6.5,
+          "h": 8.5,
+          "to": 3,
+          "label": "Extract"
+        }
+      ]
+    },
+    {
+      "src": "apps/tuckaway/pack.jpg",
+      "title": "Pack",
+      "text": "Pick the kind and say how hard it should press. A password and splitting into parts are here as well.",
+      "hotspots": [
+        {
+          "x": 69.4,
+          "y": 76.3,
+          "w": 6.2,
+          "h": 5.4,
+          "to": 0,
+          "label": "Pack"
+        },
+        {
+          "x": 61.5,
+          "y": 76.3,
+          "w": 7,
+          "h": 5.4,
+          "to": 0,
+          "label": "Cancel"
+        }
+      ]
+    },
+    {
+      "src": "apps/tuckaway/extract.jpg",
+      "title": "Extract",
+      "text": "Choose where the files go, and what happens when one of them is already there.",
+      "hotspots": [
+        {
+          "x": 66.5,
+          "y": 63,
+          "w": 7.5,
+          "h": 6,
+          "to": 0,
+          "label": "Extract"
+        },
+        {
+          "x": 58.4,
+          "y": 63,
+          "w": 7,
+          "h": 6,
+          "to": 0,
+          "label": "Cancel"
+        }
+      ]
+    },
+    {
+      "src": "apps/tuckaway/dark.jpg",
+      "title": "Dark as well",
+      "text": "It follows the look of your computer, or the one you choose."
+    }
+  ]
+}

@@ -3235,5 +3235,103 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/cubby-releases/releases"
     }
+  },
+  {
+    "id": "tuckaway",
+    "name": "Tuckaway",
+    "tagline": "Opens and packs zip, 7z, rar and many more",
+    "added": "2026-12-30",
+    "icon": "apps/tuckaway/icon.png",
+    "banner": "apps/tuckaway/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/tuckaway/open.jpg",
+      "apps/tuckaway/preview.jpg",
+      "apps/tuckaway/pack.jpg",
+      "apps/tuckaway/extract.jpg",
+      "apps/tuckaway/dark.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/tuckaway-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Tuckaway-Setup-x64\\.exe$",
+            "fallback": "https://github.com/devliquid/tuckaway-releases/releases/download/v0.1.0/Tuckaway-Setup-x64.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/tuckaway-releases",
+        "needs": "64-bit Linux, such as Linux Mint or Ubuntu 22.04 and newer",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^Tuckaway-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/tuckaway-releases/releases/download/v0.1.0/Tuckaway-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/tuckaway-releases",
+        "needs": "macOS 12 (Monterey) or newer, on an Intel Mac or one with an Apple chip",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Mac",
+            "asset": "^Tuckaway\\.dmg$",
+            "fallback": "https://github.com/devliquid/tuckaway-releases/releases/download/v0.1.0/Tuckaway.dmg",
+            "note": "one file for every Mac; the first time, the Mac asks you to allow it, see the help below"
+          }
+        ]
+      }
+    ],
+    "intro": "Got a zip, 7z or rar file? Tuckaway opens it, shows what is inside and takes out what you need. It also packs your own files into one small file for sending or keeping. One program for all of it, without a trial period or reminders to pay.",
+    "sections": [
+      {
+        "title": "Open almost anything",
+        "items": [
+          "Zip, 7z, rar, tar, gz, xz, zst, iso, cab and many more",
+          "Look at pictures and text without unpacking",
+          "Find a file by its name, even in a big archive",
+          "Test whether an archive is whole, and save what is left of a damaged one"
+        ]
+      },
+      {
+        "title": "Pack your files",
+        "items": [
+          "Zip for everyone, 7z when it has to be small, tar for Linux",
+          "Lock it with a password (AES-256)",
+          "Split a big archive into parts",
+          "Make an archive for Windows that unpacks itself",
+          "Add, rename or delete files in a zip or 7z later"
+        ]
+      },
+      {
+        "title": "Right where your files are",
+        "items": [
+          "Extract or pack from the right-click menu; on a Mac it is under Services",
+          "Drag files in, and drag them out into any folder",
+          "Light and dark look"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking. Your files stay on your computer. Tuckaway looks for a new version by itself (you can turn that off), and every update is checked before it is installed. It opens .rar files but can't make them, because their license doesn't allow it.",
+      "Packing and unpacking is done by the free library of 7-Zip by Igor Pavlov. Tuckaway is new, and its Mac version was tried on an Intel Mac, not yet on one with an Apple chip. The files are not signed, so Windows may show a \"Windows protected your PC\" notice the first time, and a Mac says it can't check the app."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/tuckaway-releases/releases"
+    }
   }
 ]
