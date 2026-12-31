@@ -275,7 +275,7 @@
         "name": "Blockyonder",
         "tagline": "A world of blocks without an end",
         "description": "Pick a character, take your little airship, and go wherever you like: the world never ends. Forests, deserts, snow and seas lie around your home. Fly far enough, and the land turns into something completely different. Dig down through caverns a kilometer deep, build your own fortress, and learn to fight as a Titan, Knight, Healer, Mage or Rogue. Settlers build whole villages, block by block: they remember you, become friends or not, and answer when you type to them. They marry, raise children, choose leaders and build castles. Old places wait to be found: fallen villages, towers in the water, and locked vaults deep down. Wandering folk ask for help with quests that are never the same twice, great creatures sleep in rings of old stones, and with the right food you can win over companions and ride them. Hold one key and you are home again, from anywhere. Scenes and creatures you made in Voice to Voxel can be brought in, and you say what they are: scenery, a landmark, a creature, a companion, or a boss with a lair of its own. Texture packs change how every block looks; you can make your own. This is an early version. Play by yourself, or open your world with a code and let friends in your home network join you, on Windows or Linux. Your worlds stay on your computer. No ads, no accounts, no purchases.",
-        "version": "0.5.1",
+        "version": "0.5.2",
         "icon": "icons/blockyonder.svg",
         "added": "2026-12-27",
         "scores": false,
@@ -284,18 +284,18 @@
                 "platform": "Windows",
                 "repo": "devliquid/blockyonder-releases",
                 "needs": "Windows 10 or 11, 64-bit, with a graphics card",
-                "fallbackVersion": "0.5.1",
+                "fallbackVersion": "0.5.2",
                 "files": [
                     {
                         "label": "Download for Windows",
                         "asset": "^Blockyonder-Setup-[0-9.]+\\.exe$",
-                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.5.1/Blockyonder-Setup-0.5.1.exe",
+                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.5.2/Blockyonder-Setup-0.5.2.exe",
                         "note": "installer: run it and follow the steps, no administrator needed"
                     },
                     {
                         "label": ".zip to unzip and play without installing",
                         "asset": "^Blockyonder-[0-9.]+-win-x64\\.zip$",
-                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.5.1/Blockyonder-0.5.1-win-x64.zip"
+                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.5.2/Blockyonder-0.5.2-win-x64.zip"
                     }
                 ]
             },
@@ -303,12 +303,12 @@
                 "platform": "Linux",
                 "repo": "devliquid/blockyonder-releases",
                 "needs": "64-bit Linux with a graphics card, Vulkan or OpenGL 4.5",
-                "fallbackVersion": "0.5.1",
+                "fallbackVersion": "0.5.2",
                 "files": [
                     {
                         "label": "Download for Linux",
                         "asset": "^Blockyonder-[0-9.]+-x86_64\\.AppImage$",
-                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.5.1/Blockyonder-0.5.1-x86_64.AppImage",
+                        "fallback": "https://github.com/devliquid/blockyonder-releases/releases/download/v0.5.2/Blockyonder-0.5.2-x86_64.AppImage",
                         "note": "AppImage for any distro: make it runnable, then double-click it"
                     }
                 ]
