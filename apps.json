@@ -28,6 +28,26 @@
         ]
       },
       {
+        "platform": "Mac",
+        "repo": "devliquid/cb-radio",
+        "needs": "macOS 11 (Big Sur) or newer",
+        "fallbackVersion": "1.3.1",
+        "files": [
+          {
+            "label": "Download for Intel Macs",
+            "asset": "^Breaker40-CB-[0-9.]+-mac-intel\\.dmg$",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.3.1/Breaker40-CB-1.3.1-mac-intel.dmg",
+            "note": "most Macs from before 2021"
+          },
+          {
+            "label": "Download for Apple chips",
+            "asset": "^Breaker40-CB-[0-9.]+-mac-apple-chip\\.dmg$",
+            "fallback": "https://github.com/devliquid/cb-radio/releases/download/v1.3.1/Breaker40-CB-1.3.1-mac-apple-chip.dmg",
+            "note": "M1 and newer"
+          }
+        ]
+      },
+      {
         "platform": "Linux",
         "repo": "devliquid/cb-radio",
         "needs": "64-bit Linux",
@@ -116,8 +136,17 @@
         "items": [
           "Connects to the free base station out of the box, so everyone can hear each other right away",
           "Or run your own base station on a Windows or Linux computer and point your radios at it",
-          "Works across Android, Windows and Linux",
+          "Works across Android, Windows, Mac and Linux",
           "Mute anyone you don't want to hear, and report people who spoil the channel"
+        ]
+      },
+      {
+        "title": "The first time on a Mac",
+        "items": [
+          "Open the download, drag Breaker 40 CB onto Applications and start it from there",
+          "The app isn't registered with Apple, so you allow it once: try to open it, click Done (or OK), then go to System Settings, Privacy & Security, scroll down and click Open Anyway",
+          "On older Macs, hold Control, click the app and choose Open",
+          "Click OK when it asks for the microphone, or you can listen but not talk"
         ]
       }
     ],
