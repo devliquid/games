@@ -1367,6 +1367,7 @@
                     "Save STL or OBJ for any 3D printer, or 3MF with the colors for multi-color printing",
                     "Split a model by color: every color becomes its own solid piece, to print separately and put together",
                     "Save FBX or GLB for Unity, Unreal, Godot and Blender, with colors and a simple skeleton",
+                    "Save as fine or as light as you like: slide from a thousand triangles up to every one of millions, and set the size of the file",
                     "Real sizes in millimeters"
                 ]
             },
