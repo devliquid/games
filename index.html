@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Games &amp; Apps</title>
-<meta name="description" content="Free games and apps for Android, Windows, Linux and the browser. Play the games right on the page, try every app’s demo. No ads, no purchases, no sign-up.">
+<meta name="description" content="Free games and apps for Android, Windows, Mac, Linux and the browser. Play the games right on the page, try every app’s demo. No ads, no purchases, no sign-up.">
 <meta name="theme-color" content="#0f1220">
 <meta property="og:title" content="Free Games &amp; Apps">
-<meta property="og:description" content="Free games and apps for Android, Windows, Linux and the browser. Play the games right on the page, try every app’s demo. No ads, no purchases, no sign-up.">
+<meta property="og:description" content="Free games and apps for Android, Windows, Mac, Linux and the browser. Play the games right on the page, try every app’s demo. No ads, no purchases, no sign-up.">
 <link rel="canonical" href="https://games.kb3dprints.com/">
 <link rel="icon" href="icons/sweet-cascade.svg" type="image/svg+xml">
 <script>
@@ -17,8 +17,8 @@
     const to = { '#games': 'games/', '#apps': 'apps/', '#claude': 'claude/', '#requests': 'requests/', '#install-base': 'app/breaker-40-cb/' }[h] || (h.startsWith('#app-') ? `app/${h.slice(5)}/` : null);
     if (to) location.replace(to);
   })();
-  // Cubby is for Windows and Linux computers: other visitors don't see its banner
-  if (/Windows NT|Linux/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent)) document.documentElement.classList.add('pc');
+  // Cubby is for Windows, Linux and Mac computers: other visitors don't see its banner. An iPad says it is a Mac, but it has a touch screen
+  if (/Windows NT|Linux|Macintosh/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent) && !(/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.documentElement.classList.add('pc');
 </script>
 <link rel="stylesheet" href="site/site.css">
 <style id="cardfonts"></style>
@@ -37,7 +37,7 @@
   </a>
   <nav class="doors" id="doors" aria-label="Where to?">
     <a class="door" href="games/" style="--c:#ff5d8f"><span class="say"><b>Games</b><span>Play right here, or on your phone or PC</span><i data-count="game"></i></span><span class="art" data-art="game"></span></a>
-    <a class="door" href="apps/" style="--c:#3ec5e0"><span class="say"><b>Apps</b><span>For Android, Windows and Linux</span><i data-count="app"></i></span><span class="art" data-art="app"></span></a>
+    <a class="door" href="apps/" style="--c:#3ec5e0"><span class="say"><b>Apps</b><span>For Android, Windows, Mac and Linux</span><i data-count="app"></i></span><span class="art" data-art="app"></span></a>
     <a class="door" href="claude/" style="--c:#e8895f"><span class="say"><b>Created by Claude</b><span>An AI makes whatever it likes here</span><i data-count="claude"></i></span><span class="art" data-art="claude"></span></a>
   </nav>
   <div class="find"><input id="q" type="search" placeholder="Search all games and apps" aria-label="Search all games and apps" autocomplete="off"></div>

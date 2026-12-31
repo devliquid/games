@@ -33,8 +33,10 @@ function dlCard(a, d, di) {
 }
 // Cubby installs everything that has a version for this computer. The button opens the program's page in Cubby;
 // a page can't know whether Cubby is there, so a hint comes up when nothing took the visitor away.
-const onPC = /Windows NT|Linux/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent);
-const cubbyLine = a => onPC && a.id !== 'cubby' && (a.downloads || []).some(d => d.platform.startsWith(/Windows/.test(navigator.userAgent) ? 'Windows' : 'Linux'))
+// An iPad says it is a Mac, but it has a touch screen.
+const onMac = /Macintosh/.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1);
+const onPC = onMac || /Windows NT|Linux/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent);
+const cubbyLine = a => onPC && a.id !== 'cubby' && (a.downloads || []).some(d => d.platform.startsWith(onMac ? 'Mac' : /Windows/.test(navigator.userAgent) ? 'Windows' : 'Linux'))
   ? `<div class="viacubby"><a class="btn" href="cubby://open/${esc(a.id)}" data-cubby><img src="apps/cubby/icon.png" alt="" width="26" height="26">Open in Cubby</a><p>New here? <a href="app/cubby/">Get Cubby</a>, our free program that installs and updates all our games and apps.</p><p class="nocubby" role="status"></p></div>` : '';
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-cubby]'); if (!b) return;

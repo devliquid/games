@@ -3217,26 +3217,40 @@
         "platform": "Windows",
         "repo": "devliquid/cubby-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.2",
+        "fallbackVersion": "0.1.3",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^Cubby-[\\d.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.2/Cubby-0.1.2-Setup.exe",
+            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.3/Cubby-0.1.3-Setup.exe",
             "note": "run it and follow the steps"
           }
         ]
       },
       {
+       "platform": "Mac",
+       "repo": "devliquid/cubby-releases",
+       "needs": "macOS 11 (Big Sur) or newer with Safari 15.4 or newer, on an Intel Mac or one with an Apple chip",
+       "fallbackVersion": "0.1.3",
+       "files": [
+        {
+         "label": "Download for Mac",
+         "asset": "^Cubby\\.dmg$",
+         "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.3/Cubby.dmg",
+         "note": "one file for every Mac; the first time, the Mac asks you to allow it, see the help below"
+        }
+       ]
+      },
+      {
         "platform": "Linux",
         "repo": "devliquid/cubby-releases",
         "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
-        "fallbackVersion": "0.1.2",
+        "fallbackVersion": "0.1.3",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^Cubby-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.2/Cubby-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/cubby-releases/releases/download/v0.1.3/Cubby-x86_64.AppImage",
             "note": "AppImage, updates itself"
           }
         ]
@@ -3279,7 +3293,7 @@
     ],
     "footer": [
       "No account, no ads, no tracking. Cubby fetches the list of programs, their pictures and the files you choose, and does not report what you install or play. Web games open our website, which has its own scoreboards and counts visits.",
-      "The files are not signed for Windows, so it may show a \"Windows protected your PC\" notice when you first run the Cubby installer. A few programs ask for permission when they install. Android versions are not installed by Cubby; their pages show a code to scan with your phone."
+      "The files are not signed for Windows, so it may show a \"Windows protected your PC\" notice when you first run the Cubby installer. On a Mac you allow Cubby once; what it installs opens without that question. The Mac version was tried on an Intel Mac, not yet on one with an Apple chip. A few programs ask for permission when they install. Android versions are not installed by Cubby; their pages show a code to scan with your phone."
     ],
     "more": {
       "label": "All downloads",
