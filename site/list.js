@@ -19,7 +19,7 @@ function card(t) {
   const { x, kind } = t, c = cards[x.id] || {}, style = c.style ? ` style="${esc(c.style)}"` : '';
   if (kind === 'game' || x.type === 'game') return `
     <a class="card game" href="${pageOf(kind, x.id)}"${style}>
-      <div class="txt"><img class="ic" src="${esc(x.icon)}" alt=""><h3>${esc(x.name)}</h3><p class="tl">${esc(x.tagline)}</p><span class="go">${x.play ? '▶ Play now' : '⬇ Get it free'}</span></div>
+      <div class="txt"><img class="ic" src="${esc(x.icon)}" alt=""><h3>${esc(x.name)}</h3><p class="tl">${esc(x.tagline)}</p><span class="go">${x.comingSoon ? 'Coming soon' : x.play ? '▶ Play now' : '⬇ Get it free'}</span></div>
       ${c.shot ? `<div class="pv${c.landscape ? ' land' : ''}"><img src="${esc(c.shot)}" alt="" loading="lazy"></div>` : ''}
     </a>`;
   return `

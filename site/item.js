@@ -70,6 +70,7 @@ function wireClip() {
 function gamePage(g, data, games) {
   // A computer game (downloads instead of an APK and a phone to play in), maybe without a scoreboard.
   const scores = g.scores !== false, pc = !g.apk && (g.downloads || []).length > 0, big = (data.shots[1] || data.shots[0] || {}).src;
+  const note = data.note ? `<section class="block" id="note"><h2>${esc(data.note.title)}</h2>${data.note.text.map(t => `<p style="max-width:68ch;line-height:1.65">${esc(t)}</p>`).join('')}<p><b>${esc(data.note.by)}</b></p></section>` : '';   // a game that is still to come says it first, the others at the end
   return `<main class="wrap">
   <div class="hero${data.landscape ? ' app' : ''}">
     <div>
@@ -82,10 +83,10 @@ function gamePage(g, data, games) {
         ${pc && data.shots.length ? '<a class="btn ghost" href="javascript:void 0" data-go="shots">See it in action</a>' : ''}
         ${scores ? '<a class="btn ghost" href="javascript:void 0" data-go="scores">🏆 Scoreboard</a>' : ''}
       </div>
-      <div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}${pc ? ' · ' + esc(g.downloads.length > 1 ? 'for ' + g.downloads.map(d => d.platform).join(' and ') : g.downloads[0].needs) : ''} · Free, no ads</div>
+      ${g.comingSoon ? '<div class="meta"><b>Coming soon</b> · Free, no ads</div>' : `<div class="meta">Version ${esc(g.version)}${g.apkSize ? ' · ' + esc(g.apkSize) : ''}${g.android ? ' · Android ' + esc(g.android) + ' or newer' : ''}${pc ? ' · ' + esc(g.downloads.length > 1 ? 'for ' + g.downloads.map(d => d.platform).join(' and ') : g.downloads[0].needs) : ''} · Free, no ads</div>`}
       ${g.qr && g.apk ? `<div class="qr"><img src="${esc(g.qr)}" alt="QR code to download ${esc(g.name)} for Android">
         <p><b>On a computer?</b><br>Scan this with your Android phone’s camera to put the game straight on the phone.</p></div>` : ''}
-      <div class="chips">${pc ? g.downloads.map(d => `<span>${esc(d.platform)}</span>`).join('') : ''}<span>No ads</span><span>No purchases</span>${scores ? '<span>Online scoreboard</span>' : ''}<span>Works offline</span><span>Updates itself</span></div>
+      ${g.comingSoon ? '' : `<div class="chips">${pc ? g.downloads.map(d => `<span>${esc(d.platform)}</span>`).join('') : ''}<span>No ads</span><span>No purchases</span>${scores ? '<span>Online scoreboard</span>' : ''}<span>Works offline</span><span>Updates itself</span></div>`}
     </div>
     ${!g.play && data.video && !tall(data) ? `<div class="stage">${clip(g, data)}</div>` : !g.play && big ? `<div class="stage"><button class="shotbig" data-shot="${Math.max(0, data.shots.findIndex(s => s.src === big))}" aria-label="Bigger picture" style="padding:0;border:0;background:none;cursor:zoom-in;width:100%"><img src="${esc(big)}" alt="${esc(g.name)}" style="display:block;width:100%;border-radius:calc(var(--r) * 1.2);border:1px solid var(--line);box-shadow:0 20px 50px #0006"></button></div>` : ''}
     ${g.play ? `<div class="stage" id="stage">
@@ -101,7 +102,9 @@ function gamePage(g, data, games) {
 
   ${(g.play || tall(data)) && data.video ? `<section class="block watch${data.landscape && !tall(data) ? ' land' : ''}" id="video"><div><h2>Watch it played</h2><p class="sub">Real gameplay, recorded straight from the game.${tall(data) ? ' It has a voice: turn the sound on.' : ''}</p></div>${clip(g, data)}</section>` : ''}
 
-  ${data.shots.length ? `<section class="block" id="shots"><h2>See it in action</h2><p class="sub">What every part of ${esc(g.name)} does. Tap a picture to see it bigger.</p>${gallery(data, data.landscape)}</section>` : ''}
+  ${g.comingSoon ? note : ''}
+
+  ${data.shots.length ? `<section class="block" id="shots"><h2>${g.comingSoon ? 'How it looked so far' : 'See it in action'}</h2><p class="sub">${g.comingSoon ? 'Pictures from the first version. The library will look different.' : `What every part of ${esc(g.name)} does. Tap a picture to see it bigger.`}</p>${gallery(data, data.landscape)}</section>` : ''}
 
   ${pc ? `<section class="block" id="get"><h2>Get ${esc(g.name)}</h2><p class="sub">Free, with no ads and nothing to buy. It keeps itself up to date.</p>
     <div class="dl">${g.downloads.map((d, di) => dlCard(g, d, di)).join('')}</div>
@@ -121,7 +124,7 @@ function gamePage(g, data, games) {
     </ol>
     <p class="fine">Games update themselves: small changes arrive in the background, and when a new version of the app is out, the game shows an <b>Update</b> button. Install it over the old one; your progress stays.</p></section>` : ''}
 
-  ${data.note ? `<section class="block" id="note"><h2>${esc(data.note.title)}</h2>${data.note.text.map(t => `<p style="max-width:68ch;line-height:1.65">${esc(t)}</p>`).join('')}<p><b>${esc(data.note.by)}</b></p></section>` : ''}
+  ${g.comingSoon ? '' : note}
 
   ${more(games, 'game', g.id)}
   </main>`;

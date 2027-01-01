@@ -16,54 +16,23 @@
   },
   "shots": [
     {
-      "src": "site/shots/echoes/1.jpg",
-      "title": "Where do you want to dig?",
-      "text": "Pick a drive, your own folder, or a made-up practice drive where nothing is real."
+      "src": "site/shots/echoes/towers.jpg",
+      "title": "Folders were towers",
+      "text": "Each one with its name on it. In the library they become books and shelves."
     },
     {
-      "src": "site/shots/echoes/2.jpg",
-      "title": "Folders are towers",
-      "text": "Every folder is a tower with its name on it. Walk up to the door and go in, as deep as your folders go."
-    },
-    {
-      "src": "site/shots/echoes/3.jpg",
-      "title": "The plasma torch",
-      "text": "Old temporary files are overgrown arches and duplicates are cracked pillars. Hold the button to blast them."
-    },
-    {
-      "src": "site/shots/echoes/4.jpg",
-      "title": "Or a neon megastructure",
-      "text": "The same drive in its other look. Switch whenever you like."
-    },
-    {
-      "src": "site/shots/echoes/5.jpg",
-      "title": "Huge files are monoliths",
-      "text": "The bigger the file, the taller the stone. This one hasn't been touched in years, so moss covers it."
-    },
-    {
-      "src": "site/shots/echoes/6.jpg",
+      "src": "site/shots/echoes/album.jpg",
       "title": "A forgotten photo album",
-      "text": "Pictures hang in frames. Here nobody has been since 2009."
-    },
-    {
-      "src": "site/shots/echoes/7.jpg",
-      "title": "Digging by night",
-      "text": "Clearing out the temporary files in the megastructure."
-    },
-    {
-      "src": "site/shots/echoes/8.jpg",
-      "title": "Old giants",
-      "text": "Films nobody has watched for years, overgrown in the dark."
-    },
-    {
-      "src": "site/shots/echoes/9.jpg",
-      "title": "Where to dig",
-      "text": "The map lists what can be cleared away, the biggest first, and takes you there. It also finds your biggest and oldest files."
-    },
-    {
-      "src": "site/shots/echoes/10.jpg",
-      "title": "A door into a folder",
-      "text": "The sign says how much is inside."
+      "text": "A folder of pictures nobody had opened since 2009. Finding things like this again is what the library is for."
     }
-  ]
+  ],
+  "note": {
+    "title": "Coming soon: the library",
+    "text": [
+      "In the first version of Echoes you cleared old files off your real drive with a plasma torch. It was careful about it, but the more we thought about it, the less we liked it. For somebody who isn't sure what they are clearing away, and has no backup, it could be too dangerous. Nobody should lose their photos to a game.",
+      "So we took it down, and we are turning it into something better: a huge library of your own computer. Every folder and file becomes a book, and you can walk the shelves, pull one out and read it. Nothing gets destroyed.",
+      "Do you still have the first version? Leave it in practice mode, where nothing on your drive changes. If you used the real torch, put back what is in the vault before you remove the game."
+    ],
+    "by": "See you in the library."
+  }
 }
