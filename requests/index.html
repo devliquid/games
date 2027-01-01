@@ -19,6 +19,7 @@
   <section class="home-hero small">
     <h1><span>Requests</span></h1>
     <p>Is there a game you’d love to play, or an app that would make life easier? Tell me about it. Every idea gets read, and the ones that get made turn up on this site, free.</p>
+    <p><a class="btn ghost" href="requests/answers/">See what others asked, and the answers</a></p>
   </section>
   <noscript>Turn on JavaScript to send a request.</noscript>
   <section class="block" id="requests">
@@ -37,22 +38,23 @@
         <label><input type="checkbox" value="Not sure"> Not sure</label>
       </fieldset>
       <div class="req-pics" id="req-pics">
-        <b>Pictures <small>(optional, up to 4)</small></b>
+        <b>Pictures <small>(optional, up to 4, seen only by the maker)</small></b>
         <div class="req-thumbs" id="req-thumbs"></div>
         <button class="btn ghost" id="req-add" type="button">🖼️ Add screenshots or pictures</button>
         <input id="req-files" type="file" accept="image/*" multiple hidden>
         <small>You can also paste a screenshot with Ctrl+V, or drop picture files here.</small>
         <p class="req-msg" id="req-picmsg" role="status"></p>
       </div>
-      <label>Your name <small>(optional, so I know who asked)</small><input id="req-name" maxlength="40" autocomplete="given-name"></label>
+      <label>Your name <small>(optional, shown with your request; a nickname is fine)</small><input id="req-name" maxlength="40" autocomplete="given-name"></label>
       <label class="hp" aria-hidden="true">Website<input id="req-website" tabindex="-1" autocomplete="off"></label>
       <button class="btn" id="req-send">Send my idea</button>
       <p class="req-msg" id="req-msg" role="status"></p>
-      <p class="req-fine">Requests go privately to the maker; nobody else sees them, and nothing is published. Please leave out web links and anything private, in the pictures too. No account, no email address, no tracking.</p>
+      <p class="req-fine"><b>Everybody can see your request and its answer</b> on the <a href="requests/answers/">Requests and answers</a> page, so please leave out anything private, and web links. Pictures are not shown there. No account, no email address, no tracking.</p>
     </form>
     <div class="req-thanks" id="req-thanks" hidden>
       <h2>Thank you! 💡</h2>
-      <p>Your idea is on its way. If it gets made, it will show up on this site.</p>
+      <p id="req-where"></p>
+      <a class="btn" href="requests/answers/">Requests and answers</a>
       <button class="btn ghost" id="req-again" type="button">Send another idea</button>
     </div>
   </section>

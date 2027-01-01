@@ -2,7 +2,7 @@
 $('top').outerHTML = topbar('requests');
 document.body.insertAdjacentHTML('beforeend', footer());
 
-// ---------- requests (sent to the score service, read in the private area) ----------
+// ---------- requests (sent to the score service, shown on requests/answers/) ----------
 (() => {
   const form = $('req-form'), msg = $('req-msg'), opened = Date.now();
   const title = $('req-title'), details = $('req-details');
@@ -72,13 +72,14 @@ document.body.insertAdjacentHTML('beforeend', footer());
       const data = JSON.stringify({
         kind: form.querySelector('input[name=kind]:checked').value, title: title.value, details: details.value,
         devices: [...form.querySelectorAll('.dev input:checked')].map(i => i.value), name: $('req-name').value,
-        website: $('req-website').value, ms: Date.now() - opened });
+        website: $('req-website').value, open: true, ms: Date.now() - opened });
       const send = new FormData(); send.append('data', data);
       pics.forEach((p, i) => send.append('picture', p.blob, `picture-${i + 1}.jpg`));
       const r = await fetch(API + '/v1/request', pics.length ? { method: 'POST', body: send } : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: data });
       const d = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(ERR[d.error] || 'That didn\'t go through. Please try again in a moment.');
       form.reset(); pics.splice(0).forEach(p => URL.revokeObjectURL(p.url)); picMsg(''); drawPics(); $('req-count').textContent = '0 / 2000';
+      $('req-where').textContent = d.shown === false ? 'Your request is on its way. It will be looked at before it shows on the page below, and the answer will be there too.' : 'Your request is on the page below. Look there again in a day or two for the answer.';
       form.hidden = true; $('req-thanks').hidden = false;
     } catch (err) { msg.textContent = err.message.startsWith('Failed') || err.message.includes('NetworkError') ? 'No connection. Please try again in a moment.' : err.message; }
     btn.disabled = false; btn.textContent = 'Send my idea';
