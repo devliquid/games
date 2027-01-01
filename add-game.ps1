@@ -86,7 +86,7 @@ $entry = [ordered]@{
 # a new game goes first; an update keeps its place
 if ($old) { $list = @($games | ForEach-Object { if ($_.id -eq $Id) { [pscustomobject]$entry } else { $_ } }) }
 else { $list = @([pscustomobject]$entry) + @($games) }
-[IO.File]::WriteAllText($jsonPath, (ConvertTo-Json @($list) -Depth 4), (New-Object Text.UTF8Encoding $false))
+[IO.File]::WriteAllText($jsonPath, (ConvertTo-Json @($list) -Depth 20), (New-Object Text.UTF8Encoding $false))
 
 if ($Apk) {
   $tmp = Join-Path ([IO.Path]::GetTempPath()) $fileName
