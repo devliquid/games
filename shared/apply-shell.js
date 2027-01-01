@@ -17,6 +17,7 @@ const GAMES = {
   "reef-guard": { dir: "ReefGuard", pkg: "com.reefguard.game", title: "Reef Guard", bg: "#062c4a", back: "rgBack" },
   "sneaky-steps": { dir: "SneakySteps", pkg: "com.sneakysteps.game", title: "Sneaky Steps", bg: "#1d1830", back: "snBack" },
   "just-a-button": { dir: "JustAButton", pkg: "com.justabutton.game", title: "Just a Button", bg: "#1e1b2e", back: "jbBack" },
+  "sudoku-climb": { dir: "SudokuClimb", pkg: "com.sudokuclimb.game", title: "Sudoku Climb", bg: "#1c6b5a", back: "scBack" },
 };
 const here = __dirname;
 const only = process.argv[2];
