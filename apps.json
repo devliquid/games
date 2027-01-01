@@ -1962,12 +1962,12 @@
         "platform": "Windows",
         "repo": "devliquid/kvmglide-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.3",
+        "fallbackVersion": "0.1.5",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^KVMGlide-[0-9.]+-Setup\\.exe$",
-            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.3/KVMGlide-0.1.3-Setup.exe",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.5/KVMGlide-0.1.5-Setup.exe",
             "note": "run it and follow the steps; Windows asks for permission once"
           }
         ]
@@ -1976,12 +1976,12 @@
         "platform": "Linux",
         "repo": "devliquid/kvmglide-releases",
         "needs": "64-bit Linux with an X11 desktop, such as Linux Mint; Wayland is not supported yet",
-        "fallbackVersion": "0.1.3",
+        "fallbackVersion": "0.1.5",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^KVMGlide-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.3/KVMGlide-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.5/KVMGlide-x86_64.AppImage",
             "note": "AppImage, updates itself"
           }
         ]
@@ -1990,12 +1990,12 @@
         "platform": "Mac",
         "repo": "devliquid/kvmglide-releases",
         "needs": "macOS 11 (Big Sur) or newer, on an Intel Mac or one with an Apple chip",
-        "fallbackVersion": "0.1.3",
+        "fallbackVersion": "0.1.5",
         "files": [
           {
             "label": "Download for Mac",
             "asset": "^KVMGlide\\.dmg$",
-            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.3/KVMGlide.dmg",
+            "fallback": "https://github.com/devliquid/kvmglide-releases/releases/download/v0.1.5/KVMGlide.dmg",
             "note": "one file for every Mac; the first time, the Mac asks you to allow it twice, see the help below"
           }
         ]
