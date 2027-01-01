@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sudoku Climb</title>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka.ttf);font-weight:300 700}
+:root{--sky:#bfe3e0;--sky2:#f9f1dc;--ink:#1d2b3a;--mute:#5b6b78;--paper:#fffdf7;--line:#b9c2c4;--thick:#1d2b3a;--go:#d9542b;--pine:#1c6b5a;--same:#ffd98a;--peer:#eef3ee;--bad:#c81e3a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;font:17px/1.35 Fredoka,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:var(--sky)}
+body{background:linear-gradient(180deg,var(--sky),var(--sky2));touch-action:manipulation}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.scr{position:fixed;inset:0;display:none;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}.scr.on{display:flex}
+.in{width:100%;max-width:560px;margin:0 auto;padding:0 16px}
+.bar{display:flex;align-items:center;gap:10px;min-height:56px}.bar h2{flex:1;margin:0;font-size:20px;line-height:1.1}.bar h2 small{display:block;font-size:14px;font-weight:500;color:var(--mute)}
+.ib{width:44px;height:44px;border-radius:14px;background:#ffffffb0;display:grid;place-items:center;flex:none}.ib svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ib[aria-pressed=true]{background:var(--pine);color:#fff}
+.big{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:54px;margin:0 0 10px;padding:8px 14px;border-radius:18px;background:#fffffff0;font-weight:600;font-size:18px;box-shadow:0 3px 0 #1d2b3a22}
+.big small{font-weight:400;font-size:14px;color:var(--mute)}.big.go{background:var(--go);color:#fff;min-height:66px;font-size:22px}.big.go small{color:#fff}.big:active{transform:translateY(2px)}
+/* menu */
+#menu{overflow:auto}#menu .hero{position:relative;flex:1 1 300px;min-height:260px;overflow:hidden}#menu .hero svg{position:absolute;left:0;bottom:0;width:100%;height:calc(100% - 138px);overflow:visible}
+#menu h1{position:absolute;left:0;right:0;top:20px;margin:0;text-align:center;font-size:clamp(40px,12vw,58px);line-height:.95;letter-spacing:-.5px}
+#menu .btns{flex:none;padding-top:14px;padding-bottom:14px;background:var(--pine);max-width:none}#menu .btns>div{max-width:528px;margin:0 auto}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+#menu .big:not(.go){font-size:16px;min-height:48px;text-align:center;line-height:1.15}
+/* map */
+.scroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+.part{padding:18px 0 22px}.part h3{margin:0;font-size:22px}.part p{margin:0 0 12px;color:#1d2b3ad0}.part.dark{color:#fff}.part.dark p{color:#dbe6f0}
+.lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:10px}
+.lv button{height:58px;border-radius:16px;background:#fffffff0;color:var(--ink);font-weight:600;font-size:19px;line-height:1;padding:0}.lv button i{display:block;font-style:normal;font-size:12px;margin-top:5px;color:#a66a00;letter-spacing:1px}
+.lv button[disabled]{background:#ffffff66;color:#1d2b3a90;cursor:default}.lv button.now{background:var(--go);color:#fff;box-shadow:0 0 0 4px #fff}.lv button.now i{color:#fff}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pick .big{margin:0;min-height:78px}
+/* play */
+#play .in{display:flex;flex-direction:column;flex:1;min-height:0;padding:0 8px}
+.hold{flex:1;min-height:0;display:flex;overflow:auto}.board{margin:auto;position:relative;display:grid;background:var(--line);border:3px solid var(--thick);border-radius:8px;gap:1px;flex:none;touch-action:pan-x pan-y}
+.c{position:relative;display:grid;place-items:center;background:var(--paper);color:#1f5fae;font-weight:500;line-height:1;overflow:hidden;cursor:pointer}
+.c.g{color:var(--ink);font-weight:700}.c.r{box-shadow:1.5px 0 0 1px var(--thick);z-index:1;clip-path:inset(0 -2px 0 0)}.c.b{border-bottom:2px solid var(--thick)}.c.rr{border-right:2px solid var(--thick)}
+.c.peer{background:var(--peer)}.c.unit{background:#d8efe0}.c.same{background:var(--same)}.c.sel{background:#ffb94a}.c.bad{color:var(--bad);background:#ffe0e0}.c.bad.sel{background:#ffb5b5}
+.c .n{position:absolute;inset:1px;display:grid;color:#4b5b68;font-weight:500;place-items:center;line-height:1}.c .n b{font-weight:500}.c .n b.hl{color:#fff;background:var(--pine);border-radius:3px;padding:0 1px}
+.c.pop{animation:pop .25s}@keyframes pop{40%{transform:scale(1.18)}}
+.info{min-height:30px;padding:4px 2px;text-align:center;font-size:15px;color:#3d4c58}.info b{color:var(--ink)}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:8px}.tools button{height:50px;border-radius:14px;background:#ffffffc8;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}.tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.tools button[aria-pressed=true]{background:var(--pine);color:#fff}
+.pad{display:grid;gap:6px;padding-bottom:10px}.pad button{height:54px;border-radius:14px;background:var(--paper);font-weight:600;font-size:24px;line-height:1;padding:0;box-shadow:0 3px 0 #1d2b3a22}.pad button small{display:block;font-size:12px;font-weight:500;color:var(--mute);margin-top:3px}.pad button:disabled{opacity:.35;box-shadow:none}.pad button:active{transform:translateY(2px)}.pad.three button{height:44px;font-size:20px}
+.pad.notes button{color:var(--pine)}
+/* boxes over everything */
+.ov{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:#10202ccc}.ov.on{display:flex}.ov.low{align-items:flex-end;background:#10202c44}
+.card{width:100%;max-width:400px;max-height:92vh;overflow:auto;background:var(--paper);border-radius:24px;padding:22px;text-align:center}.card h2{margin:0 0 8px;font-size:27px;line-height:1.1}.card p{margin:0 0 14px;color:#41505c}.card .stars{font-size:46px;letter-spacing:6px;line-height:1;margin:6px 0 12px;color:#e59a00}.card .stars i{font-style:normal;color:#d5d9d6}.card .big{background:#e9efea}.card .big.go{background:var(--go)}.card .big:last-child{margin-bottom:0}
+.card.left{text-align:left}.card.left h3{margin:14px 0 4px;font-size:18px}.card.left p{margin:0 0 8px}
+.sw{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;padding:8px 0;background:none;border-bottom:1px solid #dfe5df;text-align:left;font-weight:500}.sw i{flex:none;width:50px;height:30px;border-radius:15px;background:#aab4b4;position:relative}.sw i::after{content:"";position:absolute;width:24px;height:24px;border-radius:12px;background:#fff;left:3px;top:3px;transition:left .15s}.sw[aria-checked=true] i{background:var(--pine)}.sw[aria-checked=true] i::after{left:23px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-height:640px){#menu h1{font-size:34px;top:12px}#menu h1 br{display:none}#menu .hero{min-height:170px}#menu .hero svg{height:calc(100% - 54px)}.pad button{height:46px}.tools button{height:42px}.pad.three button{height:38px}.bar{min-height:50px}}
+</style>
+</head>
+<body>
+<div class="scr on" id="menu">
+  <div class="hero"><svg id="hill" preserveAspectRatio="xMidYMax meet" viewBox="0 104 400 296" aria-hidden="true"></svg><h1>Sudoku <br>Climb</h1></div>
+  <div class="in btns"><div>
+    <button class="big go" id="bGo"></button>
+    <div class="two">
+      <button class="big" id="bMap">All levels</button><button class="big" id="bFree">Free play</button>
+      <button class="big" id="bScores">Online scoreboard</button><button class="big" id="bHelp">How to play</button>
+      <button class="big" id="bSet">Settings</button><button class="big" onclick="HUB.home()">Play a different game</button>
+    </div>
+  </div></div>
+</div>
+<div class="scr" id="map"><div class="in bar"><button class="ib" data-back aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2>The climb<small id="mapSum"></small></h2></div><div class="scroll" id="parts"></div></div>
+<div class="scr" id="free"><div class="in bar"><button class="ib" data-back aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2>Free play<small>A new puzzle every time. Pick how hard.</small></h2></div><div class="scroll"><div class="in" style="padding-bottom:20px"><div id="goOn"></div><div class="pick" id="pick"></div></div></div></div>
+<div class="scr" id="play"><div class="in">
+  <div class="bar"><button class="ib" data-back aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="pTitle"></h2><button class="ib" id="bZoom" aria-label="Bigger squares" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 8v5M8 10.5h5"/></svg></button></div>
+  <div class="hold" id="hold"><div class="board" id="board" role="grid" aria-label="Sudoku"></div></div>
+  <div class="info" id="info" aria-live="polite"></div>
+  <div class="tools">
+    <button id="tUndo"><svg viewBox="0 0 24 24"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 010 12" transform="translate(0 -3)"/></svg>Undo</button>
+    <button id="tErase"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>Erase</button>
+    <button id="tNotes" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg>Notes</button>
+    <button id="tHint"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 11c.5.5.5 1 .5 1.500h6c0-.5 0-1 .5-1.500A6 6 0 0012 3z"/></svg>Hint</button>
+  </div>
+  <div class="pad" id="pad"></div>
+</div></div>
+<div class="ov" id="ov"><div class="card" id="card" role="dialog" aria-modal="true"></div></div>
+<script src="levels.js"></script>
+<script src="hub.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

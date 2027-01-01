@@ -1,4 +1,11 @@
 {
+ "sudoku-climb": {
+  "style": "--bg:#f6f0d8;--bg2:#bfe3e0;--surface:#fffdf7;--ink:#1d2b3a;--mute:#4d5d69;--accent:#c2451f;--accent2:#1c6b5a;--on:#ffffff;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:light",
+  "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/sudoku-climb/fonts/Fredoka.ttf\");font-display:swap}",
+  "shot": "site/shots/sudoku-climb/3.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "just-a-button": {
   "style": "--bg:#17183a;--bg2:#2b2f6b;--surface:#25285a;--ink:#ffffff;--mute:#c9cdf2;--accent:#de2c43;--accent2:#4fb8ff;--on:#ffffff;--font:\"Fredoka\",Fredoka,system-ui,sans-serif;--r:18px;color-scheme:dark",
   "font": "@font-face{font-family:\"Fredoka\";src:url(\"play/just-a-button/fonts/Fredoka.ttf\");font-display:swap}",

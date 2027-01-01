@@ -1,0 +1,25 @@
+{
+  "kind": "game",
+  "landscape": false,
+  "theme": {
+    "mode": "light",
+    "bg": "#f6f0d8",
+    "bg2": "#bfe3e0",
+    "surface": "#fffdf7",
+    "ink": "#1d2b3a",
+    "mute": "#4d5d69",
+    "accent": "#c2451f",
+    "accent2": "#1c6b5a",
+    "onAccent": "#ffffff",
+    "font": "Fredoka",
+    "fontFile": "play/sudoku-climb/fonts/Fredoka.ttf"
+  },
+  "shots": [
+    { "src": "site/shots/sudoku-climb/1.jpg", "title": "Up the mountain", "text": "Every level you solve takes you a little higher. New to Sudoku? It starts small. Know it already? Skip ahead." },
+    { "src": "site/shots/sudoku-climb/2.jpg", "title": "150 levels", "text": "From tiny 4 × 4 boards to easy, medium, hard and expert, up to 15 × 15 at the summit." },
+    { "src": "site/shots/sudoku-climb/3.jpg", "title": "Notes that keep themselves tidy", "text": "Write down what could fit. Notes go away by themselves when they no longer do." },
+    { "src": "site/shots/sudoku-climb/4.jpg", "title": "Hints that teach", "text": "A hint shows where to look, and why. You can still find the number yourself." },
+    { "src": "site/shots/sudoku-climb/5.jpg", "title": "15 × 15", "text": "The biggest boards use the numbers 1 to 15. The magnifying glass makes the squares bigger." },
+    { "src": "site/shots/sudoku-climb/6.jpg", "title": "Free play", "text": "Pick the size and how hard it should be. There is always another puzzle." }
+  ]
+}
