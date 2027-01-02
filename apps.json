@@ -3563,5 +3563,115 @@
       "label": "All downloads",
       "url": "https://github.com/devliquid/playanyway-releases/releases"
     }
+  },
+  {
+    "id": "emberwheel",
+    "name": "Emberwheel",
+    "tagline": "Burns CD, DVD and Blu-ray, with nothing extra inside",
+    "added": "2027-01-01",
+    "icon": "apps/emberwheel/icon.png",
+    "banner": "apps/emberwheel/banner.jpg",
+    "wideShots": true,
+    "screenshots": [
+      "apps/emberwheel/files.jpg",
+      "apps/emberwheel/burn.jpg",
+      "apps/emberwheel/check.jpg",
+      "apps/emberwheel/music.jpg",
+      "apps/emberwheel/covers.jpg",
+      "apps/emberwheel/film.jpg"
+    ],
+    "downloads": [
+      {
+        "platform": "Windows",
+        "repo": "devliquid/emberwheel-releases",
+        "needs": "Windows 10 or 11, 64-bit",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Windows",
+            "asset": "^Emberwheel-[\\d.]+-Setup\\.exe$",
+            "fallback": "https://github.com/devliquid/emberwheel-releases/releases/download/v0.1.0/Emberwheel-0.1.0-Setup.exe",
+            "note": "run it and follow the steps"
+          }
+        ]
+      },
+      {
+        "platform": "Mac",
+        "repo": "devliquid/emberwheel-releases",
+        "needs": "macOS 10.15 or newer on Intel, 11 or newer on Apple chips, with Safari 15.4 or newer",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Intel Macs",
+            "asset": "^Emberwheel-[\\d.]+-mac-intel\\.dmg$",
+            "fallback": "https://github.com/devliquid/emberwheel-releases/releases/download/v0.1.0/Emberwheel-0.1.0-mac-intel.dmg",
+            "note": "most Macs from before 2021"
+          },
+          {
+            "label": "Download for Apple chips",
+            "asset": "^Emberwheel-[\\d.]+-mac-apple\\.dmg$",
+            "fallback": "https://github.com/devliquid/emberwheel-releases/releases/download/v0.1.0/Emberwheel-0.1.0-mac-apple.dmg",
+            "note": "M1 and newer"
+          }
+        ]
+      },
+      {
+        "platform": "Linux",
+        "repo": "devliquid/emberwheel-releases",
+        "needs": "64-bit Linux, such as Linux Mint 22 or Ubuntu 24.04",
+        "fallbackVersion": "0.1.0",
+        "files": [
+          {
+            "label": "Download for Linux",
+            "asset": "^Emberwheel-x86_64\\.AppImage$",
+            "fallback": "https://github.com/devliquid/emberwheel-releases/releases/download/v0.1.0/Emberwheel-x86_64.AppImage",
+            "note": "AppImage, updates itself"
+          }
+        ]
+      }
+    ],
+    "intro": "Put your photos on a DVD, make a music CD for the car, or burn an ISO image. Emberwheel does it all in one window, and checks every disc after burning.",
+    "sections": [
+      {
+        "title": "Burn",
+        "items": [
+          "Files and folders on CD, DVD and Blu-ray, with room to add more later",
+          "Music CDs with titles, even loudness and songs that blend into each other",
+          "Images: ISO, CUE with BIN, NRG, IMG, CCD and MDF",
+          "Too much for one disc? It spreads everything over several"
+        ]
+      },
+      {
+        "title": "Copy and save",
+        "items": [
+          "Copy a disc, or keep it as an ISO image",
+          "Save music CDs as FLAC, MP3 or WAV, with song titles",
+          "Turn DVDs without copy protection into MP4, such as home videos"
+        ]
+      },
+      {
+        "title": "Look after your discs",
+        "items": [
+          "A map shows where an old disc is hard to read, before it is too late",
+          "Saves what can still be read from a damaged disc",
+          "Remembers which file is on which disc, so you can search for it"
+        ]
+      },
+      {
+        "title": "The finishing touch",
+        "items": [
+          "Covers and labels, filled in from your list of songs",
+          "A practice burner for trying everything without using up a disc"
+        ]
+      }
+    ],
+    "footer": [
+      "No account, no ads, no tracking, and nothing extra in the installer. Everything happens on your computer. Emberwheel looks for a new version by itself (you can turn that off), and every update is checked before it is installed. Copy-protected discs are not copied.",
+      "This is the first version. Burning was tested on virtual drives, not yet on a real burner, so please try it with a disc you can spare first. On a Mac it has not been tried with a disc drive yet, and the version for Apple chips has not been used on a real Mac yet. The files are not signed, so Windows and Mac show a notice the first time. Please say so through Requests if something does not work."
+    ],
+    "more": {
+      "label": "All downloads",
+      "url": "https://github.com/devliquid/emberwheel-releases/releases"
+    }
   }
 ]

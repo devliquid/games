@@ -342,6 +342,13 @@
   "landscape": false,
   "demo": true
  },
+ "emberwheel": {
+  "style": "--bg:#071218;--bg2:#03080b;--surface:#0c1a22;--ink:#e4f7fb;--mute:#93b0bb;--accent:#2fe0ff;--accent2:#ff8a2b;--on:#02161c;--font:\"Bahnschrift\", \"DIN Alternate\", \"Segoe UI\", sans-serif;--r:4px;color-scheme:dark",
+  "font": "",
+  "shot": "apps/emberwheel/files.jpg",
+  "landscape": false,
+  "demo": true
+ },
  "chrono-sphere": {
   "style": "--bg:#070b14;--bg2:#16294a;--surface:#0f1829;--ink:#eef4fb;--mute:#a6b6c9;--accent:#f5bf3a;--accent2:#5cc8ff;--on:#231803;--font:\"Segoe UI\", system-ui, sans-serif;--r:10px;color-scheme:dark",
   "font": "",

@@ -1,0 +1,100 @@
+{
+  "kind": "app",
+  "device": "desktop",
+  "theme": {
+    "mode": "dark",
+    "bg": "#071218",
+    "bg2": "#03080b",
+    "surface": "#0c1a22",
+    "ink": "#e4f7fb",
+    "mute": "#93b0bb",
+    "accent": "#2fe0ff",
+    "accent2": "#ff8a2b",
+    "onAccent": "#02161c",
+    "font": "\"Bahnschrift\", \"DIN Alternate\", \"Segoe UI\", sans-serif",
+    "radius": 4
+  },
+  "shots": [
+    {
+      "src": "apps/emberwheel/files.jpg",
+      "title": "Put your files together",
+      "text": "Drag in files and folders. The bar at the top shows how much room is left.",
+      "hotspots": [
+        {
+          "x": 76.6,
+          "y": 64.4,
+          "w": 21,
+          "h": 6.1,
+          "to": 1,
+          "label": "Burn it"
+        }
+      ]
+    },
+    {
+      "src": "apps/emberwheel/burn.jpg",
+      "title": "Watch it burn",
+      "text": "The disc fills from the inside out. Then every file is compared with yours.",
+      "hotspots": [
+        {
+          "x": 24.7,
+          "y": 33,
+          "w": 18.5,
+          "h": 28.5,
+          "to": 2,
+          "label": "Check an old disc"
+        }
+      ]
+    },
+    {
+      "src": "apps/emberwheel/check.jpg",
+      "title": "Is this old disc still good?",
+      "text": "Red places cannot be read anymore. This disc needs a copy soon.",
+      "hotspots": [
+        {
+          "x": 6.2,
+          "y": 17.7,
+          "w": 6.4,
+          "h": 3.6,
+          "to": 3,
+          "label": "Make a music CD"
+        }
+      ]
+    },
+    {
+      "src": "apps/emberwheel/music.jpg",
+      "title": "A CD for the car",
+      "text": "Put the songs in order, give the CD a title, and make them all equally loud.",
+      "hotspots": [
+        {
+          "x": 76.5,
+          "y": 92.3,
+          "w": 6.6,
+          "h": 3.5,
+          "to": 4,
+          "label": "Make a cover"
+        }
+      ]
+    },
+    {
+      "src": "apps/emberwheel/covers.jpg",
+      "title": "With a cover",
+      "text": "Title and songs come from your CD. Print it or save it as a picture.",
+      "hotspots": [
+        {
+          "x": 13.2,
+          "y": 17.7,
+          "w": 7.9,
+          "h": 3.6,
+          "to": 5,
+          "label": "Home videos as MP4"
+        }
+      ]
+    },
+    {
+      "src": "apps/emberwheel/film.jpg",
+      "title": "Home videos as MP4",
+      "text": "Choose the films on a DVD without copy protection and save them with chapters and languages.",
+      "hotspots": []
+    }
+  ]
+}
