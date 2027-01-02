@@ -364,12 +364,12 @@
         "platform": "Windows",
         "repo": "devliquid/driveforge-releases",
         "needs": "Windows 10 or 11, 64-bit",
-        "fallbackVersion": "0.1.23",
+        "fallbackVersion": "0.1.24",
         "files": [
           {
             "label": "Download for Windows",
             "asset": "^driveforge-windows-x64\\.exe$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.23/driveforge-windows-x64.exe",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.24/driveforge-windows-x64.exe",
             "note": "open it, then Settings → Install for this user"
           }
         ]
@@ -378,18 +378,18 @@
         "platform": "Linux",
         "repo": "devliquid/driveforge-releases",
         "needs": "64-bit Linux",
-        "fallbackVersion": "0.1.23",
+        "fallbackVersion": "0.1.24",
         "files": [
           {
             "label": "Download for Linux",
             "asset": "^DriveForge-x86_64\\.AppImage$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.23/DriveForge-x86_64.AppImage",
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.24/DriveForge-x86_64.AppImage",
             "note": "AppImage for any distro"
           },
           {
             "label": "Plain program file",
             "asset": "^driveforge-linux-x64$",
-            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.23/driveforge-linux-x64"
+            "fallback": "https://github.com/devliquid/driveforge-releases/releases/download/v0.1.24/driveforge-linux-x64"
           }
         ]
       }
@@ -410,7 +410,7 @@
         "title": "Drive Scanner",
         "items": [
           "Reads every drive's health counters, temperature and wear, and warns early",
-          "A slow, gentle surface scan finds bad spots before they eat your files",
+          "A slow, gentle surface scan of your pool drives finds bad spots before they eat your files, and lets go of a drive the moment you eject it",
           "Files on damaged spots are rescued from a second copy when there is one",
           "Finds file system problems and repairs them with one Repair button",
           "Optional email alerts and a daily status report"
